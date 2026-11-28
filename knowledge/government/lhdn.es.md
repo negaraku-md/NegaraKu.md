@@ -30,7 +30,7 @@ faq:
     a: "Trátalas como una traducción, no como una fuente. Las páginas en inglés de LHDN están traducidas por máquina y contienen errores confirmados que invierten el significado. Para cualquier cosa de peso, lee la página original en malayo y cita de ella."
 
 lang: "es"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
@@ -40,14 +40,18 @@ reviewer: null
 reviewed: "2026-07-25"
 reviewDue: 2027-01-20
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "Ley 533 — Ley del Consejo de Rentas Internas de Malasia de 1995 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -150,6 +154,20 @@ Tres niveles, que suelen confundirse:
 **Las páginas en inglés de LHDN están traducidas por máquina.** Un ejemplo confirmado traduce *«Kesemua balasan»* — toda la *contraprestación* (consideration) — como *«All replies»*, lo que invierte el significado de un tope legal. Lee la página en malayo para cualquier cosa de peso.
 
 **Las rutas de URL cambian.** Las páginas para empleadores migraron de `/en/employers/` a `/en/majikan/`; `hasil.gov.my/en/legislation/` devuelve una cáscara 404; y las rutas de PDF `media/<hash>/` han quedado obsoletas en favor de `/wp-content/uploads/`.
+
+## Cambios recientes, por fecha
+
+**1 de enero de 2024 — Introducción del impuesto sobre plusvalías de capital (Capital Gains Tax).**
+- *Qué significa:* las sociedades ahora pagan impuesto sobre las ganancias por la enajenación de acciones no cotizadas (y de ciertos activos de capital en el extranjero) — antes no gravadas.
+- *Ejemplo:* una Sdn Bhd que vende su participación en una sociedad privada paga el CGT sobre la ganancia.
+
+**Por fases desde el 1 de agosto de 2024 — la factura electrónica pasa a ser obligatoria.**
+- *Qué significa:* las empresas deben emitir facturas electrónicas validadas a través de MyInvois, desplegado por fases según la facturación (por encima de RM100m desde agosto de 2024, hasta las empresas obligadas más pequeñas para 2026).
+- *Ejemplo:* una empresa valida cada factura de venta a través de MyInvois antes de enviarla. (Véase [Facturación electrónica](/en/taxation/e-invoicing).)
+
+**Año de evaluación 2025 — impuesto del 2% sobre dividendos altos, y el Impuesto Mínimo Global.**
+- *Qué significa:* las personas físicas pagan un impuesto del 2% sobre los ingresos anuales por dividendos superiores a RM100,000 (quedan excluidos el EPF y los dividendos extranjeros); por separado, los grandes grupos multinacionales (ingresos globales ≥ €750m) se enfrentan a un impuesto mínimo efectivo del 15%.
+- *Ejemplo:* un propietario que percibe RM300,000 en dividendos paga el 2% sobre los RM200,000 que exceden el umbral.
 
 ## Dónde están las reglas prácticas
 

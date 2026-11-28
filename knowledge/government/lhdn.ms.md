@@ -32,7 +32,7 @@ faq:
 lang: "ms"
 masterLanguage: "en"
 translationStatus: "in-sync"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 
 status: "published"
 aiAssisted: true
@@ -40,14 +40,18 @@ reviewer: null
 reviewed: "2026-07-25"
 reviewDue: 2027-01-20
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "Akta 533 — Akta Lembaga Hasil Dalam Negeri Malaysia 1995 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -160,6 +164,20 @@ untuk apa-apa yang penting.
 **Laluan URL berubah-ubah.** Laman majikan berpindah daripada `/en/employers/`
 kepada `/en/majikan/`; `hasil.gov.my/en/legislation/` memulangkan cengkerang 404;
 dan laluan PDF `media/<hash>/` sudah usang, digantikan dengan `/wp-content/uploads/`.
+
+## Perubahan terkini, mengikut tarikh
+
+**1 Januari 2024 — Cukai Keuntungan Modal diperkenalkan.**
+- *Maksudnya:* syarikat kini membayar cukai ke atas keuntungan daripada pelupusan saham tidak tersenarai (dan aset modal luar negara tertentu) — yang sebelum ini tidak dikenakan cukai.
+- *Contoh:* sebuah Sdn Bhd yang menjual pegangannya dalam sebuah syarikat persendirian membayar CGT ke atas keuntungan itu.
+
+**Berperingkat mulai 1 Ogos 2024 — e-Invois menjadi wajib.**
+- *Maksudnya:* perniagaan mesti mengeluarkan e-invois yang disahkan melalui MyInvois, dilaksanakan secara berperingkat mengikut perolehan (melebihi RM100m mulai Ogos 2024, sehingga ke firma mandatori terkecil menjelang 2026).
+- *Contoh:* sesebuah syarikat meluluskan setiap invois jualan melalui MyInvois sebelum menghantarnya. (Lihat [e-Invois](/taxation/e-invoicing).)
+
+**Tahun taksiran 2025 — cukai 2% ke atas dividen tinggi, dan Cukai Minimum Global.**
+- *Maksudnya:* individu membayar cukai 2% ke atas pendapatan dividen tahunan melebihi RM100,000 (dividen KWSP dan luar negara dikecualikan); secara berasingan, kumpulan multinasional besar (hasil global ≥ €750m) dikenakan cukai minimum efektif 15%.
+- *Contoh:* seorang pemilik yang mengeluarkan RM300,000 sebagai dividen membayar 2% ke atas RM200,000 yang melebihi ambang itu.
 
 ## Di mana peraturan praktikal itu berada
 

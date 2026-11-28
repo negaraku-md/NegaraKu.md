@@ -30,7 +30,7 @@ faq:
     a: "그것을 원자료가 아니라 번역으로 취급하십시오. LHDN의 영어 페이지는 기계 번역이며 의미를 뒤집는 확인된 오류를 포함하고 있습니다. 중요한 사항은 말레이어 원문 페이지를 읽고 그것에서 인용하십시오."
 
 lang: "ko"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
@@ -39,14 +39,18 @@ aiAssisted: true
 reviewer: null
 reviewed: 2026-07-22
 reviewDue: 2027-01-20
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "제533호 법 — 1995년 말레이시아 국내세입청법 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -149,6 +153,20 @@ images:
 **국세청의 영어 페이지는 기계 번역입니다.** 확인된 한 사례는 *"Kesemua balasan"* — 모든 *약인(consideration)* — 을 *"All replies"*로 옮겨, 법정 한도의 의미를 뒤집어 놓았습니다. 중요한 사항은 말레이어 페이지를 읽으십시오.
 
 **URL 경로가 바뀝니다.** 고용주 페이지는 `/en/employers/`에서 `/en/majikan/`으로 이전되었고, `hasil.gov.my/en/legislation/`은 404 껍데기를 반환하며, `media/<hash>/` PDF 경로는 `/wp-content/uploads/`로 대체되어 낡은 것입니다.
+
+## 최근 변경 사항, 날짜순
+
+**2024년 1월 1일 — 자본이득세(Capital Gains Tax) 도입.**
+- *의미:* 기업은 이제 비상장 주식(및 특정 해외 자본자산) 처분에서 발생한 이익에 대해 세금을 납부합니다 — 이전에는 비과세였습니다.
+- *예시:* 비상장회사 지분을 매각하는 Sdn Bhd는 그 이익에 대해 CGT를 납부합니다.
+
+**2024년 8월 1일부터 단계적 시행 — 전자 인보이스(e-Invoicing) 의무화.**
+- *의미:* 기업은 MyInvois를 통해 검증된 전자 인보이스를 발행해야 하며, 매출 규모에 따라 단계적으로 도입됩니다(2024년 8월부터 매출 RM100m 초과 기업, 2026년까지 의무 대상 중 가장 작은 기업으로 확대).
+- *예시:* 기업은 각 매출 인보이스를 발송하기 전에 MyInvois를 통해 처리합니다. ([e-Invoicing](/en/taxation/e-invoicing) 참조.)
+
+**2025 과세연도 — 고액 배당에 대한 2% 세금 및 글로벌 최저한세.**
+- *의미:* 개인은 연간 배당소득 중 RM100,000을 초과하는 부분에 대해 2% 세금을 납부합니다(EPF 및 해외 배당은 제외). 별도로, 대규모 다국적 기업집단(글로벌 매출 €750m 이상)은 15%의 실효 최저한세가 적용됩니다.
+- *예시:* 배당으로 RM300,000을 받는 소유주는 기준금액을 초과하는 RM200,000에 대해 2%를 납부합니다.
 
 ## 실무 규칙이 있는 곳
 

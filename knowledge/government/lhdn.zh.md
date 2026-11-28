@@ -33,7 +33,7 @@ faq:
 lang: "zh"
 masterLanguage: "en"
 translationStatus: "in-sync"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 
 status: "published"
 aiAssisted: true
@@ -41,14 +41,18 @@ reviewer: null
 reviewed: "2026-07-25"
 reviewDue: 2027-01-20
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "第533号法令 — 1995年马来西亚内陆税收局法令 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -151,6 +155,20 @@ images:
 **LHDN 的英文页面是机器翻译。** 一个已证实的例子把 *"Kesemua balasan"*——意即全部*代价*——译成 *"All replies"*，这把一项法定上限的意思整个颠倒过来。任何具关键分量的内容，请读马来文页面。
 
 **URL 路径会搬。** 雇主页面从 `/en/employers/` 迁到了 `/en/majikan/`；`hasil.gov.my/en/legislation/` 回传一个 404 空壳；而 `media/<hash>/` 的 PDF 路径已过时，取而代之的是 `/wp-content/uploads/`。
+
+## 近期变化，按日期
+
+**2024 年 1 月 1 日——开征资本利得税（Capital Gains Tax）。**
+- *含义：* 公司处置未上市股份（以及某些境外资本资产）所得的收益如今须纳税——此前并不课税。
+- *举例：* 一家 Sdn Bhd 出售其在某私人公司中的股份，须就该收益缴纳资本利得税（CGT）。
+
+**自 2024 年 8 月 1 日起分阶段实施——电子发票（e-Invoicing）成为强制。**
+- *含义：* 企业须通过 MyInvois 开具经验证的电子发票，按营业额分阶段推行（2024 年 8 月起适用于营业额逾 RM100m 者，到 2026 年扩及最小的受规管企业）。
+- *举例：* 一家公司在寄出每张销售发票前，先经 MyInvois 验证。（见 [电子发票](/zh/taxation/e-invoicing)。）
+
+**2025 课税年——对高额股息征 2% 税，以及全球最低税。**
+- *含义：* 个人就年度股息收入中超过 RM100,000 的部分缴纳 2% 税（EPF 与境外股息除外）；另外，大型跨国集团（全球营收 ≥ €750m）须面对 15% 的有效最低税率。
+- *举例：* 一名东主提取 RM300,000 股息，就超出门槛的 RM200,000 部分缴纳 2%。
 
 ## 实务规则在哪里
 

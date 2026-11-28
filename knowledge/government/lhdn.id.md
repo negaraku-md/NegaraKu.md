@@ -30,7 +30,7 @@ faq:
     a: "Anggap ia sebagai terjemahan, bukan sumber. Laman bahasa Inggris LHDN diterjemahkan secara mesin dan mengandung kesalahan yang terkonfirmasi yang membalikkan makna. Untuk apa pun yang penting, baca laman asli bahasa Malaysia dan kutip darinya."
 
 lang: "id"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
@@ -40,14 +40,18 @@ reviewer: null
 reviewed: "2026-07-25"
 reviewDue: 2027-01-20
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "Akta 533 — Akta Lembaga Hasil Dalam Negeri Malaysia 1995 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -160,6 +164,20 @@ untuk apa pun yang penting.
 **Jalur URL berubah-ubah.** Laman pemberi kerja berpindah dari `/en/employers/`
 ke `/en/majikan/`; `hasil.gov.my/en/legislation/` mengembalikan cangkang 404;
 dan jalur PDF `media/<hash>/` sudah usang, digantikan dengan `/wp-content/uploads/`.
+
+## Perubahan terbaru, menurut tanggal
+
+**1 Januari 2024 — Pajak Keuntungan Modal (Capital Gains Tax) diperkenalkan.**
+- *Apa artinya:* perusahaan kini membayar pajak atas keuntungan dari pelepasan saham yang tidak tercatat di bursa (serta aset modal luar negeri tertentu) — yang sebelumnya tidak dikenai pajak.
+- *Contoh:* sebuah Sdn Bhd yang menjual kepemilikannya pada suatu perusahaan swasta membayar CGT atas keuntungan tersebut.
+
+**Bertahap sejak 1 Agustus 2024 — e-Invois menjadi wajib.**
+- *Apa artinya:* perusahaan harus menerbitkan e-invois tervalidasi melalui MyInvois, dilaksanakan secara bertahap menurut omzet (di atas RM100 juta sejak Agustus 2024, hingga ke perusahaan terkecil yang diwajibkan pada 2026).
+- *Contoh:* sebuah perusahaan memvalidasi setiap faktur penjualan melalui MyInvois sebelum mengirimkannya. (Lihat [e-Invois](/id/taxation/e-invoicing).)
+
+**Tahun taksiran 2025 — pajak 2% atas dividen tinggi, dan Pajak Minimum Global.**
+- *Apa artinya:* individu membayar pajak 2% atas penghasilan dividen tahunan di atas RM100,000 (dividen EPF dan luar negeri dikecualikan); secara terpisah, kelompok multinasional besar (pendapatan global ≥ €750 juta) dikenai pajak minimum efektif 15%.
+- *Contoh:* seorang pemilik yang menarik dividen RM300,000 membayar 2% atas RM200,000 yang melebihi ambang batas.
 
 ## Di mana peraturan praktis itu berada
 

@@ -32,21 +32,25 @@ faq:
 lang: "ja"
 masterLanguage: "en"
 translationStatus: "in-sync"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 
 status: "published"
 aiAssisted: true
 reviewer: null
 reviewed: 2026-07-22
 reviewDue: 2027-01-20
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "第533号法 — 1995年マレーシア内国歳入庁法 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -149,6 +153,20 @@ images:
 **LHDNの英語ページは機械翻訳である。** 確認されている一例では、*"Kesemua balasan"*——すなわちすべての*対価（consideration）*——が*"All replies"*（すべての返信）と訳されており、これは法定上限の意味を逆転させている。重要な内容については、マレー語ページを読むこと。
 
 **URLパスは変わる。** 雇用主向けページは `/en/employers/` から `/en/majikan/` に移行した。`hasil.gov.my/en/legislation/` は404の空ページを返す。`media/<hash>/` 形式のPDFパスは古くなっており、`/wp-content/uploads/` に置き換わっている。
+
+## 最近の変更（日付順）
+
+**2024年1月1日——キャピタルゲイン税（Capital Gains Tax）の導入。**
+- *内容：* 法人は、非上場株式（及び一定の外国資本資産）の処分による利益に対して課税されるようになった——従来は非課税であった。
+- *例：* 非公開会社の持分を売却するSdn Bhdは、その利益にCGTを課される。
+
+**2024年8月1日より段階的に——電子インボイス（e-Invoicing）の義務化。**
+- *内容：* 事業者はMyInvoisを通じて検証済みの電子インボイスを発行しなければならず、売上高に応じて段階的に導入される（2024年8月からRM100m超、2026年までに義務化対象の最小規模の事業者まで）。
+- *例：* 企業は各売上インボイスを送付前にMyInvoisを通して処理する。（[電子インボイス](/ja/taxation/e-invoicing)を参照。）
+
+**2025賦課年度——高額配当に対する2%課税、及びグローバル・ミニマム課税。**
+- *内容：* 個人は、年間配当所得のうちRM100,000を超える部分に対して2%の税を課される（EPF及び外国配当を除く）。これとは別に、大規模な多国籍企業グループ（全世界売上高が€750m以上）は15%の実効最低税率の対象となる。
+- *例：* 配当としてRM300,000を受け取るオーナーは、閾値を超えるRM200,000に対して2%を支払う。
 
 ## 実務ルールの所在
 

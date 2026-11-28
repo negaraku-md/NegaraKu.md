@@ -30,7 +30,7 @@ faq:
     a: "Hãy coi chúng là một bản dịch, không phải một nguồn. Các trang tiếng Anh của LHDN được dịch bằng máy và chứa các lỗi đã được xác nhận làm đảo ngược nghĩa. Với bất kỳ điều gì mang tính then chốt, hãy đọc trang gốc tiếng Mã Lai và trích dẫn từ đó."
 
 lang: "vi"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
@@ -39,14 +39,18 @@ aiAssisted: true
 reviewer: null
 reviewed: 2026-07-22
 reviewDue: 2027-01-20
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "Đạo luật 533 — Đạo luật Cục Thuế Nội địa Malaysia 1995 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -149,6 +153,20 @@ Ba cấp độ, thường bị gộp lẫn:
 **Các trang tiếng Anh của LHDN được dịch bằng máy.** Một ví dụ đã được xác nhận dịch *"Kesemua balasan"* — tất cả *khoản đối ứng* (consideration) — thành *"All replies"*, làm đảo ngược nghĩa của một mức trần luật định. Hãy đọc trang tiếng Mã Lai cho bất kỳ điều gì mang tính then chốt.
 
 **Các đường dẫn URL thay đổi.** Các trang dành cho người sử dụng lao động đã chuyển từ `/en/employers/` sang `/en/majikan/`; `hasil.gov.my/en/legislation/` trả về một khung trang 404; và các đường dẫn PDF `media/<hash>/` đã cũ, thay bằng `/wp-content/uploads/`.
+
+## Những thay đổi gần đây, theo ngày
+
+**1 tháng 1 năm 2024 — Áp dụng Thuế lãi vốn (Capital Gains Tax).**
+- *Nghĩa là gì:* các công ty nay phải nộp thuế trên khoản lãi từ việc chuyển nhượng cổ phần chưa niêm yết (và một số tài sản vốn ở nước ngoài) — trước đây không bị đánh thuế.
+- *Ví dụ:* một Sdn Bhd bán phần vốn góp của mình trong một công ty tư nhân phải nộp CGT trên khoản lãi.
+
+**Triển khai theo giai đoạn từ 1 tháng 8 năm 2024 — Hóa đơn điện tử trở thành bắt buộc.**
+- *Nghĩa là gì:* doanh nghiệp phải phát hành hóa đơn điện tử đã được xác thực qua MyInvois, triển khai theo giai đoạn theo doanh thu (trên RM100m từ tháng 8 năm 2024, dần đến các doanh nghiệp nhỏ nhất thuộc diện bắt buộc vào năm 2026).
+- *Ví dụ:* một công ty xác thực từng hóa đơn bán hàng qua MyInvois trước khi gửi đi. (Xem [Hóa đơn điện tử](/vi/taxation/e-invoicing).)
+
+**Năm tính thuế 2025 — Thuế 2% trên cổ tức cao, và Thuế tối thiểu toàn cầu (Global Minimum Tax).**
+- *Nghĩa là gì:* cá nhân nộp thuế 2% trên thu nhập cổ tức hằng năm vượt quá RM100,000 (không tính cổ tức EPF và cổ tức nước ngoài); riêng biệt, các tập đoàn đa quốc gia lớn (doanh thu toàn cầu ≥ €750m) chịu mức thuế tối thiểu hiệu dụng 15%.
+- *Ví dụ:* một chủ sở hữu rút RM300,000 cổ tức nộp 2% trên RM200,000 vượt ngưỡng.
 
 ## Nơi các quy tắc thực tế nằm
 

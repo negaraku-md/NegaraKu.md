@@ -30,7 +30,7 @@ faq:
     a: "Traitez-les comme une traduction, et non comme une source. Les pages en anglais de LHDN sont traduites automatiquement et contiennent des erreurs confirmées qui inversent le sens. Pour tout ce qui compte, lisez la page originale en malais et citez-la."
 
 lang: "fr"
-sourceContentHash: "5fd8b96b4adf97fb"
+sourceContentHash: "c42a0eb66a2ba20e"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
@@ -40,14 +40,18 @@ reviewer: null
 reviewed: "2026-07-25"
 reviewDue: 2027-01-20
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "Loi 533 — Loi sur la Direction générale des impôts de Malaisie de 1995 (Act 533 — Inland Revenue Board of Malaysia Act 1995)"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -161,6 +165,20 @@ pour tout ce qui compte.
 **Les chemins d'URL changent.** Les pages employeurs ont migré de `/en/employers/` vers
 `/en/majikan/` ; `hasil.gov.my/en/legislation/` renvoie une coquille 404 ; et les
 chemins de PDF `media/<hash>/` sont périmés au profit de `/wp-content/uploads/`.
+
+## Changements récents, par date
+
+**1er janvier 2024 — Introduction de l'impôt sur les plus-values (Capital Gains Tax).**
+- *Ce que cela signifie :* les sociétés paient désormais un impôt sur les plus-values réalisées lors de la cession d'actions non cotées (et de certains actifs financiers étrangers) — jusque-là non imposées.
+- *Exemple :* une Sdn Bhd qui vend sa participation dans une société privée paie la CGT sur la plus-value.
+
+**Par phases à partir du 1er août 2024 — La facture électronique devient obligatoire.**
+- *Ce que cela signifie :* les entreprises doivent émettre des factures électroniques validées via MyInvois, par phases selon le chiffre d'affaires (au-dessus de 100 M RM à partir d'août 2024, jusqu'aux plus petites entreprises concernées d'ici 2026).
+- *Exemple :* une société fait valider chaque facture de vente via MyInvois avant de l'envoyer. (Voir [Facturation électronique](/fr/taxation/e-invoicing).)
+
+**Année d'imposition 2025 — Impôt de 2 % sur les dividendes élevés et impôt minimum mondial.**
+- *Ce que cela signifie :* les particuliers paient un impôt de 2 % sur les revenus annuels de dividendes supérieurs à 100 000 RM (dividendes de l'EPF et étrangers exclus) ; par ailleurs, les grands groupes multinationaux (chiffre d'affaires mondial ≥ 750 M€) sont soumis à un impôt minimum effectif de 15 %.
+- *Exemple :* un propriétaire percevant 300 000 RM de dividendes paie 2 % sur les 200 000 RM au-dessus du seuil.
 
 ## Où se trouvent les règles pratiques
 

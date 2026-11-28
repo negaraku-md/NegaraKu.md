@@ -38,14 +38,18 @@ aiAssisted: true
 reviewer: null
 reviewed: 2026-07-22
 reviewDue: 2027-01-20
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-20
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-11-28
+    change: "Added a 'Recent changes, by date' section (Capital Gains Tax, e-invoicing, 2% dividend tax, Global Minimum Tax)."
+    reviewer: null
 
-updated: 2026-07-20
+updated: 2026-11-28
 sources:
   - title: "Act 533 — Inland Revenue Board of Malaysia Act 1995"
     url: "https://lom.agc.gov.my/act-detail.php?act=533"
@@ -155,6 +159,20 @@ meaning of a statutory cap. Read the Malay page for anything load-bearing.
 **URL paths move.** Employer pages migrated from `/en/employers/` to `/en/majikan/`;
 `hasil.gov.my/en/legislation/` returns a 404 shell; and `media/<hash>/` PDF paths are
 stale in favour of `/wp-content/uploads/`.
+
+## Recent changes, by date
+
+**1 January 2024 — Capital Gains Tax introduced.**
+- *What it means:* companies now pay tax on gains from disposing of unlisted shares (and certain foreign capital assets) — previously untaxed.
+- *Example:* an Sdn Bhd that sells its stake in a private company pays CGT on the gain.
+
+**Phased from 1 August 2024 — e-Invoicing becomes mandatory.**
+- *What it means:* businesses must issue validated e-invoices through MyInvois, phased in by turnover (above RM100m from Aug 2024, down to the smallest mandated firms by 2026).
+- *Example:* a company clears each sales invoice through MyInvois before sending it. (See [e-Invoicing](/en/taxation/e-invoicing).)
+
+**Year of assessment 2025 — 2% tax on high dividends, and the Global Minimum Tax.**
+- *What it means:* individuals pay a 2% tax on annual dividend income above RM100,000 (EPF and foreign dividends excluded); separately, large multinational groups (global revenue ≥ €750m) face a 15% effective minimum tax.
+- *Example:* an owner drawing RM300,000 in dividends pays 2% on the RM200,000 above the threshold.
 
 ## Where the practical rules live
 
