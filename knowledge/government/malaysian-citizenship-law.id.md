@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: 'Siapa saja yang memastikan cara kewarganegaraan Malaysia diperoleh — orang tua bayi yang baru lahir, pasangan asing warga negara, non-warga negara yang telah lama bermukim dan orang tanpa kewarganegaraan — di bawah Bagian III Konstitusi Federal.'
+  how: 'Tiga jalur konstitusional: demi hukum saat lahir (Pasal 14 dan Jadwal Kedua — seorang anak menjadi warga negara hanya jika status salah satu orang tuanya memenuhi syarat, atau di bawah aturan anti-ketiadaan kewarganegaraan, bukan semata-mata berdasarkan tempat lahir); melalui pendaftaran atas permohonan (Pasal 15, 15A dan 16 — istri asing seorang warga negara, anak di bawah umur, atau orang yang lahir sebelum Merdeka); dan melalui naturalisasi (Pasal 19 — orang dewasa non-warga negara yang telah lama bermukim, menurut diskresi Pemerintah). Setiap pemohon berusia 18 tahun ke atas mengangkat sumpah setia.'
+  cost: 'Kewarganegaraan didefinisikan oleh Konstitusi dan diproses oleh JPN — pastikan formulir, dokumen dan biaya terkini dengan Jabatan Pendaftaran Negara (jpn.gov.my).'
+  watch: 'Kelahiran di Malaysia saja tidak memberikan kewarganegaraan — status orang tua saat kelahiranlah yang menentukan (kecuali ketentuan anti-ketiadaan kewarganegaraan), dan Malaysia tidak membolehkan kewarganegaraan ganda. Amendemen 2024 membolehkan ibu warga negara memberikan kewarganegaraan kepada anak yang lahir di luar negeri; amendemen ini tidak berlaku surut dan mulai berlakunya ditetapkan oleh Pemerintah — pastikan status terkini dan jalur mana yang berlaku bagi kasus Anda dengan JPN.'
+  next: 'Jika Anda mempertimbangkan untuk melepaskan kewarganegaraan, atau bagaimana dwikewarganegaraan diperlakukan, lihat pelepasan kewarganegaraan Malaysia, dan bagaimana Konstitusi diamendemen; untuk formulir dan urusan loket, mulailah dengan Jabatan Pendaftaran Negara (jpn.gov.my).'
 ---
 
 Seorang bayi yang lahir di Kuala Lumpur dan seorang bayi yang lahir di London

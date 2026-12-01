@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: 'Học sinh vừa hoàn thành SPM và phụ huynh đang chọn một con đường sau SPM để vào bằng cử nhân — STPM, Matrikulasi, Foundation (Asasi), A-Levels hay một Diploma.'
+  how: 'Cơ quan điều hành mỗi con đường quyết định phần lớn những gì theo sau: STPM do một hội đồng thi cử quốc gia (MPM) ấn định, không gắn hạn ngạch và có thể mang được rộng rãi; Matrikulasi do Bộ Giáo dục trực tiếp điều hành và có một hạn ngạch tuyển sinh được nêu là 90% Bumiputera / 10% không phải Bumiputera; một Foundation (Asasi) do chính đại học ấn định và chủ yếu dẫn vào bằng cử nhân của chính đại học đó; A-Levels do Cambridge ấn định, không gắn hạn ngạch và cho phép tự do chọn môn; một Diploma thiên về nghề nghiệp, với loại tuyển sinh UPU riêng hoặc chuyển đổi tín chỉ. Cả năm con đường đều dẫn vào tuyển sinh bằng cử nhân — qua UPU đối với các đại học công lập, hoặc nộp đơn trực tiếp đối với các đại học tư thục.'
+  cost: 'Khác biệt rất lớn tùy con đường và cơ sở, từ các chỗ gần như miễn phí của chính phủ đến học phí cao đẳng tư thục — hãy xác nhận học phí và đợt tuyển sinh của chu kỳ hiện tại với MPM, Bộ phận Dự bị (Matriculation Division), hoặc chính cao đẳng hay đại học cụ thể đó.'
+  watch: 'Kết quả Foundation phần lớn gắn với chính đại học cung cấp nó — hãy kiểm tra xem nó có chuyển được sang nơi khác không trước khi cam kết; và hạn ngạch, số chỗ tuyển sinh cùng điều kiện dự tuyển được ấn định lại mỗi chu kỳ tuyển sinh, vì vậy hãy xác nhận kỳ hiện tại thay vì dựa vào các con số trong quá khứ.'
+  next: 'Hãy chọn con đường phù hợp với nơi bạn muốn học, rồi cân nhắc giữa việc tuyển sinh vào đại học công lập qua UPU và việc nộp đơn trực tiếp vào một đại học tư thục; hãy xác nhận các điều kiện của chu kỳ hiện tại với MPM (mpm.edu.my), Bộ phận Dự bị (moe.gov.my) hoặc UPU (online.mohe.gov.my).'
 ---
 
 Hai học sinh bước ra khỏi cùng một phòng thi SPM với kết quả gần như giống hệt nhau. Mười tám tháng sau, một người đang dự một kỳ thi của chính phủ được một hội đồng quốc gia chấm điểm. Một người khác đang ở trong một lớp học cao đẳng theo một giáo trình được ấn định ở Cambridge. Người thứ ba không bao giờ dự một kỳ thi quốc gia nào cả — toàn bộ điểm dự bị đại học của cô ấy được quyết định bởi đại học mà cô ấy đã ghi danh. Không ai trong số họ làm gì sai. Họ chỉ chọn những phòng khác nhau.

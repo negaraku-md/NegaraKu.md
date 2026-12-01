@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: 'Malaysian citizens who have acquired, or are about to acquire, the citizenship of another country, and families holding more than one nationality.'
+  how: 'Malaysia does not recognise dual citizenship for adults. You may voluntarily renounce under Article 23 — an adult of sound mind who already holds, or is about to hold, another citizenship — by completing Form K in person at a JPN Citizenship Division counter or a Malaysian mission abroad; separately, Article 24 lets the Federal Government, by order, deprive a citizen who voluntarily takes up foreign citizenship.'
+  cost: 'A nominal JPN fee for the Form K application, lodged in person with supporting documents — confirm the current fee, forms and document list on jpn.gov.my.'
+  watch: 'Renunciation is permanent and irrevocable — you lose every right and privilege of a citizen. Deprivation under Article 24 is framed as a government order (''may by order deprive''), assessed case by case, not an automatic loss the instant foreign citizenship is taken.'
+  next: 'For the acquisition side — how citizenship is gained — read the Malaysian citizenship overview, and confirm the current renunciation procedure, forms and documents with the National Registration Department (jpn.gov.my).'
 ---
 
 A Malaysian who takes an oath to become a citizen of another country is often shocked to find that their blue passport and MyKad are no longer valid — not because of some hidden administrative act, but because the Federal Constitution itself treats dual citizenship as something that is not recognised. The matter centres on two closely related provisions: Article 23 (voluntary renunciation) and Article 24 (deprivation upon the acquisition of foreign citizenship).

@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: 'Toute personne cherchant à confirmer comment s''acquiert la citoyenneté malaisienne — parents d''un nouveau-né, conjoints étrangers de citoyens, non-citoyens résidant de longue date et personnes apatrides — au titre de la partie III de la Constitution fédérale.'
+  how: 'Trois voies constitutionnelles : par l''effet de la loi à la naissance (article 14 et la Deuxième Annexe — un enfant n''est citoyen que si la situation d''un parent le permet, ou au titre de la disposition contre l''apatridie, non par le seul lieu de naissance) ; par enregistrement sur demande (articles 15, 15A et 16 — l''épouse étrangère d''un citoyen, un enfant mineur ou une personne née avant le Merdeka) ; et par naturalisation (article 19 — adultes non-citoyens résidant de longue date, à la discrétion du Gouvernement). Tout demandeur âgé de 18 ans ou plus prête le serment d''allégeance.'
+  cost: 'La citoyenneté est définie par la Constitution et traitée par le JPN — confirmez les formulaires, documents et éventuels frais en vigueur auprès du Département national de l''enregistrement (jpn.gov.my).'
+  watch: 'La seule naissance en Malaisie ne confère pas la citoyenneté — c''est la situation d''un parent à la naissance qui compte (sauf la disposition contre l''apatridie), et la Malaisie n''autorise pas la double citoyenneté. L''amendement de 2024 permet à une mère citoyenne de transmettre la citoyenneté à un enfant né à l''étranger ; il n''est pas rétroactif et sa date d''entrée en vigueur est fixée par le Gouvernement — confirmez la situation en vigueur et la voie qui s''applique à votre cas auprès du JPN.'
+  next: 'Si vous envisagez de renoncer à la citoyenneté, ou vous interrogez sur le traitement de la double nationalité, voyez la renonciation à la citoyenneté malaisienne, ainsi que la manière dont la Constitution est amendée ; pour les formulaires et les démarches au guichet, commencez par le Département national de l''enregistrement (jpn.gov.my).'
 ---
 
 Un bébé né à Kuala Lumpur et un bébé né à Londres de parents malaisiens ne partent

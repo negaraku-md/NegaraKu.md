@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: 'Anyone confirming how Malaysian citizenship is acquired — parents of a newborn, foreign spouses of citizens, long-resident non-citizens and stateless persons — under Part III of the Federal Constitution.'
+  how: 'Three constitutional paths: by operation of law at birth (Article 14 and the Second Schedule — a child is a citizen only if a parent''s status qualifies, or under the anti-statelessness rule, not by birthplace alone); by registration on application (Articles 15, 15A and 16 — the foreign wife of a citizen, a minor child, or a person born before Merdeka); and by naturalisation (Article 19 — long-resident non-citizen adults, at the Government''s discretion). Every applicant aged 18 or above takes the oath of allegiance.'
+  cost: 'Citizenship is defined by the Constitution and processed by JPN — confirm the current forms, documents and any fees with the National Registration Department (jpn.gov.my).'
+  watch: 'Birth in Malaysia alone does not confer citizenship — a parent''s status at birth is what matters (except the anti-statelessness provision), and Malaysia does not allow dual citizenship. The 2024 amendment lets a citizen mother confer citizenship on a child born overseas; it is not retroactive and its commencement is appointed by the Government — confirm the current status and which path applies to your case with JPN.'
+  next: 'If you are weighing giving up citizenship, or how dual nationality is treated, see the renunciation of Malaysian citizenship, and how the Constitution is amended; for forms and counter matters, start with the National Registration Department (jpn.gov.my).'
 ---
 
 A baby born in Kuala Lumpur and a baby born in London to Malaysian parents do not

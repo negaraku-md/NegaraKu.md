@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: '連邦憲法第3編に基づき、マレーシア国籍がどのように取得されるかを確認しようとするすべての人——新生児の親、国民の外国人配偶者、長期居住の非国民、無国籍者。'
+  how: '憲法上の三つの道がある。出生時の法律の作用による取得（第14条及び Second Schedule（第二附則）——子が国民となるのは、父母の身分が要件を満たす場合、又は無国籍防止の規定による場合に限られ、出生地のみによるのではない）。申請による登録（第15条、第15A条及び第16条——国民の外国人妻、未成年の子、又は Merdeka 以前に生まれた者）。そして帰化による取得（第19条——長期居住の成年非国民、政府の裁量による）。18歳以上のすべての申請者は忠誠の宣誓を行う。'
+  cost: '国籍は憲法によって定められ、JPN が手続きを行う——現行の様式、書類、及び手数料があればそれを国民登録局（jpn.gov.my）に確認すること。'
+  watch: 'マレーシアでの出生だけでは国籍は付与されない——重要なのは出生時の父母の身分である（無国籍防止の規定を除く）。そしてマレーシアは二重国籍を認めていない。2024年の改正は、国民である母親が海外で生まれた子に国籍を与えることを認めるものである。遡及効はなく、その施行時期は政府が定める——現行の状況と、自分のケースにどの道が当てはまるかを JPN に確認すること。'
+  next: '国籍を手放すことを検討している場合、又は二重国籍がどう扱われるかについては、マレーシア国籍の放棄、及び憲法がどのように改正されるかを参照すること。様式や窓口の手続きについては、まず国民登録局（jpn.gov.my）から始めること。'
 ---
 
 クアラルンプールで生まれた乳児と、マレーシア人の父母のもとロンドンで生まれた

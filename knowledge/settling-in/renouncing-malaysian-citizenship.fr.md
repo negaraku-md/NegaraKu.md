@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["renonciation à la citoyenneté", "double citoyenneté Malaisie", "dual citizenship Malaysia", "article 23", "article 24", "Constitution fédérale", "Formulaire K", "Form K", "privation de citoyenneté", "JPN"]
 framework: explainer
+stayFacts:
+  who: 'Les citoyens malaisiens qui ont acquis, ou sont sur le point d''acquérir, la citoyenneté d''un autre pays, et les familles détenant plus d''une nationalité.'
+  how: 'La Malaisie ne reconnaît pas la double citoyenneté pour les adultes. Vous pouvez y renoncer volontairement au titre de l''article 23 — un adulte sain d''esprit qui détient déjà, ou est sur le point de détenir, une autre citoyenneté — en remplissant le Form K en personne à un guichet de la Division de la citoyenneté du JPN ou dans une mission malaisienne à l''étranger ; séparément, l''article 24 permet au Gouvernement fédéral, par ordonnance, de priver de sa citoyenneté un citoyen qui acquiert volontairement une citoyenneté étrangère.'
+  cost: 'Des frais nominaux du JPN pour la demande de Form K, déposée en personne avec les pièces justificatives — confirmez les frais, formulaires et la liste des documents en vigueur sur jpn.gov.my.'
+  watch: 'La renonciation est permanente et irrévocable — vous perdez tous les droits et privilèges d''un citoyen. La déchéance au titre de l''article 24 est formulée comme une ordonnance du gouvernement (« peut, par ordonnance, priver »), appréciée au cas par cas, et non une perte automatique à l''instant même où la citoyenneté étrangère est acquise.'
+  next: 'Pour le volet acquisition — comment la citoyenneté s''obtient — lisez la présentation de la citoyenneté malaisienne, et confirmez la procédure de renonciation, les formulaires et les documents en vigueur auprès du Département national de l''enregistrement (jpn.gov.my).'
 ---
 
 Un Malaisien qui prête serment pour devenir citoyen d'un autre pays est souvent surpris de découvrir que son passeport bleu et son MyKad ne sont plus valides — non pas à cause d'un acte administratif caché, mais parce que la Constitution fédérale (Federal Constitution) elle-même traite la double citoyenneté comme quelque chose qui n'est pas reconnu. La question tourne autour de deux dispositions étroitement liées : l'article 23 (renonciation volontaire) et l'article 24 (privation lors de l'acquisition d'une citoyenneté étrangère).

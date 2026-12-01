@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: '他国の市民権をすでに取得した、又はまもなく取得するマレーシア国民、及び一つを超える国籍を保有する家族。'
+  how: 'マレーシアは成人の二重国籍を認めていない。すでに又はまもなく他国の市民権を保有する精神の健全な成人は、第23条に基づき、JPN 市民権部門の窓口又はマレーシア在外公館において様式K（Form K）に本人が記入することで、自発的に放棄することができる。これとは別に、第24条は、自発的に外国の市民権を取得した国民を、連邦政府が命令により剥奪することを認めている。'
+  cost: '様式K（Form K）の申請には JPN の少額の手数料がかかり、添付書類とともに本人が提出する——現行の手数料、様式、書類一覧は jpn.gov.my で確認すること。'
+  watch: '放棄は永久的であり撤回できない——国民としてのすべての権利と特権を失う。第24条に基づく剥奪は、政府の命令として枠づけられており（「命令により剥奪することができる（may by order deprive）」）、個別に判断されるものであって、外国の市民権を取得したその瞬間に自動的に生じる喪失ではない。'
+  next: '取得の側面——どのように市民権が得られるか——については、マレーシア市民権の概要を読むこと。そして現行の放棄手続き、様式、書類を国民登録局（jpn.gov.my）に確認すること。'
 ---
 
 宣誓して他国の国民となったマレーシア人は、自分の青いパスポートとMyKadがもはや有効でないと知って驚くことが多い——それは何らかの隠れた行政行為によるのではなく、連邦憲法そのものが二重国籍を認められないものとみなしているからである。この事柄は、密接に関連する二つの規定に集約される。すなわち第23条（自発的な放棄）と第24条（外国の市民権取得に伴う剥奪）である。

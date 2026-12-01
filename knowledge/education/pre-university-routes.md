@@ -99,6 +99,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: 'SPM leavers and parents choosing a post-SPM route into a degree — STPM, Matrikulasi, Foundation (Asasi), A-Levels or a Diploma.'
+  how: 'The route''s administrator decides most of what follows: STPM is set by a national examinations council (MPM), carries no quota and is widely portable; Matrikulasi is run by the Ministry of Education directly and has a stated 90% Bumiputera / 10% non-Bumiputera admission quota; a Foundation (Asasi) is set by the university itself and mainly feeds that same university''s own degree; A-Levels are Cambridge-set, carry no quota and allow free subject choice; a Diploma is vocational, with its own UPU admission category or credit transfer. All five feed degree admission — through UPU for public universities, or direct application for private ones.'
+  cost: 'Varies widely by route and institution, from near-free government places to private-college fees — confirm the current cycle''s fees and intake with MPM, the Matriculation Division, or the specific college or university.'
+  watch: 'A Foundation result is mostly tied to the university that offers it — check whether it transfers elsewhere before committing; and quota, intake numbers and eligibility are set anew each admission cycle, so confirm the current session rather than relying on past figures.'
+  next: 'Match the route to where you want to study, then weigh public-university admission through UPU against applying directly to a private university; confirm the current cycle''s terms with MPM (mpm.edu.my), the Matriculation Division (moe.gov.my) or UPU (online.mohe.gov.my).'
 ---
 
 Two students walk out of the same SPM hall with near-identical results. Eighteen

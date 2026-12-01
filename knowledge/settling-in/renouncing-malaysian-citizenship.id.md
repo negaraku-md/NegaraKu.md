@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: 'Warga negara Malaysia yang telah memperoleh, atau akan segera memperoleh, kewarganegaraan negara lain, serta keluarga yang memegang lebih dari satu kewarganegaraan.'
+  how: 'Malaysia tidak mengakui kewarganegaraan ganda bagi orang dewasa. Anda dapat melepaskan kewarganegaraan secara sukarela di bawah Pasal 23 — orang dewasa yang sehat akal dan sudah atau akan memegang kewarganegaraan lain — dengan mengisi Form K (Borang K) secara langsung di loket Bagian Kewarganegaraan JPN atau misi Malaysia di luar negeri; secara terpisah, Pasal 24 membolehkan Pemerintah Federal, melalui perintah, mencabut kewarganegaraan seseorang yang secara sukarela memperoleh kewarganegaraan asing.'
+  cost: 'Biaya JPN yang nominal untuk permohonan Form K (Borang K), diajukan secara langsung dengan dokumen pendukung — pastikan biaya, formulir dan daftar dokumen terkini di jpn.gov.my.'
+  watch: 'Pelepasan bersifat permanen dan tidak dapat ditarik kembali — Anda kehilangan setiap hak dan keistimewaan sebagai warga negara. Pencabutan di bawah Pasal 24 dibingkai sebagai perintah pemerintah (''may by order deprive''), dinilai kasus demi kasus, bukan kehilangan otomatis begitu kewarganegaraan asing diperoleh.'
+  next: 'Untuk sisi perolehan — bagaimana kewarganegaraan diperoleh — baca gambaran umum kewarganegaraan Malaysia, dan pastikan prosedur pelepasan, formulir dan dokumen terkini dengan Jabatan Pendaftaran Negara (jpn.gov.my).'
 ---
 
 Seorang warga Malaysia yang mengangkat sumpah menjadi warga negara negara lain sering terkejut saat mendapati paspor biru dan MyKad mereka tidak lagi sah — bukan karena satu tindakan administratif yang tersembunyi, melainkan karena Konstitusi Federal itu sendiri menganggap dwikewarganegaraan sebagai sesuatu yang tidak diakui. Perkara ini berpusat pada dua ketentuan yang berkaitan erat: Pasal 23 (pelepasan secara sukarela) dan Pasal 24 (pencabutan atas perolehan kewarganegaraan asing).

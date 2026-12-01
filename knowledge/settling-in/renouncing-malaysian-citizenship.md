@@ -76,6 +76,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: 'Warganegara Malaysia yang telah atau bakal memperoleh kewarganegaraan negara lain, dan keluarga yang memegang lebih daripada satu kerakyatan.'
+  how: 'Malaysia tidak mengiktiraf dwikewarganegaraan bagi orang dewasa. Anda boleh melepaskan kewarganegaraan secara sukarela di bawah Perkara 23 — seorang dewasa yang sempurna akal yang sudah atau bakal memegang kewarganegaraan lain — dengan melengkapkan Borang K secara hadir sendiri di kaunter Bahagian Kewarganegaraan JPN atau di misi Malaysia di luar negara; secara berasingan, Perkara 24 membenarkan Kerajaan Persekutuan, melalui perintah, melucutkan kewarganegaraan seseorang warganegara yang memperoleh kewarganegaraan asing secara sukarela.'
+  cost: 'Bayaran JPN yang kecil bagi permohonan Borang K, dikemukakan secara hadir sendiri bersama dokumen sokongan — sahkan bayaran, borang dan senarai dokumen semasa di jpn.gov.my.'
+  watch: 'Pelepasan bersifat kekal dan tidak boleh ditarik balik — anda kehilangan setiap hak dan keistimewaan sebagai warganegara. Pelucutan di bawah Perkara 24 dirangka sebagai perintah kerajaan («may by order deprive»), dinilai kes demi kes, dan bukan kehilangan automatik pada saat kewarganegaraan asing diambil.'
+  next: 'Untuk aspek pemerolehan — cara kewarganegaraan diperoleh — baca gambaran keseluruhan kewarganegaraan Malaysia, dan sahkan prosedur pelepasan, borang dan dokumen semasa dengan Jabatan Pendaftaran Negara (jpn.gov.my).'
 ---
 
 Seorang rakyat Malaysia yang mengangkat sumpah menjadi warganegara negara lain sering terkejut apabila mendapati pasport biru dan MyKad mereka tidak lagi sah — bukan kerana satu perbuatan pentadbiran yang tersembunyi, tetapi kerana Perlembagaan Persekutuan itu sendiri menganggap dwikewarganegaraan sebagai sesuatu yang tidak diiktiraf. Perkara ini bertumpu pada dua peruntukan yang berkait rapat: Perkara 23 (pelepasan secara sukarela) dan Perkara 24 (pelucutan atas pemerolehan kewarganegaraan asing).

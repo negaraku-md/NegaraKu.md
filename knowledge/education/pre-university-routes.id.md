@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: 'Lulusan SPM dan orang tua yang memilih jalur pasca-SPM menuju gelar sarjana — STPM, Matrikulasi, Foundation (Asasi), A-Levels atau Diploma.'
+  how: 'Administrator jalur tersebut menentukan sebagian besar langkah berikutnya: STPM ditetapkan oleh dewan ujian nasional (MPM), tanpa kuota dan diterima luas; Matrikulasi dijalankan langsung oleh Kementerian Pendidikan dan memiliki kuota penerimaan yang dinyatakan 90% Bumiputera / 10% non-Bumiputera; Foundation (Asasi) ditetapkan oleh universitas itu sendiri dan umumnya menyalurkan ke program sarjana universitas yang sama; A-Levels ditetapkan oleh Cambridge, tanpa kuota dan membebaskan pilihan mata pelajaran; Diploma bersifat vokasi, dengan kategori penerimaan UPU tersendiri atau transfer kredit. Kelima jalur menjadi jalur masuk ke program sarjana — melalui UPU untuk universitas negeri, atau lamaran langsung untuk universitas swasta.'
+  cost: 'Sangat beragam menurut jalur dan institusi, mulai dari tempat pemerintah yang nyaris gratis hingga biaya perguruan tinggi swasta — pastikan biaya dan penerimaan siklus terkini dengan MPM, Bagian Matrikulasi, atau perguruan tinggi atau universitas tertentu.'
+  watch: 'Hasil Foundation sebagian besar terikat pada universitas yang menawarkannya — periksa apakah hasilnya dapat dialihkan ke tempat lain sebelum memutuskan; dan kuota, jumlah penerimaan serta kelayakan ditetapkan baru setiap siklus penerimaan, jadi pastikan sesi terkini alih-alih bergantung pada angka lama.'
+  next: 'Cocokkan jalur dengan tempat Anda ingin belajar, lalu timbang penerimaan universitas negeri melalui UPU dibandingkan melamar langsung ke universitas swasta; pastikan ketentuan siklus terkini dengan MPM (mpm.edu.my), Bagian Matrikulasi (moe.gov.my) atau UPU (online.mohe.gov.my).'
 ---
 
 Dua pelajar keluar dari aula SPM yang sama dengan hasil yang nyaris serupa.

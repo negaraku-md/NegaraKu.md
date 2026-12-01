@@ -99,6 +99,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: '学位を目指して SPM 後の進路を選ぶ SPM 修了者とその保護者——STPM、Matrikulasi、Foundation (Asasi)、A-Levels、Diploma のいずれかを検討している人。'
+  how: 'そのルートの運営主体が、その後の大半を決める。STPM は全国的な試験評議会（MPM）が定め、クオータはなく、広く通用する。Matrikulasi は教育省が直接運営し、入学枠の90%を Bumiputera、10%を非 Bumiputera とする入学クオータが示されている。Foundation (Asasi) は大学自身が定め、主にその同じ大学自身の学位課程へ学生を送り込む。A-Levels は Cambridge が定め、クオータはなく、科目を自由に選べる。Diploma は職業技能志向で、UPU に独自の入学区分を持つか、単位振替による。五つすべてが学位への入学につながる——国立大学へは UPU を通じて、私立大学へは直接出願で。'
+  cost: 'ルートと機関によって大きく異なり、ほぼ無償の政府枠から私立学院の学費までさまざまである——今サイクルの学費と受入れについては MPM、Matriculation Division、または個別の学院・大学に確認すること。'
+  watch: 'Foundation の成績は、それを提供する大学にほぼ結び付いている——決める前に他校へ通用するかを確認すること。また、クオータ、受入人数、受験資格は入学サイクルごとに新たに定められるため、過去の数字に頼らず現行のセッションを確認すること。'
+  next: 'ルートを進学したい場所に合わせたうえで、UPU を通じた国立大学への入学と、私立大学への直接出願とを比較検討すること。今サイクルの条件は MPM（mpm.edu.my）、Matriculation Division（moe.gov.my）、または UPU（online.mohe.gov.my）に確認すること。'
 ---
 
 二人の学生が、ほぼ同じ成績で同じ SPM の試験会場を後にする。十八ヶ月後、

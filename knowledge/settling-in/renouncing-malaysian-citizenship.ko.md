@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: '다른 나라의 시민권을 이미 취득했거나 곧 취득할 말레이시아 시민, 그리고 둘 이상의 국적을 보유한 가족.'
+  how: '말레이시아는 성인의 이중국적을 인정하지 않습니다. 제23조에 따라 자발적으로 포기할 수 있습니다 — 이미 다른 시민권을 보유하거나 곧 보유할, 온전한 정신을 가진 성인이 — JPN 시민권부 창구나 해외 말레이시아 재외공관에 직접 출석하여 Form K를 작성함으로써 가능합니다. 이와 별도로 제24조는 자발적으로 외국 시민권을 취득한 시민을 연방정부가 명령으로 박탈할 수 있도록 합니다.'
+  cost: 'Form K 신청에는 소액의 JPN 수수료가 들며, 보조 서류와 함께 직접 출석하여 접수합니다 — 현재의 수수료, 양식, 서류 목록은 jpn.gov.my에서 확인하십시오.'
+  watch: '포기는 영구적이며 취소할 수 없습니다 — 시민으로서의 모든 권리와 특권을 상실합니다. 제24조에 따른 박탈은 정부의 명령(「may by order deprive」)으로 구성되며, 사안별로 판단되는 것이지 외국 시민권을 취득하는 즉시 자동으로 발생하는 상실이 아닙니다.'
+  next: '취득 측면 — 시민권이 어떻게 얻어지는지 — 은 말레이시아 시민권 개요를 참고하고, 현재의 포기 절차, 양식, 서류는 국가등록국(National Registration Department, jpn.gov.my)에 확인하십시오.'
 ---
 
 다른 국가의 시민이 되기 위해 선서를 한 말레이시아인은 자신의 파란 여권과 MyKad가 더 이상 유효하지 않음을 알게 되면 흔히 놀랍니다 — 숨겨진 어떤 행정 행위 때문이 아니라, 연방헌법 자체가 이중국적을 인정되지 않는 것으로 간주하기 때문입니다. 이 문제는 서로 밀접하게 연관된 두 규정에 집중됩니다. 제23조(자발적 포기)와 제24조(외국 시민권 취득에 따른 박탈)입니다.

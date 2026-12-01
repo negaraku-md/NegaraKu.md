@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: 'Bất kỳ ai muốn xác nhận cách thủ đắc quốc tịch Malaysia — cha mẹ của trẻ sơ sinh, vợ/chồng người nước ngoài của công dân, người không phải công dân đã cư trú lâu dài và người không quốc tịch — theo Phần III của Hiến pháp Liên bang.'
+  how: 'Ba con đường theo hiến định: đương nhiên theo luật khi sinh ra (Điều 14 và Phụ lục thứ Hai — một đứa trẻ là công dân chỉ khi tư cách của cha mẹ đủ điều kiện, hoặc theo quy định chống tình trạng không quốc tịch, không phải chỉ vì nơi sinh); đăng ký theo đơn (Điều 15, 15A và 16 — vợ người nước ngoài của một công dân, con chưa thành niên, hoặc người sinh ra trước Merdeka); và nhập tịch (Điều 19 — người trưởng thành không phải công dân đã cư trú lâu dài, theo quyền tùy nghi của Chính phủ). Mọi người nộp đơn từ 18 tuổi trở lên đều phải tuyên thệ trung thành.'
+  cost: 'Quốc tịch do Hiến pháp xác định và do JPN xử lý — hãy xác nhận các mẫu đơn, giấy tờ và mọi khoản lệ phí hiện hành với Cục Đăng ký Quốc gia (jpn.gov.my).'
+  watch: 'Chỉ riêng việc sinh ra tại Malaysia không trao quốc tịch — điều quan trọng là tư cách của cha mẹ tại thời điểm sinh (trừ quy định chống tình trạng không quốc tịch), và Malaysia không cho phép hai quốc tịch. Bản sửa đổi 2024 cho phép người mẹ là công dân trao quốc tịch cho con sinh ra ở nước ngoài; nó không có hiệu lực hồi tố và ngày bắt đầu có hiệu lực do Chính phủ ấn định — hãy xác nhận tình trạng hiện tại và con đường nào áp dụng cho trường hợp của bạn với JPN.'
+  next: 'Nếu bạn đang cân nhắc việc từ bỏ quốc tịch, hay cách hai quốc tịch được xử lý, hãy xem bài về từ bỏ quốc tịch Malaysia, và cách Hiến pháp được sửa đổi; đối với mẫu đơn và các thủ tục tại quầy, hãy bắt đầu với Cục Đăng ký Quốc gia (jpn.gov.my).'
 ---
 
 Một trẻ sơ sinh sinh ra ở Kuala Lumpur và một trẻ sơ sinh sinh ra ở London cho cha mẹ Malaysia không nhất thiết bắt đầu với cùng một tư cách quốc tịch. Lý do nằm ở vài từ trong Phụ lục thứ Hai của Hiến pháp Liên bang — và cho đến gần đây, ở chỉ một từ: "cha".

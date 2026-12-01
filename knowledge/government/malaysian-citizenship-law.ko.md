@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: '말레이시아 시민권이 어떻게 취득되는지 확인하려는 모든 사람 — 신생아의 부모, 시민의 외국인 배우자, 오래 거주한 비시민, 무국적자 — 을 위한 것으로, 연방헌법 제III부에 따릅니다.'
+  how: '세 가지 헌법상 경로가 있습니다. 출생 시 법률의 효력에 의한 방법(제14조와 제2부칙 — 아동은 출생지만으로가 아니라 부모 중 한 명의 지위가 요건을 충족하거나 무국적 방지 규정에 해당할 때에만 시민이 됩니다), 신청에 의한 등록(제15조·제15A조·제16조 — 시민의 외국인 아내, 미성년 자녀, 또는 Merdeka 이전에 태어난 사람), 그리고 귀화(제19조 — 오래 거주한 비시민 성인, 정부의 재량에 따름)입니다. 18세 이상인 모든 신청자는 충성 선서를 합니다.'
+  cost: '시민권은 헌법이 정하고 JPN이 처리합니다 — 현재의 양식, 서류, 수수료는 국가등록국(National Registration Department, jpn.gov.my)에 확인하십시오.'
+  watch: '말레이시아에서 태어났다는 사실만으로는 시민권이 부여되지 않습니다 — 중요한 것은 출생 당시 부모의 지위이며(무국적 방지 조항은 예외), 말레이시아는 이중국적을 허용하지 않습니다. 2024년 개정은 시민권자 모(母)가 해외에서 태어난 자녀에게 시민권을 줄 수 있게 하지만, 소급 적용되지 않으며 그 발효 시기는 정부가 정합니다 — 현재 상태와 자신의 경우에 어느 경로가 적용되는지는 JPN에 확인하십시오.'
+  next: '시민권 포기나 이중국적이 어떻게 다뤄지는지를 저울질하고 있다면, 말레이시아 시민권 포기와 헌법이 개정되는 방식을 참고하십시오. 양식과 창구 업무는 국가등록국(National Registration Department, jpn.gov.my)에서 시작하십시오.'
 ---
 
 쿠알라룸푸르(Kuala Lumpur)에서 태어난 아기와 말레이시아인 부모에게서 런던(London)에서 태어난 아기가 반드시 같은 시민권 지위로 출발하는 것은 아닙니다. 그 이유는 연방헌법 제2부칙의 몇 마디에 — 그리고 최근까지는, 단 한 단어에 — 있습니다. 바로 "부(bapa)"입니다.

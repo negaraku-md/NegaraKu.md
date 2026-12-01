@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: 'Egresados del SPM y padres que eligen una ruta posterior al SPM hacia un grado — STPM, Matrikulasi, Foundation (Asasi), A-Levels o un Diploma.'
+  how: 'El organismo que gestiona cada ruta decide casi todo lo que viene después: el STPM lo fija un consejo nacional de exámenes (MPM), no lleva cuota y es ampliamente transferible; el Matrikulasi lo gestiona directamente el Ministerio de Educación y tiene una cuota de admisión declarada del 90% Bumiputera / 10% no Bumiputera; un Foundation (Asasi) lo fija la propia universidad y alimenta principalmente el grado de esa misma universidad; los A-Levels los fija Cambridge, no llevan cuota y permiten la libre elección de asignaturas; un Diploma es vocacional, con su propia categoría de admisión en la UPU o transferencia de créditos. Las cinco desembocan en la admisión a un grado — a través de la UPU para las universidades públicas, o mediante solicitud directa en las privadas.'
+  cost: 'Varía mucho según la ruta y la institución, desde plazas públicas casi gratuitas hasta las tarifas de un colegio privado — confirme las tarifas y la admisión del ciclo actual con el MPM, la División de Matriculación o el colegio o universidad concretos.'
+  watch: 'Un resultado de Foundation está ligado en su mayoría a la universidad que lo ofrece — compruebe si se transfiere a otra parte antes de comprometerse; y la cuota, el número de plazas y los criterios de elegibilidad se fijan de nuevo en cada ciclo de admisión, así que confirme la sesión actual en lugar de basarse en cifras pasadas.'
+  next: 'Haga coincidir la ruta con el lugar donde desea estudiar, y luego sopese la admisión a una universidad pública a través de la UPU frente a solicitar directamente en una universidad privada; confirme los términos del ciclo actual con el MPM (mpm.edu.my), la División de Matriculación (moe.gov.my) o la UPU (online.mohe.gov.my).'
 ---
 
 Dos estudiantes salen de la misma sala del SPM con resultados casi idénticos.

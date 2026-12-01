@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: '학위 과정으로 가는 SPM 이후의 경로 — STPM, Matrikulasi, Foundation (Asasi), A-Levels 또는 Diploma — 를 고르는 SPM 졸업생과 학부모.'
+  how: '이후의 대부분은 그 경로의 운영 주체가 정합니다. STPM은 국가시험위원회(MPM)가 주관하며 쿼터가 없고 폭넓게 통용됩니다. Matrikulasi는 교육부(Ministry of Education)가 직접 운영하며 Bumiputera 90% / 비Bumiputera 10%라는 입학 쿼터 정책을 둡니다. Foundation (Asasi)은 대학이 자체적으로 정하며 주로 그 대학 자신의 학위 과정으로 이어집니다. A-Levels는 Cambridge가 출제하고 쿼터가 없으며 과목을 자유롭게 선택할 수 있습니다. Diploma는 직업 과정으로, 고유의 UPU 입학 범주나 학점 인정 제도를 가집니다. 다섯 경로 모두 학위 입학으로 이어집니다 — 공립대학은 UPU를 통해, 사립대학은 직접 지원을 통해.'
+  cost: '경로와 기관에 따라 거의 무상인 정부 지원 자리부터 사립 칼리지 학비까지 크게 다릅니다 — 현재 모집 주기의 학비와 입학 정원은 MPM, Matrikulasi 부서, 또는 해당 칼리지나 대학에 확인하십시오.'
+  watch: 'Foundation 성적은 대개 그것을 제공하는 대학에 묶여 있습니다 — 결정하기 전에 다른 곳으로 인정되는지 확인하십시오. 그리고 쿼터, 입학 정원, 자격 요건은 입학 주기마다 새로 정해지므로, 과거 수치에 의존하지 말고 현재 모집 주기를 확인하십시오.'
+  next: '경로를 자신이 공부하고 싶은 곳에 맞춘 뒤, UPU를 통한 공립대학 입학과 사립대학 직접 지원을 견주어 보십시오. 현재 모집 주기의 조건은 MPM(mpm.edu.my), Matrikulasi 부서(moe.gov.my) 또는 UPU(online.mohe.gov.my)에 확인하십시오.'
 ---
 
 두 학생이 거의 동일한 성적으로 같은 SPM 시험장을 나섭니다. 18개월 후, 한 명은 국가 위원회가 채점하는 정부 시험을 치르고 있습니다. 다른 한 명은 케임브리지에서 정한 교과과정을 따르는 칼리지 교실 안에 있습니다. 세 번째 학생은 국가 시험을 아예 치르지 않습니다 — 그의 대학 예비 성적 전체가 이미 등록한 대학교에 의해 결정됩니다. 이들 중 누구도 잘못한 것이 없습니다. 단지 서로 다른 방을 골랐을 뿐입니다.

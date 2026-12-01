@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: 'Cualquier persona que quiera confirmar cómo se adquiere la ciudadanía malasia — padres de un recién nacido, cónyuges extranjeros de ciudadanos, no ciudadanos residentes de larga duración y personas apátridas — en virtud de la Parte III de la Constitución Federal.'
+  how: 'Tres vías constitucionales: por ministerio de la ley al nacer (Artículo 14 y el Segundo Anexo — un hijo es ciudadano solo si la condición de uno de sus progenitores lo habilita, o en virtud de la norma contra la apatridia, no por el solo lugar de nacimiento); por registro mediante solicitud (Artículos 15, 15A y 16 — la esposa extranjera de un ciudadano, un hijo menor de edad o una persona nacida antes del Merdeka); y por naturalización (Artículo 19 — adultos no ciudadanos residentes de larga duración, a discreción del Gobierno). Todo solicitante de 18 años o más presta el juramento de lealtad.'
+  cost: 'La ciudadanía la define la Constitución y la tramita el JPN — confirme los formularios, documentos y cualquier tarifa vigentes con el Departamento de Registro Nacional (jpn.gov.my).'
+  watch: 'Nacer en Malasia por sí solo no confiere la ciudadanía — lo que importa es la condición de los progenitores en el momento del nacimiento (salvo la disposición contra la apatridia), y Malasia no permite la doble ciudadanía. La enmienda de 2024 permite a una madre ciudadana transmitir la ciudadanía a un hijo nacido en el extranjero; no es retroactiva y su entrada en vigor la fija el Gobierno — confirme con el JPN la situación actual y qué vía se aplica a su caso.'
+  next: 'Si está sopesando renunciar a la ciudadanía, o cómo se trata la doble nacionalidad, consulte la renuncia a la ciudadanía malasia y cómo se enmienda la Constitución; para formularios y trámites de mostrador, empiece por el Departamento de Registro Nacional (jpn.gov.my).'
 ---
 
 Un bebé nacido en Kuala Lumpur y un bebé nacido en Londres de padres malasios no

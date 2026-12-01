@@ -83,6 +83,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: 'Sesiapa yang ingin mengesahkan cara kewarganegaraan Malaysia diperoleh — ibu bapa bayi yang baru lahir, pasangan asing warganegara, bukan warganegara yang bermastautin lama dan orang tanpa kewarganegaraan — di bawah Bahagian III Perlembagaan Persekutuan.'
+  how: 'Tiga jalan perlembagaan: secara kuat kuasa undang-undang semasa lahir (Perkara 14 dan Jadual Kedua — seorang anak ialah warganegara hanya jika taraf seorang ibu bapa melayakkannya, atau di bawah peruntukan anti-tanpa-kewarganegaraan, bukan semata-mata kerana tempat lahir); secara pendaftaran atas permohonan (Perkara 15, 15A dan 16 — isteri asing seorang warganegara, anak di bawah umur, atau orang yang lahir sebelum Merdeka); dan secara penaturalisasian (Perkara 19 — orang dewasa bukan warganegara yang bermastautin lama, mengikut budi bicara Kerajaan). Setiap pemohon berumur 18 tahun ke atas mengangkat sumpah taat setia.'
+  cost: 'Kewarganegaraan ditakrifkan oleh Perlembagaan dan diuruskan oleh JPN — sahkan borang, dokumen dan sebarang bayaran semasa dengan Jabatan Pendaftaran Negara (jpn.gov.my).'
+  watch: 'Kelahiran di Malaysia sahaja tidak memberikan kewarganegaraan — taraf ibu bapa ketika kelahiran yang menentukan (kecuali peruntukan anti-tanpa-kewarganegaraan), dan Malaysia tidak membenarkan dwikewarganegaraan. Pindaan 2024 membenarkan ibu warganegara memberi kewarganegaraan kepada anak yang lahir di luar negara; ia tidak berkuat kuasa ke belakang dan tarikh kuat kuasanya ditetapkan oleh Kerajaan — sahkan kedudukan semasa dan jalan mana yang terpakai kepada keadaan anda dengan JPN.'
+  next: 'Jika anda sedang menimbangkan untuk melepaskan kewarganegaraan, atau cara dwikerakyatan dikendalikan, lihat pelepasan kewarganegaraan Malaysia, dan cara Perlembagaan dipinda; untuk borang dan urusan kaunter, mulakan dengan Jabatan Pendaftaran Negara (jpn.gov.my).'
 ---
 
 Seorang bayi yang lahir di Kuala Lumpur dan seorang bayi yang lahir di London

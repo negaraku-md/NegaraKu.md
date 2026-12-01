@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: 'Lepasan SPM dan ibu bapa yang memilih laluan selepas SPM menuju ijazah — STPM, Matrikulasi, Foundation (Asasi), A-Levels atau Diploma.'
+  how: 'Pihak yang mengendalikan sesuatu laluan menentukan sebahagian besar perkara yang berikutnya: STPM ditetapkan oleh majlis peperiksaan kebangsaan (MPM), tanpa kuota dan mudah diguna pakai secara meluas; Matrikulasi dikendalikan terus oleh Kementerian Pendidikan dan mempunyai kuota kemasukan yang dinyatakan sebanyak 90% Bumiputera / 10% bukan Bumiputera; Foundation (Asasi) ditetapkan oleh universiti itu sendiri dan sebahagian besarnya menyalurkan pelajar ke ijazah universiti yang sama; A-Levels ditetapkan oleh Cambridge, tanpa kuota dan membenarkan pilihan subjek secara bebas; Diploma pula bersifat vokasional, dengan kategori kemasukan UPU tersendiri atau pemindahan kredit. Kelima-limanya menyalurkan pelajar ke kemasukan ijazah — menerusi UPU bagi universiti awam, atau permohonan terus bagi universiti swasta.'
+  cost: 'Berbeza-beza mengikut laluan dan institusi, daripada tempat kerajaan yang hampir percuma sehingga yuran kolej swasta — sahkan yuran dan pengambilan kitaran semasa dengan MPM, Bahagian Matrikulasi, atau kolej atau universiti yang berkenaan.'
+  watch: 'Keputusan Foundation sebahagian besarnya terikat kepada universiti yang menawarkannya — semak sama ada ia boleh dipindahkan ke tempat lain sebelum membuat keputusan; dan kuota, bilangan pengambilan serta kelayakan ditetapkan semula pada setiap kitaran kemasukan, jadi sahkan sesi semasa dan bukan bergantung pada angka lampau.'
+  next: 'Padankan laluan dengan tempat anda ingin belajar, kemudian timbangkan kemasukan universiti awam menerusi UPU berbanding memohon terus ke universiti swasta; sahkan syarat kitaran semasa dengan MPM (mpm.edu.my), Bahagian Matrikulasi (moe.gov.my) atau UPU (online.mohe.gov.my).'
 ---
 
 Dua pelajar keluar dari dewan SPM yang sama dengan keputusan yang hampir serupa.

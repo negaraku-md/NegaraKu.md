@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["renuncia a la ciudadanía", "doble ciudadanía Malasia", "dual citizenship Malaysia", "artículo 23", "artículo 24", "Constitución Federal", "Formulario K", "Form K", "privación de ciudadanía", "JPN"]
 framework: explainer
+stayFacts:
+  who: 'Ciudadanos malasios que han adquirido, o están a punto de adquirir, la ciudadanía de otro país, y familias que poseen más de una nacionalidad.'
+  how: 'Malasia no reconoce la doble ciudadanía para los adultos. Puede renunciar voluntariamente en virtud del Artículo 23 — un adulto en pleno uso de sus facultades mentales que ya posee, o está a punto de poseer, otra ciudadanía — cumplimentando el Formulario K en persona en un mostrador de la División de Ciudadanía del JPN o en una misión malasia en el extranjero; por separado, el Artículo 24 permite al Gobierno Federal, mediante orden, privar de la ciudadanía a quien adquiere voluntariamente una ciudadanía extranjera.'
+  cost: 'Una tarifa nominal del JPN por la solicitud del Formulario K, presentada en persona con los documentos justificativos — confirme la tarifa, los formularios y la lista de documentos vigentes en jpn.gov.my.'
+  watch: 'La renuncia es permanente e irrevocable — se pierden todos los derechos y privilegios de un ciudadano. La privación en virtud del Artículo 24 se formula como una orden del Gobierno («may by order deprive»), evaluada caso por caso, no una pérdida automática en el instante en que se adquiere la ciudadanía extranjera.'
+  next: 'Para la vertiente de la adquisición — cómo se obtiene la ciudadanía — lea la visión general de la ciudadanía malasia, y confirme el procedimiento de renuncia, los formularios y los documentos vigentes con el Departamento de Registro Nacional (jpn.gov.my).'
 ---
 
 Un malasio que presta juramento para convertirse en ciudadano de otro país a menudo se sorprende al descubrir que su pasaporte azul y su MyKad ya no son válidos; no por algún acto administrativo oculto, sino porque la propia Constitución Federal (Federal Constitution) trata la doble ciudadanía como algo que no está reconocido. La cuestión gira en torno a dos disposiciones estrechamente relacionadas: el artículo 23 (renuncia voluntaria) y el artículo 24 (privación al adquirir una ciudadanía extranjera).

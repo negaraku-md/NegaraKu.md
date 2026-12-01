@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: '已取得或即将取得他国公民身份的马来西亚公民，以及持有一个以上国籍的家庭。'
+  how: '马来西亚不承认成年人拥有双重国籍。你可依据第23条自愿放弃——精神健全、已经或即将持有他国公民身份的成年人——在 JPN 公民身份组柜台或马来西亚驻外使团亲自填写 Form K；另外，第24条允许联邦政府通过命令剥夺自愿取得外国公民身份者的公民身份。'
+  cost: '办理 Form K 申请须缴付象征性的 JPN 费用，并亲自连同证明文件递交——请在 jpn.gov.my 确认当前的费用、表格及文件清单。'
+  watch: '放弃属永久且不可撤销——你将失去作为公民的一切权利与特权。第24条下的剥夺被框定为政府命令（「可通过命令剥夺」），逐案评估，而非在取得外国公民身份的那一刻自动发生的丧失。'
+  next: '关于取得的一面——公民身份如何获得——请阅读马来西亚公民身份概述，并向国民登记局（jpn.gov.my）确认当前的放弃程序、表格及文件。'
 ---
 
 一名宣誓成为他国公民的马来西亚人，往往在发现自己的蓝色护照与MyKad不再有效时感到震惊——这并非源于某项隐蔽的行政行为，而是因为《联邦宪法》本身即视双重国籍为不予承认之事。此事聚焦于两项密切相关的条文：第23条（自愿放弃）与第24条（因取得外国公民身份而被剥夺）。

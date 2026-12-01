@@ -84,6 +84,12 @@ relations:
 related: ["federal-constitution", "jpn", "constitutional-amendment", "imigresen"]
 keywords: ["kewarganegaraan Malaysia", "Malaysian citizenship", "Perkara 14 Perlembagaan", "Bahagian III Perlembagaan Persekutuan", "kewarganegaraan secara pendaftaran", "penaturalisasian Malaysia", "Perkara 19 naturalisation", "pasangan asing kewarganegaraan", "anak tanpa kewarganegaraan", "pindaan Perlembagaan 2024 kewarganegaraan"]
 framework: rules
+stayFacts:
+  who: '任何需要确认马来西亚公民身份如何取得的人——新生儿的父母、公民的外籍配偶、长期居留的非公民，以及无国籍人士——依据《联邦宪法》第三部分。'
+  how: '宪法规定三条途径：出生时依法自动取得（第14条及第二附表——子女只有在父母一方的身份符合条件时，或依据防止无国籍的条款，才成为公民，而非仅凭出生地）；经申请注册登记取得（第15、15A、16条——公民的外籍妻子、未成年子女，或独立（Merdeka）前出生者）；以及入籍归化（第19条——长期居留的成年非公民，由政府酌情决定）。凡年满18岁的申请人均须宣读效忠誓言。'
+  cost: '公民身份由《宪法》界定，由 JPN 办理——请向国民登记局（jpn.gov.my）确认当前的表格、文件及任何费用。'
+  watch: '仅在马来西亚出生并不赋予公民身份——关键在于出生时父母一方的身份（防止无国籍的条款除外），而且马来西亚不允许双重国籍。2024年修正案允许公民母亲将公民身份赋予在海外出生的子女；它不具追溯效力，其生效日期由政府指定——请向 JPN 确认当前状况以及哪条途径适用于你的情况。'
+  next: '如果你正在考虑放弃公民身份，或双重国籍如何处理，请参阅放弃马来西亚公民身份，以及《宪法》如何修订；关于表格与柜台事务，请从国民登记局（jpn.gov.my）开始。'
 ---
 
 一个在吉隆坡出生的婴儿和一个在伦敦出生、父母皆为马来西亚人的

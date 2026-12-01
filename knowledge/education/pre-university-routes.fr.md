@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: 'Les diplômés du SPM et leurs parents qui choisissent une voie post-SPM vers une licence — STPM, Matrikulasi, Foundation (Asasi), A-Levels ou un Diploma.'
+  how: 'L''administrateur de chaque voie détermine l''essentiel de ce qui suit : le STPM est fixé par un conseil national des examens (MPM), ne comporte aucun quota et est largement transférable ; la Matrikulasi est gérée directement par le ministère de l''Éducation et applique un quota d''admission annoncé de 90 % Bumiputera / 10 % non-Bumiputera ; une Foundation (Asasi) est fixée par l''université elle-même et alimente surtout les propres programmes de licence de cette même université ; les A-Levels sont fixés par Cambridge, ne comportent aucun quota et laissent le libre choix des matières ; un Diploma est professionnel, avec sa propre catégorie d''admission à l''UPU ou un transfert de crédits. Les cinq débouchent sur l''admission en licence — par l''UPU pour les universités publiques, ou par candidature directe pour les privées.'
+  cost: 'Varie largement selon la voie et l''établissement, des places publiques quasi gratuites aux frais des collèges privés — confirmez les frais et les admissions du cycle en cours auprès du MPM, de la Division de la matriculation ou du collège ou de l''université concerné.'
+  watch: 'Le résultat d''une Foundation est le plus souvent lié à l''université qui la propose — vérifiez s''il est transférable ailleurs avant de vous engager ; et le quota, le nombre de places et les conditions d''admissibilité sont redéfinis à chaque cycle d''admission, alors confirmez la session en cours plutôt que de vous fier à des chiffres passés.'
+  next: 'Adaptez la voie au lieu où vous souhaitez étudier, puis mettez en balance l''admission à une université publique par l''UPU et la candidature directe à une université privée ; confirmez les conditions du cycle en cours auprès du MPM (mpm.edu.my), de la Division de la matriculation (moe.gov.my) ou de l''UPU (online.mohe.gov.my).'
 ---
 
 Deux étudiants sortent de la même salle du SPM avec des résultats quasi

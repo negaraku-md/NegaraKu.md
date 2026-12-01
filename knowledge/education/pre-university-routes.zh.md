@@ -100,6 +100,12 @@ images:
     credit: PeaceSeekers / Wikimedia Commons
     license: CC BY 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Bangunan_Makmal_Fakulti_Sains_dan_Teknologi_UKM.jpg
+stayFacts:
+  who: '正在为 SPM 之后升读学位选择路线的 SPM 毕业生及家长——STPM、Matrikulasi、Foundation（Asasi）、A-Levels 或 Diploma。'
+  how: '路线的主办机构决定了之后的大部分安排：STPM 由全国考试理事会（MPM）主办，不设固打，认受性广、可移植性高；Matrikulasi 由教育部直接管理，设有明订的 90% 土著（Bumiputera）／10% 非土著招生固打；Foundation（Asasi）由大学自行开办，主要输送学生进入该大学自己的学位课程；A-Levels 由 Cambridge 制定，不设固打，科目可自由选择；Diploma 属职业技能导向，有其自有的 UPU 招生类别或学分转移。五条路线最终都通往学位招生——公立大学经由 UPU，私立大学则以直接申请的方式进入。'
+  cost: '依路线与院校不同而差异很大，从近乎免费的政府学额到私立学院的学费不等——请向 MPM、Matriculation Division，或具体的学院或大学确认当前招生周期的学费与招生安排。'
+  watch: 'Foundation 的成绩大多与开办它的大学绑定——在决定之前，先确认它能否转往他校；而固打、招生名额与报读资格每个招生周期都会重新设定，因此请确认当前学年的情况，而非依赖以往的数字。'
+  next: '先将路线与你想就读的地方匹配，再权衡经 UPU 升读公立大学与直接申请私立大学这两种选择；请向 MPM（mpm.edu.my）、Matriculation Division（moe.gov.my）或 UPU（online.mohe.gov.my）确认当前周期的条款。'
 ---
 
 两名学生从同一间 SPM 考场走出来，成绩几乎不相上下。十八个月后，一个正在

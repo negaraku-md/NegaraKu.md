@@ -77,6 +77,12 @@ relations:
 related: ["malaysian-citizenship-by-registration", "registering-a-malaysian-born-abroad", "immigration-department-jim"]
 keywords: ["melepaskan kewarganegaraan", "dwikewarganegaraan Malaysia", "Perkara 23", "Perkara 24", "Perlembagaan Persekutuan", "Borang K", "pelucutan kewarganegaraan", "JPN"]
 framework: explainer
+stayFacts:
+  who: 'Công dân Malaysia đã có, hoặc sắp có, quốc tịch của một nước khác, và các gia đình đang giữ nhiều hơn một quốc tịch.'
+  how: 'Malaysia không công nhận hai quốc tịch đối với người trưởng thành. Bạn có thể tự nguyện từ bỏ theo Điều 23 — một người trưởng thành minh mẫn đã có, hoặc sắp có, một quốc tịch khác — bằng cách hoàn tất Form K và đích thân có mặt tại quầy Bộ phận Quốc tịch của JPN hoặc một cơ quan đại diện Malaysia ở nước ngoài; riêng biệt, Điều 24 cho phép Chính phủ Liên bang, bằng mệnh lệnh, tước quốc tịch của một công dân tự nguyện nhận quốc tịch nước ngoài.'
+  cost: 'Một khoản lệ phí JPN tượng trưng cho hồ sơ Form K, nộp đích thân kèm các giấy tờ chứng minh — hãy xác nhận lệ phí, mẫu đơn và danh mục giấy tờ hiện hành trên jpn.gov.my.'
+  watch: 'Việc từ bỏ mang tính vĩnh viễn và không thể thu hồi — bạn mất mọi quyền và đặc quyền của một công dân. Việc tước quốc tịch theo Điều 24 được diễn đạt như một mệnh lệnh của chính phủ («may by order deprive» — có thể bằng mệnh lệnh để tước quốc tịch), được đánh giá theo từng trường hợp, chứ không phải một sự mất quốc tịch tự động ngay khi nhận quốc tịch nước ngoài.'
+  next: 'Về phía thủ đắc — cách quốc tịch được giành lấy — hãy đọc bài tổng quan về quốc tịch Malaysia, và xác nhận thủ tục từ bỏ, mẫu đơn và giấy tờ hiện hành với Cục Đăng ký Quốc gia (jpn.gov.my).'
 ---
 
 Một công dân Malaysia tuyên thệ trở thành công dân của một nước khác thường ngạc nhiên khi phát hiện hộ chiếu xanh và MyKad của mình không còn hiệu lực — không phải vì một hành vi hành chính ẩn giấu nào, mà vì chính Hiến pháp Liên bang coi hai quốc tịch là điều không được công nhận. Vấn đề này tập trung vào hai điều khoản gắn bó chặt chẽ với nhau: Điều 23 (từ bỏ tự nguyện) và Điều 24 (tước quốc tịch khi có được quốc tịch nước ngoài).
