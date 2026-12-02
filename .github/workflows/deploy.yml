@@ -12,6 +12,9 @@ on:
     paths-ignore:
       - 'analytics/**'
       - 'campaigns/**'
+      # Planning/strategy docs are never built into the site, so a docs-only
+      # change must not trigger a full rebuild+redeploy.
+      - 'docs/**'
   workflow_dispatch:
     inputs:
       maintenance:
