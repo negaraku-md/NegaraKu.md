@@ -64,8 +64,8 @@ not core features.
   "体验·Experience" rail on food/festival/tourism hubs (`scenarios.ts`, 11 scenes);
   **festival "at a glance" cards** (`festivalFacts`, 16 festivals × 13 langs);
   **dish cards** (`dishFacts`, all 33 discrete dishes × 13 langs); **drink layer**
-  (`drinkFacts`): flagship pilot (teh-tarik/sirap-bandung/milo-dinosaur) + tranche 2
-  (5 drinks) = **8 drinks × 13 langs**; **kopi-lingo-decoder** interactive tool.
+  (`drinkFacts`): flagship pilot → **now the full 23 drinks × 13 langs** (5 families);
+  **kopi-lingo-decoder** interactive tool.
 - **Malaysia tools hub** — `/tools` + flagship **income-tax / PCB calculator**
   (`src/lib/tax/incomeTax.ts`, 19 passing tests).
 - **llms.txt curated map** (566 KB → ~104 KB) — pillars-per-category + hub drilldown.
@@ -156,9 +156,10 @@ best-in-class; the gap is **off-page** (third-party citations, backlinks, domain
 ---
 
 ## 🍜 吃喝玩乐 content continuation — [me], no blockers
-- [ ] **喝 Drink** — widen beyond the 8 live drinks (barley / sng bao, Penang nutmeg
-  juice, bubble tea, ais kacang/ABC, lassi) via the same hub→spoke method; then
-  source drink hero images (Wikimedia → sharp → webp).
+- [x] **喝 Drink — DONE (verified 2026-12-02): 23 drinks × 13 langs**, every one carrying a
+  `drinkFacts` card, grouped into 5 families on the `/drinks` topic page (`src/lib/drinks.ts`:
+  tea/cooler/juice/malt/modern). 15 have free-licensed Wikimedia heroes; nutmeg-juice + barley
+  deliberately image-skipped (no genuine free photo exists). **Layer saturated — do not re-widen.**
 - [ ] **吃喝玩乐 hub consolidation** — per the entry-layer rule (hub, not a 4th pillar);
   surface the Experience rail on more hubs.
 - [x] **玩 attraction rule-cards — DONE + HELD 2026-11-19** (commits `4b46fbd52` masters
@@ -185,7 +186,10 @@ best-in-class; the gap is **off-page** (third-party citations, backlinks, domain
   content ported across 13 langs → **needs per-pair go-ahead** before touching live articles.
 - [ ] **[you/ashton-tan]** Optional human review of the ~196 sensitive articles per
   language (published AI-assisted under reviewer `ashton-tan`) — Arabic especially.
-- [ ] **Eight-article sprint remainder** — #2 UEC/overseas, #3 council dedup, #6 state data, #8 batik.
+- [x] **Eight-article sprint — COMPLETE** (verified 2026-12-02): UEC
+  (`education/unified-examination-certificate-uec`), batik (`arts-culture/batik`), state data
+  (`states/local-councils`), councils (`government/mp-adun-or-local-council`) all live × 13 langs.
+  Any council *dedup* folds into the Tier-1/2 dedup item above (needs per-pair go-ahead).
 
 ---
 
@@ -236,7 +240,7 @@ best-in-class; the gap is **off-page** (third-party citations, backlinks, domain
 ---
 
 ## ✅ Recently completed (for context)
-- **喝 Drink pilot + tranche 2** (8 drinks × 13 langs) · **dish cards** (33 × 13) ·
+- **喝 Drink layer** (23 drinks × 13 langs, 5 families) · **dish cards** (33 × 13) ·
   **festival cards** (16 × 13) · **scenario band** (11 scenes) · **kopi-lingo-decoder**.
 - **Tools hub** + income-tax/PCB calculator · **llms.txt** curation · **industries atlas**
   (46 sectors) · **sponsor funnel** · **MICHELIN subcategory** rework.
