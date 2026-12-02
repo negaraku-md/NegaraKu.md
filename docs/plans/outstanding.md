@@ -4,7 +4,7 @@ Living tracker of open work toward the mission **"let the world know about Malay
 Owner tags: **[you]** = user action (accounts, credentials, approvals — Claude can't
 do these), **[me]** = Claude.
 
-_Last updated: 2026-11-20._
+_Last updated: 2026-12-02._
 
 The product is mature: **13 languages live** (~1,380 topics × 13 ≈ 17,750 article
 files), full analytics stack, AI-friendly infra, Facebook auto-posting, a growing
@@ -27,10 +27,24 @@ not core features.
 ---
 
 ## 🟢 Held locally right now (awaiting `push`)
-- _Nothing held._ Everything through 2026-11-20 is **pushed + live + render-verified**:
-  玩 visitFacts cards (18 tourism guides ×13), tourism travel cross-links, the +5
-  Guides (library now **29**, verified live on /living + /doing-business), the Facebook
-  poster R2-OG fix, and the stayFacts 想留下 tranches A–D (27 decisions ×13).
+- _Nothing held._ Everything is **pushed + live**.
+
+## 🆕 Shipped & live since 2026-11-20 (this + recent sessions)
+- **REACH / off-page push (2026-12-02):** ✅ **1company.com reciprocal dofollow footer
+  backlink DONE+LIVE** (site-wide, via Odoo Website Builder, verified on the public page) —
+  the #1 owned-backlink gap, **closed**. ✅ **OER Commons listing SUBMITTED** (pending
+  librarian review → high-DA .org edu backlink). Awesome-list tactic confirmed abandoned
+  (self-closed Oct). Wikipedia confirmed a trap for a self-published KB (never self-link).
+  Docs: `reach-strategy-plan.md` + `owned-backlinks.md` (live tracker). CI: `docs/**` added
+  to deploy `paths-ignore` (docs changes no longer rebuild the site).
+- **stayFacts 想留下 — now 41 decisions ×13**, incl. the sensitive tranche (race/
+  constitution: pre-university-routes + 2 citizenship) shipped after ashton-tan in-chat
+  review (7ccf579e0). Settling-in + student-pathway decision layers **saturated** (verified
+  2026-12-02: int'l-students, student-pass, college-deposit, branch-campuses, degree+ACCA,
+  MUET, int'l-schools all already carry cards).
+- **OG brand-lockup redesign** (official-ratio hexagon + dark plate) FULLY LIVE (d7d4a8ef1).
+- Food pillar + MICHELIN hub + full-category image/gallery program — all LIVE (verified live,
+  nothing held).
 
 ---
 
@@ -80,8 +94,9 @@ not core features.
    journey band, all live). Extending it means a **new decision-card vertical** (e.g.
    留学/studying-in-Malaysia per the china-plan Phase 2), which is a fork to choose,
    not a silent launch — see "Next decision" below.
-3. **Owned backlinks** — the one off-page win with no platform gate (1company.com +
-   syarikat.ai link back dofollow). Both codebases are user-side. **[you]**.
+3. **Owned backlinks** — ✅ **1company.com DONE** (dofollow footer, live) + **OER Commons
+   submitted**. syarikat.ai parked (no real site). This off-page win is essentially spent;
+   the remaining distribution gates are LinkedIn/Instagram (platform credentials, **[you]**).
 
 ### ⟶ Next decision (the fork, 2026-11-20)
 The on-page content moat is **saturated** for the current verticals (settling-in,
@@ -96,8 +111,14 @@ item, so this is a genuine choice to surface, not a silent launch:
 - **B. New content vertical (deepens the moat; [me] but discretionary).** e.g. 留学 /
   studying-in-Malaysia decision cards (china-plan Phase 2), or a second embeddable widget
   (embeds = backlinks). Additive, but pushes on a non-binding constraint until A improves.
-**Recommendation: A** — specifically unblock LinkedIn (closest to done) and the owned
-backlinks (no platform gate). Both convert a small [you] action into live off-page reach.
+**Update 2026-12-02:** the ungated half of **A** is now **done** — 1company.com dofollow
+backlink is live + OER Commons submitted. What's left in A is purely **[you]**-gated
+(LinkedIn OAuth token → secret, then [me] flips the workflow; Instagram accounts + App
+Review; Wikidata/Wikipedia need Chrome + account). So the live choice is now:
+**(1)** you do one LinkedIn/IG credential step and [me] finishes it, or **(2)** pick a **B**
+content move ([me], discretionary — but note the obvious verticals, incl. 留学, already
+exist and are decision-carded, so a genuine B needs a *new* angle, not a re-run). No pure
+ungated [me] shipping task remains — the content moat is saturated.
 
 ---
 
@@ -120,7 +141,9 @@ best-in-class; the gap is **off-page** (third-party citations, backlinks, domain
 - [ ] **[me]** Wire each account + build the IG branch of the poster engine
 
 ### Owned backlinks — no platform gate
-- [ ] **[you]** Add dofollow link back from **1company.com** + **syarikat.ai** (snippet in `owned-backlinks.md`)
+- [x] **1company.com** dofollow footer backlink — **DONE+LIVE 2026-12-02** (site-wide, verified)
+- [x] **OER Commons** listing — **SUBMITTED 2026-12-02** (pending librarian review)
+- [ ] **syarikat.ai** — skip until it serves a real site (bare Apache index at last check)
 
 ### Wikipedia — playbook + COI disclosure done; execution optional
 - [ ] **[you, sparingly]** Propose only §3-passing citations via Talk-page `{{request edit}}` (`wikipedia-coi-playbook.md`). Claude drafts/assesses; never posts to article space.
