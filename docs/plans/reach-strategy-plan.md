@@ -58,23 +58,24 @@ license, which matters for Tier 3.
   well-formed. Do **not** mass-add `official website → negaraku.md` to unrelated
   items (that is linkspam by another name). Internal, low-volume quality work.
 
-### Tier 2 — Earned, legitimate backlinks (RECOMMENDED FIRST; outward-facing → per-submission approval)
-Real, welcome listings on neutral directories. Each submission is a PR/issue/form
-you approve before it posts.
+### Tier 2 — Earned, legitimate backlinks (outward-facing → per-submission approval)
 
-**Concrete candidates (verified to exist 2026-12-02):**
+> **Reconciled with [owned-backlinks.md](owned-backlinks.md) (live audit 2026-12-02).**
+> The owned backlinks (GitHub repo + README, HF dataset card, Wikidata P856/P973) are
+> **done**. The small **awesome-list tactic was tried and self-withdrawn** (renyi#6,
+> jerrychong#111 — closed by ashton-tan 2026-10-27). **Do not re-run awesome-list
+> submissions** (incl. Sinar/awesome-dotmy — same class) without a fresh explicit call.
 
-| Target | Fit | Route | Notes |
-|---|---|---|---|
-| [Sinar/awesome-dotmy-opendata-resources](https://github.com/Sinar/awesome-dotmy-opendata-resources) | **Strong** — Malaysia-centric open data/guides/resources, CC-BY-SA | PR to README | Credible civic-tech org (Sinar Project); same license family |
-| [jerrychong25/awesome-malaysia](https://github.com/jerrychong25/awesome-malaysia) | Medium — Malaysian tech resources (APIs, open data) | PR / issue | Add under an "open data / knowledge" category |
-| [itschrislow/awesome-stuff](https://github.com/itschrislow/awesome-stuff) | Weak — dev-focused | PR | Only if a knowledge/reference section fits |
-| [OER Commons](https://oercommons.org) | **Strong** — open submission, requires open license (we have CC BY-SA 4.0) | Submit content | Positions NegaraKu as an OER; durable .edu-adjacent authority |
+**The two Tier-2 moves that are actually worth it:**
 
-**Method per target:** read its CONTRIBUTING / inclusion criteria first; write a
-single, honest, non-promotional entry (what it is, the CC BY-SA 4.0 license, the
-13-language + AI-friendly angle); submit; never spam multiple lists with identical
-boilerplate. Quality over volume.
+| Move | Why it beats a directory PR | Status |
+|---|---|---|
+| **1company.com → negaraku.md reciprocal dofollow footer link** | Dofollow link from the sponsor's own related domain = real authority transfer, zero spam risk; relationship already public ("Sponsored by 1company") but unreciprocated | ❌ still missing (verified 2026-12-02); **#1 win**. 1company.com codebase is outside this repo → user-side unless pointed at it |
+| **[OER Commons](https://oercommons.org) listing** | Educational-resource repository, not an awesome-list; an openly-licensed (CC BY-SA 4.0) KB is a *native* fit, not promotional | 🆕 drafted in [owned-backlinks.md §4](owned-backlinks.md); needs your OER Commons account to submit |
+
+**Method:** one honest, non-promotional entry per target; the CC BY-SA 4.0 +
+13-language + AI-friendly angle; never identical boilerplate across many lists.
+Quality over volume — the opposite of the withdrawn awesome-list spray.
 
 ### Tier 3 — Wikipedia, the compliant way (high-effort, low-yield, optional)
 - **Talk-page proposals with COI disclosure** — only for the *few* articles where
@@ -97,10 +98,12 @@ boilerplate. Quality over volume.
 
 ## Recommended first action
 
-**Start Tier 2** — I draft the vetted submissions (Sinar list + OER Commons first,
-as the strongest fits), show you each entry text, and submit **only** the ones you
-approve. Tier 1 Wikidata quality-deepening can run in parallel as internal work.
-Tier 3 is opt-in later.
+**Land the 1company.com reciprocal footer link** (the #1 owned gap) — ready-to-paste
+dofollow snippet is in [owned-backlinks.md §1](owned-backlinks.md). If the assistant
+can reach 1company.com's repo/CMS, it does it; otherwise it's a one-line paste on your
+side. **In parallel: OER Commons** — metadata drafted ([owned-backlinks.md §4](owned-backlinks.md)),
+submitted once you point it at (or log into) your OER Commons account. Tier 1 Wikidata
+quality-deepening is optional internal work; Tier 3 is opt-in later.
 
 ## Approval gates (outward-facing = you approve before it posts)
 - Every GitHub PR / directory submission: I show the exact entry text + target first.
