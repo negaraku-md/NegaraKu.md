@@ -313,7 +313,9 @@ export const SCENARIOS: Scenario[] = [
       es: 'Las fiestas de la cosecha de Borneo',
       fr: 'Les fêtes des récoltes de Bornéo',
     },
-    hubs: ['arts-culture'],
+    // Surfaced on 'states' too: half the steps funnel into Sarawak + Sabah, so
+    // "Borneo's harvest festivals" is an honest hook→depth doorway on the states hub.
+    hubs: ['arts-culture', 'states'],
     steps: [
       { cat: 'arts-culture', slug: 'gawai-dayak' },
       { cat: 'arts-culture', slug: 'kaamatan' },
