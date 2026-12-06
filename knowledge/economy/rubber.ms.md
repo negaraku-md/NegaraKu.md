@@ -11,45 +11,49 @@ tier: "4"
 mode: "practical"
 contentType: "data"
 
-answer: "Malaysia bukan lagi penanam getah utama — pengeluaran negara adalah 386,512 tan pada 2024 dan pengeluaran bulanan sejak itu telah jatuh kepada sekitar 20,000 tan. Namun ia kekal sebagai pengeluar sarung tangan getah terbesar di dunia: sarung tangan bernilai RM1.2 bilion eksport pada Mei 2026 dan secara konsisten merupakan eksport berasaskan getah tunggal terbesar negara. Industri ini kini beroperasi sebahagian besarnya berasaskan getah import dan lateks sintetik, bukan pokok-pokok Malaysia."
+answer: "Malaysia bukan lagi penanam getah utama — pengeluaran negara adalah 386,512 tan pada 2024, dan pengeluaran bulanan terkini berlegar sekitar 30,000 tan (31,657 tan pada September 2026). Namun ia kekal sebagai pengeluar sarung tangan getah terbesar di dunia: sarung tangan bernilai RM1.3 bilion eksport pada September 2026 dan secara konsisten merupakan eksport berasaskan getah tunggal terbesar negara. Industri ini kini beroperasi sebahagian besarnya berasaskan getah import dan lateks sintetik, bukan pokok-pokok Malaysia."
 keyTakeaways:
-  - "Pengeluaran getah asli adalah 386,512 tan pada 2024; pengeluaran bulanan pada Mei 2026 adalah 20,198 tan, 16.7% lebih rendah berbanding tahun sebelumnya (DOSM)"
-  - "Pekebun kecil menghasilkan majoriti besar tanaman ini — 89.4% pada Mei 2026, berbanding 10.6% daripada ladang"
-  - "Malaysia mengeksport 28,741 tan getah asli pada Mei 2026 — lebih daripada yang dihasilkannya pada bulan tersebut, kerana perdagangan ini bergantung kepada bahan import dan stok selain tanaman domestik"
+  - "Pengeluaran getah asli adalah 386,512 tan pada 2024; pengeluaran bulanan pada September 2026 adalah 31,657 tan, 18.8% lebih tinggi berbanding tahun sebelumnya (DOSM)"
+  - "Pekebun kecil menghasilkan majoriti besar tanaman ini — 89.5% pada September 2026, berbanding 10.5% daripada ladang"
+  - "Malaysia mengeksport 29,438 tan getah asli pada September 2026, hampir dengan 31,657 tan yang dihasilkannya — perdagangan ini bergantung kepada bahan import dan stok selain tanaman domestik"
   - "Jumlah getah asli yang tersedia untuk kegunaan hiliran dan eksport mencapai 1.06 juta tan pada 2024, jauh melebihi pengeluaran domestik"
-  - "Sarung tangan bernilai RM1.2 bilion eksport pada Mei 2026 dan secara konsisten merupakan barisan eksport berasaskan getah terbesar"
+  - "Sarung tangan bernilai RM1.3 bilion eksport pada September 2026 dan secara konsisten merupakan barisan eksport berasaskan getah terbesar"
   - "Produk lateks — sarung tangan, kondom, kateter, benang lateks — merangkumi kira-kira 80% daripada nilai eksport getah Malaysia (MIDA)"
 appliesTo: "Sesiapa yang memerlukan gambaran peringkat orientasi, bersumber, tentang sektor getah Malaysia: tanaman ladang, aliran perdagangan dan industri pembuatan sarung tangan yang kini mendominasinya."
 
 lang: "ms"
 masterLanguage: "en"
 translationStatus: "in-sync"
-sourceContentHash: "0020c8d13fc47636"
+sourceContentHash: "3bd812bdba96e6a8"
 
 status: "published"
 aiAssisted: true
 reviewer: null
-reviewed: "2026-07-25"
-reviewDue: 2027-01-24
+reviewed: "2026-12-06"
+reviewDue: 2027-06-06
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-24
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-12-06
+    change: "Angka bulanan dikemas kini kepada Statistik Getah Bulanan DOSM September 2026 — pengeluaran, pecahan pekebun kecil/ladang, stok, eksport getah asli dan destinasi, nilai eksport sarung tangan getah, harga purata dan pengeluaran suku ketiga 2026."
+    reviewer: null
 sensitivity: "none"
 
-updated: 2026-07-24
+updated: 2026-12-06
 sources:
+  - title: "Statistik Getah Bulanan, Malaysia, September 2026 (Monthly Rubber Statistics, Malaysia, September 2026)"
+    url: "https://www.dosm.gov.my/uploads/release-content/file_20261110110033.pdf"
+    publisher: "Jabatan Perangkaan Malaysia (DOSM)"
+    date: "2026-11"
   - title: "Statistik Getah Bulanan, Mei 2026 (Monthly Rubber Statistics, May 2026)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-may2026"
     publisher: "Jabatan Perangkaan Malaysia (DOSM)"
     date: "2026-07"
-  - title: "Statistik Getah Bulanan, April 2026 (Monthly Rubber Statistics, April 2026)"
-    url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-apr2026"
-    publisher: "Jabatan Perangkaan Malaysia (DOSM)"
-    date: "2026-06"
   - title: "Statistik Getah Bulanan, Disember 2025 (Monthly Rubber Statistics, December 2025)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-december-2025"
     publisher: "Jabatan Perangkaan Malaysia (DOSM)"
@@ -84,14 +88,16 @@ keywords: ["Malaysia rubber industry", "natural rubber production Malaysia", "ru
 framework: data-reference
 ---
 
-Pada Mei 2026, Malaysia menghasilkan 20,198 tan getah asli — dan mengeksport
-28,741 tan daripadanya. Negara ini menghantar keluar lebih banyak getah mentah
-berbanding yang dihasilkan oleh pokok-pokoknya sendiri pada bulan tersebut.
+Pada 2024, Malaysia menghasilkan 386,512 tan getah asli — namun jumlah yang
+tersedia untuk kilang-kilang hiliran dan perdagangan eksportnya pada tahun itu
+mencapai 1.06 juta tan, hampir tiga kali ganda hasil tuaian negara. Negara ini
+memproses dan menghantar keluar jauh lebih banyak getah berbanding yang
+dihasilkan oleh pokok-pokoknya sendiri.
 
-Satu baris itu sahaja merangkumi keseluruhan kisah industri getah Malaysia
-moden. Tanaman getah yang pernah mentakrifkan negara ini telah menyusut
-menjadi perdagangan pekebun kecil yang sederhana, sementara kilang-kilang di
-peringkat hiliran telah berkembang menjadi perniagaan global yang tidak lagi
+Jurang itulah keseluruhan kisah industri getah Malaysia moden. Tanaman getah
+yang pernah mentakrifkan negara ini telah menyusut menjadi perdagangan pekebun
+kecil yang sederhana — 31,657 tan pada September 2026 — sementara kilang-kilang
+di peringkat hiliran telah berkembang menjadi perniagaan global yang tidak lagi
 bergantung kepadanya.
 
 ## Sepintas lalu
@@ -99,12 +105,12 @@ bergantung kepadanya.
 | Metrik | Nilai | Tempoh | Sumber |
 | --- | --- | --- | --- |
 | Pengeluaran getah asli | 386,512 tan (367,238 t getah kering, 19,274 t lateks) | Tahun penuh 2024 | Kementerian Perladangan dan Komoditi |
-| Pengeluaran bulanan | 20,198 tan (−16.7% berbanding tahun sebelumnya) | Mei 2026 | DOSM |
-| Pekebun kecil berbanding ladang | 89.4% / 10.6% | Mei 2026 | DOSM |
-| Eksport getah asli | 28,741 tan | Mei 2026 | DOSM |
-| Pasaran eksport getah asli utama | China 42.7%, Jerman 14.6%, AS 11.2% | Mei 2026 | DOSM |
-| Stok penutup | 122,658 tan | Mei 2026 | DOSM |
-| Eksport sarung tangan | RM1.2 bilion (RM1.4 bilion pada April 2026) | Mei 2026 | DOSM |
+| Pengeluaran bulanan | 31,657 tan (+18.8% berbanding tahun sebelumnya, +7.3% berbanding bulan sebelumnya) | September 2026 | DOSM |
+| Pekebun kecil berbanding ladang | 89.5% / 10.5% | September 2026 | DOSM |
+| Eksport getah asli | 29,438 tan (−11.9% berbanding bulan sebelumnya) | September 2026 | DOSM |
+| Pasaran eksport getah asli utama | China 33.4%, Jerman 18.9%, AS 8.1% | September 2026 | DOSM |
+| Jumlah stok | 142,523 tan (+5.6% berbanding bulan sebelumnya) | September 2026 | DOSM |
+| Eksport sarung tangan | RM1.3 bilion (RM1.4 bilion pada Ogos 2026) | September 2026 | DOSM |
 | Getah asli tersedia untuk kegunaan hiliran + eksport | 1.06 juta tan, daripada mana 215,816 t digunakan secara tempatan | 2024 | Kementerian Perladangan dan Komoditi |
 | Kedudukan global | Ke-7 dalam pengeluaran getah asli, ke-8 dalam penggunaan | Terkini | MIDA |
 
@@ -121,11 +127,11 @@ membeli getah untuk diproses, disebatikan dan dieksport semula, serta membeli
 lateks sintetik untuk produk yang tidak menjadikan getah asli sebagai input
 pilihan.
 
-Sementara itu, tanaman ini terus menipis. Pengeluaran suku tahunan jatuh
-daripada 117,040 tan pada suku keempat 2024 kepada 79,247 tan pada suku
-keempat 2025 — penurunan 32.3%. Pengeluaran kini sebahagian besarnya
-merupakan aktiviti pekebun kecil: ladang hanya menyumbang 10.6% daripada
-pengeluaran Mei 2026, baki daripada berdekad-dekad tanah ladang beralih
+Sementara itu, tanaman ini terus menipis. Pengeluaran suku ketiga 2026 adalah
+88,093 tan — 6.1% di bawah 93,815 tan pada suku ketiga 2025, walaupun selepas
+kenaikan bermusim 35.0% daripada suku kedua. Pengeluaran kini sebahagian
+besarnya merupakan aktiviti pekebun kecil: ladang hanya menyumbang 10.5%
+daripada pengeluaran September 2026, baki daripada berdekad-dekad tanah ladang beralih
 kepada [kelapa sawit](/economy/palm-oil-sector), yang kurang intensif buruh
 per hektar.
 
@@ -135,9 +141,9 @@ Getah mentah meninggalkan Malaysia mengikut tan. Produk getah pula
 meninggalkan mengikut bilion ringgit.
 
 - Sarung tangan dilaporkan oleh DOSM setiap bulan sebagai eksport berasaskan
-  getah yang terkemuka. Merentasi penerbitan DOSM yang dirujuk di sini,
-  nilainya berada antara RM0.9 bilion dan RM1.4 bilion sebulan (November 2025
-  hingga Mei 2026).
+  getah yang terkemuka. Ia bernilai RM1.3 bilion pada September 2026 (turun 9.5%
+  daripada RM1.4 bilion pada Ogos), produk eksport berasaskan getah asli yang
+  dominan.
 - Pada 2023, eksport sarung tangan bernilai RM11.8 bilion, atau 42.8%
   daripada jumlah eksport industri getah Malaysia sebanyak RM27.8 bilion,
   menurut jawapan parlimen oleh Kementerian Perladangan dan Komoditi.

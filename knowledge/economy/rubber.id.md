@@ -11,45 +11,49 @@ tier: "4"
 mode: "practical"
 contentType: "data"
 
-answer: "Malaysia bukan lagi penanam karet utama — produksi negara adalah 386,512 ton pada 2024 dan produksi bulanan sejak itu telah jatuh ke sekitar 20,000 ton. Namun ia tetap menjadi produsen sarung tangan karet terbesar di dunia: sarung tangan senilai RM1.2 miliar diekspor pada Mei 2026 dan secara konsisten merupakan ekspor berbasis karet tunggal terbesar negara. Industri ini kini beroperasi sebagian besar berbasis karet impor dan lateks sintetis, bukan pohon-pohon Malaysia."
+answer: "Malaysia bukan lagi penanam karet utama — produksi negara adalah 386,512 ton pada 2024, dan produksi bulanan sejak itu berkisar sekitar 30,000 ton (31,657 ton pada September 2026). Namun ia tetap menjadi produsen sarung tangan karet terbesar di dunia: sarung tangan senilai RM1.3 miliar diekspor pada September 2026 dan secara konsisten merupakan ekspor berbasis karet tunggal terbesar negara. Industri ini kini beroperasi sebagian besar berbasis karet impor dan lateks sintetis, bukan pohon-pohon Malaysia."
 keyTakeaways:
-  - "Produksi karet alam adalah 386,512 ton pada 2024; produksi bulanan pada Mei 2026 adalah 20,198 ton, 16.7% lebih rendah dibandingkan tahun sebelumnya (DOSM)"
-  - "Pekebun kecil menghasilkan mayoritas besar tanaman ini — 89.4% pada Mei 2026, dibandingkan 10.6% dari perkebunan"
-  - "Malaysia mengekspor 28,741 ton karet alam pada Mei 2026 — lebih dari yang dihasilkannya pada bulan tersebut, karena perdagangan ini bergantung pada bahan impor dan stok selain tanaman domestik"
+  - "Produksi karet alam adalah 386,512 ton pada 2024; produksi bulanan pada September 2026 adalah 31,657 ton, 18.8% lebih tinggi dibandingkan tahun sebelumnya (DOSM)"
+  - "Pekebun kecil menghasilkan mayoritas besar tanaman ini — 89.5% pada September 2026, dibandingkan 10.5% dari perkebunan"
+  - "Malaysia mengekspor 29,438 ton karet alam pada September 2026, mendekati 31,657 ton yang dihasilkannya — perdagangan ini bergantung pada bahan impor dan stok selain tanaman domestik"
   - "Total karet alam yang tersedia untuk penggunaan hilir dan ekspor mencapai 1.06 juta ton pada 2024, jauh melebihi produksi domestik"
-  - "Sarung tangan senilai RM1.2 miliar diekspor pada Mei 2026 dan secara konsisten merupakan lini ekspor berbasis karet terbesar"
+  - "Sarung tangan senilai RM1.3 miliar diekspor pada September 2026 dan secara konsisten merupakan lini ekspor berbasis karet terbesar"
   - "Produk lateks — sarung tangan, kondom, kateter, benang lateks — mencakup sekitar 80% dari nilai ekspor karet Malaysia (MIDA)"
 appliesTo: "Siapa saja yang memerlukan gambaran tingkat orientasi, bersumber, tentang sektor karet Malaysia: tanaman perkebunan, arus perdagangan, dan industri pembuatan sarung tangan yang kini mendominasinya."
 
 lang: "id"
-sourceContentHash: "0020c8d13fc47636"
+sourceContentHash: "3bd812bdba96e6a8"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
 status: "published"
 aiAssisted: true
 reviewer: null
-reviewed: "2026-07-25"
-reviewDue: 2027-01-24
+reviewed: "2026-12-06"
+reviewDue: 2027-06-06
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-24
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-12-06
+    change: "Memperbarui angka bulanan ke DOSM Monthly Rubber Statistics September 2026 — produksi, pembagian pekebun kecil/perkebunan, stok, ekspor karet alam dan tujuannya, nilai ekspor sarung tangan karet, harga rata-rata, dan produksi Q3 2026."
+    reviewer: null
 sensitivity: "none"
 
-updated: 2026-07-24
+updated: 2026-12-06
 sources:
+  - title: "Statistik Karet Bulanan, Malaysia, September 2026 (Monthly Rubber Statistics, Malaysia, September 2026)"
+    url: "https://www.dosm.gov.my/uploads/release-content/file_20261110110033.pdf"
+    publisher: "Departemen Statistik Malaysia (DOSM)"
+    date: "2026-11"
   - title: "Statistik Karet Bulanan, Mei 2026 (Monthly Rubber Statistics, May 2026)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-may2026"
     publisher: "Departemen Statistik Malaysia (DOSM)"
     date: "2026-07"
-  - title: "Statistik Karet Bulanan, April 2026 (Monthly Rubber Statistics, April 2026)"
-    url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-apr2026"
-    publisher: "Departemen Statistik Malaysia (DOSM)"
-    date: "2026-06"
   - title: "Statistik Karet Bulanan, Desember 2025 (Monthly Rubber Statistics, December 2025)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-december-2025"
     publisher: "Departemen Statistik Malaysia (DOSM)"
@@ -84,27 +88,29 @@ keywords: ["Malaysia rubber industry", "natural rubber production Malaysia", "ru
 framework: data-reference
 ---
 
-Pada Mei 2026, Malaysia menghasilkan 20,198 ton karet alam — dan mengekspor
-28,741 ton darinya. Negara ini mengirim keluar lebih banyak karet mentah
-dibandingkan yang dihasilkan oleh pohon-pohonnya sendiri pada bulan tersebut.
+Pada 2024, Malaysia menghasilkan 386,512 ton karet alam — namun volume yang
+tersedia bagi kilang-kilang hilir dan perdagangan ekspornya pada tahun itu
+mencapai 1.06 juta ton, hampir tiga kali lipat hasil panen nasional. Negara ini
+mengolah dan mengirim jauh lebih banyak karet dibandingkan yang diberikan oleh
+pohon-pohonnya sendiri.
 
-Satu baris itu saja merangkum keseluruhan kisah industri karet Malaysia
-modern. Tanaman karet yang pernah mendefinisikan negara ini telah menyusut
-menjadi perdagangan pekebun kecil yang sederhana, sementara kilang-kilang di
-tingkat hilir telah berkembang menjadi bisnis global yang tidak lagi
-bergantung padanya.
+Kesenjangan itulah keseluruhan kisah industri karet Malaysia modern. Tanaman
+karet yang pernah mendefinisikan negara ini telah menyusut menjadi perdagangan
+pekebun kecil yang sederhana — 31,657 ton pada September 2026 — sementara
+kilang-kilang di tingkat hilir telah berkembang menjadi bisnis global yang
+tidak lagi bergantung padanya.
 
 ## Sepintas lalu
 
 | Metrik | Nilai | Periode | Sumber |
 | --- | --- | --- | --- |
 | Produksi karet alam | 386,512 ton (367,238 t karet kering, 19,274 t lateks) | Tahun penuh 2024 | Kementerian Perkebunan dan Komoditas |
-| Produksi bulanan | 20,198 ton (−16.7% dibandingkan tahun sebelumnya) | Mei 2026 | DOSM |
-| Pekebun kecil dibandingkan perkebunan | 89.4% / 10.6% | Mei 2026 | DOSM |
-| Ekspor karet alam | 28,741 ton | Mei 2026 | DOSM |
-| Pasar ekspor karet alam utama | Tiongkok 42.7%, Jerman 14.6%, AS 11.2% | Mei 2026 | DOSM |
-| Stok penutup | 122,658 ton | Mei 2026 | DOSM |
-| Ekspor sarung tangan | RM1.2 miliar (RM1.4 miliar pada April 2026) | Mei 2026 | DOSM |
+| Produksi bulanan | 31,657 ton (+18.8% dibandingkan tahun sebelumnya, +7.3% dibandingkan bulan sebelumnya) | September 2026 | DOSM |
+| Pekebun kecil dibandingkan perkebunan | 89.5% / 10.5% | September 2026 | DOSM |
+| Ekspor karet alam | 29,438 ton (−11.9% dibandingkan bulan sebelumnya) | September 2026 | DOSM |
+| Pasar ekspor karet alam utama | Tiongkok 33.4%, Jerman 18.9%, AS 8.1% | September 2026 | DOSM |
+| Total stok | 142,523 ton (+5.6% dibandingkan bulan sebelumnya) | September 2026 | DOSM |
+| Ekspor sarung tangan | RM1.3 miliar (RM1.4 miliar pada Agustus 2026) | September 2026 | DOSM |
 | Karet alam tersedia untuk penggunaan hilir + ekspor | 1.06 juta ton, dari jumlah itu 215,816 t digunakan secara lokal | 2024 | Kementerian Perkebunan dan Komoditas |
 | Posisi global | Ke-7 dalam produksi karet alam, ke-8 dalam penggunaan | Terkini | MIDA |
 
@@ -121,11 +127,11 @@ membeli karet untuk diproses, dicampur, dan diekspor kembali, serta membeli
 lateks sintetis untuk produk yang tidak menjadikan karet alam sebagai input
 pilihan.
 
-Sementara itu, tanaman ini terus menipis. Produksi kuartalan jatuh
-dari 117,040 ton pada kuartal keempat 2024 menjadi 79,247 ton pada kuartal
-keempat 2025 — penurunan 32.3%. Produksi kini sebagian besar
-merupakan aktivitas pekebun kecil: perkebunan hanya menyumbang 10.6% dari
-produksi Mei 2026, sisa dari puluhan tahun lahan perkebunan beralih
+Sementara itu, tanaman ini terus menipis dari tahun ke tahun. Produksi kuartal
+ketiga 2026 adalah 88,093 ton — 6.1% di bawah 93,815 ton pada Q3 2025, bahkan
+setelah kenaikan musiman 35.0% dari kuartal kedua. Produksi kini sebagian besar
+merupakan aktivitas pekebun kecil: perkebunan hanya menyumbang 10.5% dari
+produksi September 2026, sisa dari puluhan tahun lahan perkebunan beralih
 ke [kelapa sawit](/id/economy/palm-oil-sector), yang kurang intensif tenaga kerja
 per hektar.
 
@@ -135,9 +141,9 @@ Karet mentah meninggalkan Malaysia dalam hitungan ton. Produk karet justru
 meninggalkan dalam hitungan miliar ringgit.
 
 - Sarung tangan dilaporkan oleh DOSM setiap bulan sebagai ekspor berbasis
-  karet yang terkemuka. Di seluruh publikasi DOSM yang dirujuk di sini,
-  nilainya berada antara RM0.9 miliar dan RM1.4 miliar sebulan (November 2025
-  hingga Mei 2026).
+  karet yang terkemuka. Nilainya RM1.3 miliar pada September 2026 (turun 9.5%
+  dari RM1.4 miliar pada Agustus), produk ekspor berbasis karet alam yang
+  dominan.
 - Pada 2023, ekspor sarung tangan senilai RM11.8 miliar, atau 42.8%
   dari total ekspor industri karet Malaysia sebesar RM27.8 miliar,
   menurut jawaban parlemen oleh Kementerian Perkebunan dan Komoditas.

@@ -11,45 +11,49 @@ tier: "4"
 mode: "practical"
 contentType: "data"
 
-answer: "La Malaisie n'est plus un grand producteur de caoutchouc : la production nationale s'est établie à 386,512 tonnes en 2024 et la production mensuelle est depuis tombée à environ 20,000 tonnes. Mais le pays reste le premier producteur mondial de gants en caoutchouc : les gants ont représenté RM1.2 milliard d'exportations en mai 2026 et constituent de façon constante la première exportation du pays à base de caoutchouc. L'industrie fonctionne désormais largement avec du caoutchouc importé et du latex synthétique, et non avec les arbres malaisiens."
+answer: "La Malaisie n'est plus un grand producteur de caoutchouc : la production nationale s'est établie à 386,512 tonnes en 2024 et la production mensuelle récente avoisine les 30,000 tonnes (31,657 tonnes en septembre 2026). Mais le pays reste le premier producteur mondial de gants en caoutchouc : les gants ont représenté RM1.3 milliard d'exportations en septembre 2026 et constituent de façon constante la première exportation du pays à base de caoutchouc. L'industrie fonctionne désormais largement avec du caoutchouc importé et du latex synthétique, et non avec les arbres malaisiens."
 keyTakeaways:
-  - "La production de caoutchouc naturel s'est élevée à 386,512 tonnes en 2024 ; la production mensuelle de mai 2026 était de 20,198 tonnes, en baisse de 16.7% sur un an (DOSM)"
-  - "Les petits planteurs réalisent l'immense majorité de la récolte : 89.4% en mai 2026, contre 10.6% pour les grandes plantations"
-  - "La Malaisie a exporté 28,741 tonnes de caoutchouc naturel en mai 2026, soit davantage qu'elle n'en a produit ce mois-là, car le commerce s'appuie sur des matières importées et sur les stocks en plus de la récolte nationale"
+  - "La production de caoutchouc naturel s'est élevée à 386,512 tonnes en 2024 ; la production mensuelle de septembre 2026 était de 31,657 tonnes, en hausse de 18.8% sur un an (DOSM)"
+  - "Les petits planteurs réalisent l'immense majorité de la récolte : 89.5% en septembre 2026, contre 10.5% pour les grandes plantations"
+  - "La Malaisie a exporté 29,438 tonnes de caoutchouc naturel en septembre 2026, proche des 31,657 tonnes qu'elle a produites : le commerce s'appuie sur des matières importées, sur les stocks et sur la récolte nationale"
   - "Le caoutchouc naturel total disponible pour la transformation et l'exportation a atteint 1.06 million de tonnes en 2024, bien au-dessus de la production nationale"
-  - "Les gants ont été valorisés à RM1.2 milliard d'exportations en mai 2026 et constituent de façon constante la première ligne d'exportation à base de caoutchouc"
+  - "Les gants ont été valorisés à RM1.3 milliard d'exportations en septembre 2026 et constituent de façon constante la première ligne d'exportation à base de caoutchouc"
   - "Les produits en latex — gants, préservatifs, cathéters, fil de latex — représentent environ 80% de la valeur des exportations de caoutchouc de la Malaisie (MIDA)"
 appliesTo: "Toute personne ayant besoin d'une vue d'ensemble sourcée du secteur malaisien du caoutchouc : la culture de plantation, les flux commerciaux et l'industrie manufacturière de gants qui le domine désormais."
 
 lang: "fr"
-sourceContentHash: "0020c8d13fc47636"
+sourceContentHash: "3bd812bdba96e6a8"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
 status: "published"
 aiAssisted: true
 reviewer: null
-reviewed: "2026-07-25"
-reviewDue: 2027-01-24
+reviewed: "2026-12-06"
+reviewDue: 2027-06-06
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-24
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-12-06
+    change: "Actualisation des chiffres mensuels d'après les Statistiques mensuelles du caoutchouc du DOSM, septembre 2026 — production, répartition petits planteurs/grandes plantations, stocks, exportations de CN et destinations, valeur des exportations de gants et production du 3e trimestre 2026."
+    reviewer: null
 sensitivity: "none"
 
-updated: 2026-07-24
+updated: 2026-12-06
 sources:
+  - title: "Statistiques mensuelles du caoutchouc, Malaisie, septembre 2026 (Monthly Rubber Statistics, Malaysia, September 2026)"
+    url: "https://www.dosm.gov.my/uploads/release-content/file_20261110110033.pdf"
+    publisher: "Département des statistiques de la Malaisie (DOSM)"
+    date: "2026-11"
   - title: "Statistiques mensuelles du caoutchouc, mai 2026 (Monthly Rubber Statistics, May 2026)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-may2026"
     publisher: "Département des statistiques de la Malaisie (DOSM)"
     date: "2026-07"
-  - title: "Statistiques mensuelles du caoutchouc, avril 2026 (Monthly Rubber Statistics, April 2026)"
-    url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-apr2026"
-    publisher: "Département des statistiques de la Malaisie (DOSM)"
-    date: "2026-06"
   - title: "Statistiques mensuelles du caoutchouc, décembre 2025 (Monthly Rubber Statistics, December 2025)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-december-2025"
     publisher: "Département des statistiques de la Malaisie (DOSM)"
@@ -84,27 +88,29 @@ keywords: ["industrie du caoutchouc Malaisie", "production de caoutchouc naturel
 framework: data-reference
 ---
 
-En mai 2026, la Malaisie a produit 20,198 tonnes de caoutchouc naturel, et en a
-exporté 28,741 tonnes. Le pays a expédié à l'étranger plus de caoutchouc brut que
-ses propres arbres n'en ont livré ce mois-là.
+En 2024, la Malaisie a produit 386,512 tonnes de caoutchouc naturel — pourtant le
+volume disponible la même année pour ses usines de transformation en aval et son
+commerce d'exportation a atteint 1.06 million de tonnes, soit près du triple de la
+récolte nationale. Le pays transforme et expédie bien plus de caoutchouc que ses
+propres arbres n'en livrent.
 
-Cette seule phrase résume toute l'histoire de l'industrie malaisienne moderne du
+Cet écart résume toute l'histoire de l'industrie malaisienne moderne du
 caoutchouc. La culture de plantation qui définissait autrefois le pays s'est
-réduite à un modeste négoce de petits planteurs, tandis que les usines de
-transformation en aval ont grandi jusqu'à devenir un négoce mondial qui n'en
-dépend plus.
+réduite à un modeste négoce de petits planteurs — 31,657 tonnes en septembre
+2026 — tandis que les usines de transformation en aval ont grandi jusqu'à devenir
+un négoce mondial qui n'en dépend plus.
 
 ## En un coup d'oeil
 
 | Indicateur | Valeur | Période | Source |
 | --- | --- | --- | --- |
 | Production de caoutchouc naturel | 386,512 tonnes (367,238 t de caoutchouc sec, 19,274 t de latex) | Année complète 2024 | Ministère des Plantations et des Matières premières |
-| Production mensuelle | 20,198 tonnes (−16.7% sur un an) | Mai 2026 | DOSM |
-| Petits planteurs / grandes plantations | 89.4% / 10.6% | Mai 2026 | DOSM |
-| Exportations de caoutchouc naturel | 28,741 tonnes | Mai 2026 | DOSM |
-| Principaux marchés d'exportation de CN | Chine 42.7%, Allemagne 14.6%, États-Unis 11.2% | Mai 2026 | DOSM |
-| Stocks de clôture | 122,658 tonnes | Mai 2026 | DOSM |
-| Exportations de gants | RM1.2 milliard (RM1.4 milliard en avril 2026) | Mai 2026 | DOSM |
+| Production mensuelle | 31,657 tonnes (+18.8% sur un an, +7.3% sur un mois) | Septembre 2026 | DOSM |
+| Petits planteurs / grandes plantations | 89.5% / 10.5% | Septembre 2026 | DOSM |
+| Exportations de caoutchouc naturel | 29,438 tonnes (−11.9% sur un mois) | Septembre 2026 | DOSM |
+| Principaux marchés d'exportation de CN | Chine 33.4%, Allemagne 18.9%, États-Unis 8.1% | Septembre 2026 | DOSM |
+| Stocks totaux | 142,523 tonnes (+5.6% sur un mois) | Septembre 2026 | DOSM |
+| Exportations de gants | RM1.3 milliard (RM1.4 milliard en août 2026) | Septembre 2026 | DOSM |
 | CN disponible pour transformation + exportation | 1.06 million de tonnes, dont 215,816 t à usage local | 2024 | Ministère des Plantations et des Matières premières |
 | Rang mondial | 7e pour la production de caoutchouc naturel, 8e pour la consommation | Récent | MIDA |
 
@@ -121,11 +127,12 @@ Malaisie achète du caoutchouc à transformer, à formuler et à réexporter, et
 du latex synthétique pour les produits où le caoutchouc naturel n'est pas l'intrant
 de choix.
 
-Pendant ce temps, la culture continue de s'amenuiser. La production trimestrielle
-est tombée de 117,040 tonnes au 4e trimestre 2024 à 79,247 tonnes au 4e trimestre
-2025 : une chute de 32.3%. La production est aujourd'hui massivement une activité
-de petits planteurs : les grandes plantations n'ont fourni que 10.6% de la
-production de mai 2026, résidu de décennies de terres de plantation basculant vers
+Pendant ce temps, la culture continue de s'amenuiser. La production du 3e
+trimestre 2026 s'est établie à 88,093 tonnes — 6.1% en dessous des 93,815 tonnes
+du 3e trimestre 2025, et ce malgré une hausse saisonnière de 35.0% par rapport au
+deuxième trimestre. La production est aujourd'hui massivement une activité de
+petits planteurs : les grandes plantations n'ont fourni que 10.5% de la production
+de septembre 2026, résidu de décennies de terres de plantation basculant vers
 le [palmier à huile](/fr/economy/palm-oil-sector), moins gourmand en main-d'oeuvre
 par hectare.
 
@@ -135,8 +142,9 @@ Le caoutchouc brut quitte la Malaisie à la tonne. Les *produits* en caoutchouc 
 quittent par milliards de ringgit.
 
 - Les gants sont signalés par le DOSM chaque mois comme la première exportation à
-  base de caoutchouc. Dans les publications du DOSM citées ici, ils ont oscillé
-  entre RM0.9 milliard et RM1.4 milliard par mois (novembre 2025 à mai 2026).
+  base de caoutchouc. Ils ont été valorisés à RM1.3 milliard en septembre 2026 (en
+  baisse de 9.5% par rapport aux RM1.4 milliard d'août), le produit d'exportation à
+  base de CN dominant.
 - En 2023, les exportations de gants se sont établies à RM11.8 milliards, soit
   42.8% du total de RM27.8 milliards des exportations de l'industrie malaisienne du
   caoutchouc, selon une réponse parlementaire du ministère des Plantations et des

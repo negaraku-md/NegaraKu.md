@@ -11,13 +11,13 @@ tier: "4"
 mode: "practical"
 contentType: "data"
 
-answer: "Malaysia is no longer a major rubber grower — national output was 386,512 tonnes in 2024 and monthly production has since fallen to around 20,000 tonnes. But it remains the world's largest rubber glove producer: gloves were worth RM1.2 billion of exports in May 2026 and are consistently the country's single largest rubber-based export. The industry now runs largely on imported rubber and synthetic latex, not on Malaysian trees."
+answer: "Malaysia is no longer a major rubber grower — national output was 386,512 tonnes in 2024, and recent monthly production runs around 30,000 tonnes (31,657 tonnes in September 2026). But it remains the world's largest rubber glove producer: gloves were worth RM1.3 billion of exports in September 2026 and are consistently the country's single largest rubber-based export. The industry now runs largely on imported rubber and synthetic latex, not on Malaysian trees."
 keyTakeaways:
-  - "Natural rubber output was 386,512 tonnes in 2024; monthly output in May 2026 was 20,198 tonnes, 16.7% lower year-on-year (DOSM)"
-  - "Smallholders produce the overwhelming majority of the crop — 89.4% in May 2026, against 10.6% from estates"
-  - "Malaysia exported 28,741 tonnes of natural rubber in May 2026 — more than it produced that month, because the trade draws on imported material and stocks as well as the domestic crop"
+  - "Natural rubber output was 386,512 tonnes in 2024; monthly output in September 2026 was 31,657 tonnes, 18.8% higher year-on-year (DOSM)"
+  - "Smallholders produce the overwhelming majority of the crop — 89.5% in September 2026, against 10.5% from estates"
+  - "Malaysia exported 29,438 tonnes of natural rubber in September 2026, close to the 31,657 tonnes it produced — the trade draws on imported material and stocks as well as the domestic crop"
   - "Total natural rubber available for downstream use and export reached 1.06 million tonnes in 2024, far above domestic production"
-  - "Gloves were valued at RM1.2 billion of exports in May 2026 and are consistently the largest rubber-based export line"
+  - "Gloves were valued at RM1.3 billion of exports in September 2026 and are consistently the largest rubber-based export line"
   - "Latex products — gloves, condoms, catheters, latex thread — account for about 80% of the value of Malaysia's rubber exports (MIDA)"
 appliesTo: "Anyone needing an orientation-level, sourced picture of Malaysia's rubber sector: the plantation crop, the trade flows and the glove manufacturing industry that now dominates it."
 
@@ -28,27 +28,31 @@ translationStatus: "master"
 status: "published"
 aiAssisted: true
 reviewer: null
-reviewed: "2026-07-25"
-reviewDue: 2027-01-24
+reviewed: "2026-12-06"
+reviewDue: 2027-06-06
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-24
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-12-06
+    change: "Refreshed monthly figures to DOSM Monthly Rubber Statistics September 2026 — production, smallholder/estate split, stocks, NR exports and destinations, rubber-glove export value, average prices and Q3 2026 output."
+    reviewer: null
 sensitivity: "none"
 
-updated: 2026-07-24
+updated: 2026-12-06
 sources:
+  - title: "Monthly Rubber Statistics, Malaysia, September 2026"
+    url: "https://www.dosm.gov.my/uploads/release-content/file_20261110110033.pdf"
+    publisher: "Department of Statistics Malaysia (DOSM)"
+    date: "2026-11"
   - title: "Monthly Rubber Statistics, May 2026"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-may2026"
     publisher: "Department of Statistics Malaysia (DOSM)"
     date: "2026-07"
-  - title: "Monthly Rubber Statistics, April 2026"
-    url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-apr2026"
-    publisher: "Department of Statistics Malaysia (DOSM)"
-    date: "2026-06"
   - title: "Monthly Rubber Statistics, December 2025"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-december-2025"
     publisher: "Department of Statistics Malaysia (DOSM)"
@@ -83,26 +87,27 @@ keywords: ["Malaysia rubber industry", "natural rubber production Malaysia", "ru
 framework: data-reference
 ---
 
-In May 2026 Malaysia produced 20,198 tonnes of natural rubber — and exported
-28,741 tonnes of it. The country shipped out more raw rubber than its own trees
-gave up that month.
+In 2024 Malaysia produced 386,512 tonnes of natural rubber — yet the volume
+available to its downstream factories and export trade that year reached 1.06
+million tonnes, close to three times the national harvest. The country processes
+and ships far more rubber than its own trees give up.
 
-That single line is the whole story of the modern Malaysian rubber industry.
-The plantation crop that once defined the country has shrunk to a modest
-smallholder trade, while the factories downstream have grown into a global
-business that no longer depends on it.
+That gap is the whole story of the modern Malaysian rubber industry. The
+plantation crop that once defined the country has shrunk to a modest smallholder
+trade — 31,657 tonnes in September 2026 — while the factories downstream have
+grown into a global business that no longer depends on it.
 
 ## At a glance
 
 | Metric | Value | Period | Source |
 | --- | --- | --- | --- |
 | Natural rubber production | 386,512 tonnes (367,238 t dry rubber, 19,274 t latex) | Full year 2024 | Ministry of Plantation and Commodities |
-| Monthly production | 20,198 tonnes (−16.7% year-on-year) | May 2026 | DOSM |
-| Smallholders vs estates | 89.4% / 10.6% | May 2026 | DOSM |
-| Natural rubber exports | 28,741 tonnes | May 2026 | DOSM |
-| Main NR export markets | China 42.7%, Germany 14.6%, USA 11.2% | May 2026 | DOSM |
-| Closing stocks | 122,658 tonnes | May 2026 | DOSM |
-| Glove exports | RM1.2 billion (RM1.4 billion in April 2026) | May 2026 | DOSM |
+| Monthly production | 31,657 tonnes (+18.8% year-on-year, +7.3% month-on-month) | September 2026 | DOSM |
+| Smallholders vs estates | 89.5% / 10.5% | September 2026 | DOSM |
+| Natural rubber exports | 29,438 tonnes (−11.9% month-on-month) | September 2026 | DOSM |
+| Main NR export markets | China 33.4%, Germany 18.9%, USA 8.1% | September 2026 | DOSM |
+| Total stocks | 142,523 tonnes (+5.6% month-on-month) | September 2026 | DOSM |
+| Glove exports | RM1.3 billion (RM1.4 billion in August 2026) | September 2026 | DOSM |
 | NR available for downstream use + export | 1.06 million tonnes, of which 215,816 t used locally | 2024 | Ministry of Plantation and Commodities |
 | Global ranking | 7th in natural rubber production, 8th in consumption | Recent | MIDA |
 
@@ -118,10 +123,11 @@ its plantations cannot supply. Malaysia buys rubber to process, compound and
 re-export, and buys synthetic latex for the products where natural rubber is not
 the input of choice.
 
-Meanwhile the crop keeps thinning. Quarterly output fell from 117,040 tonnes in
-Q4 2024 to 79,247 tonnes in Q4 2025 — a 32.3% drop. Production is now
-overwhelmingly a smallholder activity: estates contributed just 10.6% of May
-2026 output, the residue of decades of estate land moving to
+Meanwhile the crop keeps thinning year-on-year. Third-quarter output in 2026 was
+88,093 tonnes — 6.1% below the 93,815 tonnes of Q3 2025, even after a seasonal
+35.0% rise from the second quarter. Production is now overwhelmingly a
+smallholder activity: estates contributed just 10.5% of September 2026 output,
+the residue of decades of estate land moving to
 [oil palm](/en/economy/palm-oil-sector), which is less labour-intensive per
 hectare.
 
@@ -131,8 +137,8 @@ Raw rubber leaves Malaysia by the tonne. Rubber *products* leave by the billion
 ringgit.
 
 - Gloves are reported by DOSM every month as the leading rubber-based export.
-  Across the DOSM releases cited here they ran between RM0.9 billion and
-  RM1.4 billion a month (November 2025 to May 2026).
+  They were valued at RM1.3 billion in September 2026 (down 9.5% from RM1.4
+  billion in August), the dominant NR-based export product.
 - In 2023, glove exports were RM11.8 billion, or 42.8% of Malaysia's RM27.8
   billion total rubber industry exports, according to a parliamentary reply by
   the Ministry of Plantation and Commodities.

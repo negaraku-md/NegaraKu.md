@@ -11,45 +11,49 @@ tier: "4"
 mode: "practical"
 contentType: "data"
 
-answer: "Malasia ya no es un gran productor de caucho: la producción nacional fue de 386,512 toneladas en 2024 y la producción mensual ha caído desde entonces a unas 20,000 toneladas. Pero sigue siendo el mayor productor mundial de guantes de caucho: los guantes supusieron RM1.2 mil millones en exportaciones en mayo de 2026 y son de forma constante la mayor exportación basada en caucho del país. La industria funciona ahora en gran medida con caucho importado y látex sintético, no con árboles malasios."
+answer: "Malasia ya no es un gran productor de caucho: la producción nacional fue de 386,512 toneladas en 2024 y la producción mensual reciente ronda las 30,000 toneladas (31,657 toneladas en septiembre de 2026). Pero sigue siendo el mayor productor mundial de guantes de caucho: los guantes supusieron RM1.3 mil millones en exportaciones en septiembre de 2026 y son de forma constante la mayor exportación basada en caucho del país. La industria funciona ahora en gran medida con caucho importado y látex sintético, no con árboles malasios."
 keyTakeaways:
-  - "La producción de caucho natural fue de 386,512 toneladas en 2024; la producción mensual en mayo de 2026 fue de 20,198 toneladas, un 16.7% menos interanual (DOSM)"
-  - "Los pequeños productores generan la inmensa mayoría del cultivo: el 89.4% en mayo de 2026, frente al 10.6% de las haciendas"
-  - "Malasia exportó 28,741 toneladas de caucho natural en mayo de 2026, más de lo que produjo ese mes, porque el comercio se nutre de material importado y de existencias además del cultivo nacional"
+  - "La producción de caucho natural fue de 386,512 toneladas en 2024; la producción mensual en septiembre de 2026 fue de 31,657 toneladas, un 18.8% más interanual (DOSM)"
+  - "Los pequeños productores generan la inmensa mayoría del cultivo: el 89.5% en septiembre de 2026, frente al 10.5% de las haciendas"
+  - "Malasia exportó 29,438 toneladas de caucho natural en septiembre de 2026, cerca de las 31,657 toneladas que produjo, porque el comercio se nutre de material importado, existencias y el cultivo nacional"
   - "El caucho natural total disponible para uso en procesamiento y exportación alcanzó 1.06 millones de toneladas en 2024, muy por encima de la producción nacional"
-  - "Los guantes se valoraron en RM1.2 mil millones de exportaciones en mayo de 2026 y son de forma constante la mayor línea de exportación basada en caucho"
+  - "Los guantes se valoraron en RM1.3 mil millones de exportaciones en septiembre de 2026 y son de forma constante la mayor línea de exportación basada en caucho"
   - "Los productos de látex —guantes, preservativos, catéteres, hilo de látex— representan alrededor del 80% del valor de las exportaciones de caucho de Malasia (MIDA)"
 appliesTo: "Cualquiera que necesite una imagen de orientación, con fuentes, del sector del caucho de Malasia: el cultivo de plantación, los flujos comerciales y la industria manufacturera de guantes que ahora lo domina."
 
 lang: "es"
-sourceContentHash: "0020c8d13fc47636"
+sourceContentHash: "3bd812bdba96e6a8"
 masterLanguage: "en"
 translationStatus: "in-sync"
 
 status: "published"
 aiAssisted: true
 reviewer: null
-reviewed: "2026-07-25"
-reviewDue: 2027-01-24
+reviewed: "2026-12-06"
+reviewDue: 2027-06-06
 publishedBy: "ashton-tan"
-revision: 0
+revision: 1
 revisions:
   - revision: 0
     date: 2026-07-24
     change: "Approved and published."
     reviewer: null
+  - revision: 1
+    date: 2026-12-06
+    change: "Cifras mensuales actualizadas a las Estadísticas Mensuales del Caucho de DOSM de septiembre de 2026 — producción, reparto pequeños productores/haciendas, existencias, exportaciones y destinos de CN, valor de exportación de guantes de caucho y producción del 3.er trimestre de 2026."
+    reviewer: null
 sensitivity: "none"
 
-updated: 2026-07-24
+updated: 2026-12-06
 sources:
+  - title: "Estadísticas Mensuales del Caucho, Malasia, septiembre de 2026 (Monthly Rubber Statistics, Malaysia, September 2026)"
+    url: "https://www.dosm.gov.my/uploads/release-content/file_20261110110033.pdf"
+    publisher: "Departamento de Estadística de Malasia (DOSM)"
+    date: "2026-11"
   - title: "Estadísticas Mensuales del Caucho, mayo de 2026 (Monthly Rubber Statistics, May 2026)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-may2026"
     publisher: "Departamento de Estadística de Malasia (DOSM)"
     date: "2026-07"
-  - title: "Estadísticas Mensuales del Caucho, abril de 2026 (Monthly Rubber Statistics, April 2026)"
-    url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-apr2026"
-    publisher: "Departamento de Estadística de Malasia (DOSM)"
-    date: "2026-06"
   - title: "Estadísticas Mensuales del Caucho, diciembre de 2025 (Monthly Rubber Statistics, December 2025)"
     url: "https://www.dosm.gov.my/portal-main/release-content/monthly-rubber-statistics-december-2025"
     publisher: "Departamento de Estadística de Malasia (DOSM)"
@@ -84,26 +88,29 @@ keywords: ["Malaysia rubber industry", "natural rubber production Malaysia", "ru
 framework: data-reference
 ---
 
-En mayo de 2026 Malasia produjo 20,198 toneladas de caucho natural, y exportó
-28,741 toneladas de él. El país envió al exterior más caucho crudo del que sus
-propios árboles entregaron ese mes.
+En 2024 Malasia produjo 386,512 toneladas de caucho natural, y sin embargo el
+volumen disponible para sus fábricas de procesamiento y para el comercio de
+exportación ese año alcanzó 1.06 millones de toneladas, cerca del triple de la
+cosecha nacional. El país procesa y envía al exterior mucho más caucho del que
+le entregan sus propios árboles.
 
-Esa sola frase es toda la historia de la industria malasia moderna del caucho.
-El cultivo de plantación que una vez definió al país se ha reducido a un modesto
-comercio de pequeños productores, mientras que las fábricas de procesamiento han
-crecido hasta convertirse en un negocio mundial que ya no depende de él.
+Esa brecha es toda la historia de la industria malasia moderna del caucho. El
+cultivo de plantación que una vez definió al país se ha reducido a un modesto
+comercio de pequeños productores —31,657 toneladas en septiembre de 2026—,
+mientras que las fábricas de procesamiento han crecido hasta convertirse en un
+negocio mundial que ya no depende de él.
 
 ## De un vistazo
 
 | Indicador | Valor | Periodo | Fuente |
 | --- | --- | --- | --- |
 | Producción de caucho natural | 386,512 toneladas (367,238 t de caucho seco, 19,274 t de látex) | Año completo 2024 | Ministerio de Plantaciones y Materias Primas |
-| Producción mensual | 20,198 toneladas (−16.7% interanual) | Mayo de 2026 | DOSM |
-| Pequeños productores vs. haciendas | 89.4% / 10.6% | Mayo de 2026 | DOSM |
-| Exportaciones de caucho natural | 28,741 toneladas | Mayo de 2026 | DOSM |
-| Principales mercados de exportación de CN | China 42.7%, Alemania 14.6%, EE. UU. 11.2% | Mayo de 2026 | DOSM |
-| Existencias de cierre | 122,658 toneladas | Mayo de 2026 | DOSM |
-| Exportaciones de guantes | RM1.2 mil millones (RM1.4 mil millones en abril de 2026) | Mayo de 2026 | DOSM |
+| Producción mensual | 31,657 toneladas (+18.8% interanual, +7.3% intermensual) | Septiembre de 2026 | DOSM |
+| Pequeños productores vs. haciendas | 89.5% / 10.5% | Septiembre de 2026 | DOSM |
+| Exportaciones de caucho natural | 29,438 toneladas (−11.9% intermensual) | Septiembre de 2026 | DOSM |
+| Principales mercados de exportación de CN | China 33.4%, Alemania 18.9%, EE. UU. 8.1% | Septiembre de 2026 | DOSM |
+| Existencias totales | 142,523 toneladas (+5.6% intermensual) | Septiembre de 2026 | DOSM |
+| Exportaciones de guantes | RM1.3 mil millones (RM1.4 mil millones en agosto de 2026) | Septiembre de 2026 | DOSM |
 | CN disponible para procesamiento + exportación | 1.06 millones de toneladas, de las cuales 215,816 t de uso local | 2024 | Ministerio de Plantaciones y Materias Primas |
 | Posición mundial | 7.º en producción de caucho natural, 8.º en consumo | Reciente | MIDA |
 
@@ -119,11 +126,12 @@ a una escala que sus plantaciones no pueden abastecer. Malasia compra caucho
 para procesar, formular y reexportar, y compra látex sintético para los
 productos en los que el caucho natural no es el insumo de elección.
 
-Mientras tanto, el cultivo sigue adelgazando. La producción trimestral cayó de
-117,040 toneladas en el 4.º trimestre de 2024 a 79,247 toneladas en el 4.º
-trimestre de 2025: una caída del 32.3%. La producción es hoy abrumadoramente una
-actividad de pequeños productores: las haciendas aportaron apenas el 10.6% de la
-producción de mayo de 2026, el residuo de décadas de tierras de hacienda
+Mientras tanto, el cultivo sigue adelgazando interanualmente. La producción del
+3.er trimestre de 2026 fue de 88,093 toneladas: un 6.1% por debajo de las 93,815
+toneladas del 3.er trimestre de 2025, incluso después de un alza estacional del
+35.0% respecto del segundo trimestre. La producción es hoy abrumadoramente una
+actividad de pequeños productores: las haciendas aportaron apenas el 10.5% de la
+producción de septiembre de 2026, el residuo de décadas de tierras de hacienda
 pasando a la [palma aceitera](/es/economy/palm-oil-sector), que es menos intensiva
 en mano de obra por hectárea.
 
@@ -133,9 +141,9 @@ El caucho crudo sale de Malasia por toneladas. Los *productos* de caucho salen
 por miles de millones de ringgit.
 
 - Los guantes son reportados por DOSM cada mes como la principal exportación
-  basada en caucho. En las publicaciones de DOSM citadas aquí oscilaron entre
-  RM0.9 mil millones y RM1.4 mil millones al mes (noviembre de 2025 a mayo de
-  2026).
+  basada en caucho. Se valoraron en RM1.3 mil millones en septiembre de 2026
+  (un 9.5% menos que los RM1.4 mil millones de agosto), el producto de
+  exportación dominante basado en caucho natural.
 - En 2023, las exportaciones de guantes fueron de RM11.8 mil millones, o el
   42.8% del total de RM27.8 mil millones de exportaciones de la industria del
   caucho de Malasia, según una respuesta parlamentaria del Ministerio de
