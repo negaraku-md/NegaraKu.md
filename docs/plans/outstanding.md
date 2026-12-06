@@ -4,7 +4,7 @@ Living tracker of open work toward the mission **"let the world know about Malay
 Owner tags: **[you]** = user action (accounts, credentials, approvals — Claude can't
 do these), **[me]** = Claude.
 
-_Last updated: 2026-12-02._
+_Last updated: 2026-12-06._
 
 The product is mature: **13 languages live** (~1,380 topics × 13 ≈ 17,750 article
 files), full analytics stack, AI-friendly infra, Facebook auto-posting, a growing
@@ -30,6 +30,11 @@ not core features.
 - _Nothing held._ Everything is **pushed + live**.
 
 ## 🆕 Shipped & live since 2026-11-20 (this + recent sessions)
+- **2026-12-04/06:** ✅ FB backlog poster **reverted to caption-link mode** (`d4c4f5c1c`) while
+  Meta App Review is pending (comment-mode would post link-less "see comment 👇" dead-ends). ✅
+  **吃喝玩乐 hub consolidation DONE** (`a26333b98`) — Borneo harvest rail now on the `/states` hub;
+  all 12 scenes audited, correctly mapped. ✅ Tracker reconciled (drinks 23/23, 8-article sprint,
+  hub-rail all verified-done; stale lines fixed).
 - **REACH / off-page push (2026-12-02):** ✅ **1company.com reciprocal dofollow footer
   backlink DONE+LIVE** (site-wide, via Odoo Website Builder, verified on the public page) —
   the #1 owned-backlink gap, **closed**. ✅ **OER Commons listing SUBMITTED** (pending
@@ -160,8 +165,10 @@ best-in-class; the gap is **off-page** (third-party citations, backlinks, domain
   `drinkFacts` card, grouped into 5 families on the `/drinks` topic page (`src/lib/drinks.ts`:
   tea/cooler/juice/malt/modern). 15 have free-licensed Wikimedia heroes; nutmeg-juice + barley
   deliberately image-skipped (no genuine free photo exists). **Layer saturated — do not re-widen.**
-- [ ] **吃喝玩乐 hub consolidation** — per the entry-layer rule (hub, not a 4th pillar);
-  surface the Experience rail on more hubs.
+- [x] **吃喝玩乐 hub consolidation — DONE (2026-12-06, `a26333b98`).** Audited all 12 scenes
+  against the in-code honest-funnel rule; the one defensible gap was `borneo-harvest`, now also
+  surfaced on the `/states` hub (2 of its 4 steps are Sarawak + Sabah). Every other scene was
+  already correctly mapped. **Lane exhausted.**
 - [x] **玩 attraction rule-cards — DONE + HELD 2026-11-19** (commits `4b46fbd52` masters
   + `6627236ca` ×13 langs). `visitFacts{bestFor,getThere,permit,watch,next}` card on 18
   tourism destination guides × 13 langs (234 files); `permit` states the **durable rule**,
@@ -210,7 +217,12 @@ best-in-class; the gap is **off-page** (third-party citations, backlinks, domain
 ---
 
 ## 📣 Social / Facebook
-- [ ] **[you]** FB **comment-mode** — BLOCKED by Meta App Review / Advanced Access #200 (caption-mode is live).
+- [ ] **[you → me]** FB **comment-mode** — Meta App Review is still **PENDING** (submitted
+  2026-11-28, verdict ~mid-Dec). `pages_manage_engagement` shows "Pending App Review" (the green
+  dashboard check only = submitted, NOT approved), so the app **cannot be published** and
+  comment-create returns #200. Scheduled poster **reverted to caption mode** (visible link) during
+  the wait (`d4c4f5c1c`). On APPROVE: [me] flips the default back to `comment`, publishes the app,
+  runs a test comment post, backfill fills the gap posts. See [[negaraku-fb-app-review]].
 - [ ] **[me, when wanted]** **Arabic Facebook layer** — deliberately excluded from the ar launch.
 - [ ] **[you]** Set each FB Page's **website field** to its locale (e.g. `negaraku.md/ko`).
 
