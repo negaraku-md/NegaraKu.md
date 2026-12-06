@@ -7,7 +7,7 @@ category: "malaysia"
 subcategory: ["identity"]
 summary: "Suatu catatan neutral tentang bagaimana rakyat Malaysia — orang Melayu dan Orang Asli, peribumi Borneo di Sabah dan Sarawak, serta komuniti Cina, India dan Eurasia — masing-masing menyumbang kepada ekonomi, institusi, bahasa dan budaya yang membentuk negara ini, dan mengapa peranan tersebut dibentuk oleh sejarah dan bukan oleh fitrah semula jadi."
 tier: "2"
-mode: "reflective"
+mode: "narrative"
 contentType: "guide"
 sensitivity: "race"
 answer: "Tiada satu komuniti pun yang membina Malaysia secara bersendirian; negara ini ialah hasil kerja kesemuanya. Orang Melayu menyumbangkan bahasa, institusi kesultanan serta kerangka pentadbiran dan politik negara; Orang Asli dan peribumi Sabah dan Sarawak ialah penghuni pertama tanah ini dan penjaganya yang paling tua, serta membentuk majoriti penduduk Borneo. Sejak abad ke-19, pendatang Cina membuka industri bijih timah serta ekonomi perdagangan dan bandar, buruh dan golongan profesional India membina dan mengendalikan ladang getah, landasan kereta api dan sebahagian besar perkhidmatan awam, manakala komuniti Eurasia dan komuniti kecil lain menambah benang mereka sendiri. Yang pentingnya, peranan ini ditetapkan oleh ekonomi penjajah, bukan dipilih oleh fitrah — itulah sebabnya Malaysia membaca kepelbagaiannya sebagai warisan bersama dan bukan sebagai tangga susunan."

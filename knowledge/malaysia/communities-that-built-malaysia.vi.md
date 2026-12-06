@@ -7,7 +7,7 @@ category: "malaysia"
 subcategory: ["identity"]
 summary: "Một tường thuật trung lập về cách các dân tộc của Malaysia — người Mã Lai và người Orang Asli, các dân tộc bản địa Borneo ở Sabah và Sarawak, cùng các cộng đồng Hoa, Ấn và Á-Âu — mỗi bên đã góp phần vào nền kinh tế, các thể chế, ngôn ngữ và văn hóa làm nên quốc gia, và vì sao những vai trò đó được định hình bởi lịch sử chứ không phải bởi bản chất."
 tier: "2"
-mode: "reflective"
+mode: "narrative"
 contentType: "guide"
 sensitivity: "race"
 answer: "Không một cộng đồng đơn lẻ nào xây dựng nên Malaysia; đất nước này là thành quả của tất cả họ. Người Mã Lai cung cấp ngôn ngữ, các thể chế vương triều (sultanate) và khung hành chính, chính trị của nhà nước; người Orang Asli và các dân tộc bản địa của Sabah và Sarawak là những cư dân đầu tiên của vùng đất này và là những người gìn giữ lâu đời nhất, đồng thời là nhóm dân số đa số của Borneo. Từ thế kỷ 19, di dân người Hoa khai mở ngành thiếc và nền kinh tế thương mại, đô thị, lao động và giới chuyên môn người Ấn xây dựng và vận hành các đồn điền cao su, đường sắt và phần lớn bộ máy công vụ, còn các cộng đồng Á-Âu cùng những cộng đồng nhỏ hơn khác góp thêm những sợi chỉ riêng của mình. Điều cốt yếu là những vai trò này do nền kinh tế thuộc địa phân công, chứ không phải do bản chất lựa chọn — đó là lý do vì sao Malaysia đọc tính đa dạng của mình như một di sản chung thay vì một bảng xếp hạng."

@@ -7,7 +7,7 @@ category: "malaysia"
 subcategory: ["identity"]
 summary: "A neutral account of how Malaysia's peoples — Malays and the Orang Asli, the Borneo natives of Sabah and Sarawak, and the Chinese, Indian and Eurasian communities — each contributed to the economy, institutions, language and culture that make up the nation, and why those roles were shaped by history rather than by nature."
 tier: "2"
-mode: "reflective"
+mode: "narrative"
 contentType: "guide"
 sensitivity: "race"
 answer: "No single community built Malaysia; the country is the product of all of them. Malays supplied the language, the sultanate institutions and the administrative and political framework of the state; the Orang Asli and the native peoples of Sabah and Sarawak are the land's first inhabitants and its oldest custodians, and form the demographic majority of Borneo. From the 19th century, Chinese migrants opened the tin industry and the commercial and urban economy, Indian labour and professionals built and ran the rubber estates, railways and much of the public service, and the Eurasian and other smaller communities added their own threads. Crucially, these roles were assigned by the colonial economy, not chosen by nature — which is why Malaysia reads its diversity as a shared inheritance rather than a ranking."

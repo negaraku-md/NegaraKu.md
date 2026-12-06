@@ -7,7 +7,7 @@ category: "malaysia"
 subcategory: ["identity"]
 summary: "Sebuah uraian netral tentang bagaimana masyarakat Malaysia — orang Melayu dan Orang Asli, penduduk asli Borneo di Sabah dan Sarawak, serta komunitas Tionghoa, India dan Eurasia — masing-masing berkontribusi pada ekonomi, institusi, bahasa dan budaya yang membentuk bangsa ini, dan mengapa peran-peran itu dibentuk oleh sejarah dan bukan oleh kodrat."
 tier: "2"
-mode: "reflective"
+mode: "narrative"
 contentType: "guide"
 sensitivity: "race"
 answer: "Tidak ada satu komunitas pun yang membangun Malaysia sendirian; negara ini adalah hasil kerja mereka semua. Orang Melayu menyumbangkan bahasa, institusi kesultanan, serta kerangka administratif dan politik negara; Orang Asli dan penduduk asli Sabah dan Sarawak adalah penghuni pertama tanah ini dan penjaganya yang tertua, dan merupakan mayoritas demografi Borneo. Sejak abad ke-19, migran Tionghoa membuka industri timah serta ekonomi niaga dan perkotaan, tenaga kerja dan kaum profesional India membangun dan menjalankan perkebunan karet, jalur kereta api dan sebagian besar layanan publik, dan komunitas Eurasia serta komunitas-komunitas kecil lainnya menambahkan untaian mereka sendiri. Yang terpenting, peran-peran ini ditetapkan oleh ekonomi kolonial, bukan dipilih oleh kodrat — itulah mengapa Malaysia membaca keberagamannya sebagai warisan bersama, bukan sebagai peringkat."

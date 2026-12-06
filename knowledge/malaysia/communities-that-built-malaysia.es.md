@@ -7,7 +7,7 @@ category: "malaysia"
 subcategory: ["identity"]
 summary: "Un relato neutral de cómo los pueblos de Malasia — los malayos y los Orang Asli, los nativos borneanos de Sabah y Sarawak, y las comunidades china, india y euroasiática — contribuyeron cada uno a la economía, las instituciones, la lengua y la cultura que conforman la nación, y por qué esos papeles los moldeó la historia y no la naturaleza."
 tier: "2"
-mode: "reflective"
+mode: "narrative"
 contentType: "guide"
 sensitivity: "race"
 answer: "Ninguna comunidad por sí sola construyó Malasia; el país es obra de todas ellas. Los malayos aportaron la lengua, las instituciones del sultanato y el armazón administrativo y político del Estado; los Orang Asli y los pueblos nativos de Sabah y Sarawak son los primeros habitantes de la tierra y sus custodios más antiguos, y forman la mayoría demográfica de Borneo. A partir del siglo XIX, los migrantes chinos abrieron la industria del estaño y la economía comercial y urbana, la mano de obra y los profesionales indios construyeron y gestionaron las plantaciones de caucho, los ferrocarriles y buena parte de la función pública, y las comunidades euroasiática y otras más pequeñas añadieron sus propios hilos. Y lo esencial: estos papeles los asignó la economía colonial, no la naturaleza — por eso Malasia lee su diversidad como una herencia compartida y no como una jerarquía."
