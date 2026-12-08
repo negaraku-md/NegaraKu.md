@@ -122,18 +122,27 @@ jobs:
           npm run sync
           python3 scripts/health/scan.py --strict
 
-      # Add swap so the astro static build survives its peak RSS. At 11 languages
-      # the build is squeezed between two walls on the 16 GB runner: an 8 GB V8
-      # heap fits the live working set but peak RSS crosses 16 GB (OS OOM-kill,
-      # "The operation was canceled"), while a 6 GB heap stays under RAM but is
-      # too small for the live set (V8 "heap out of memory"). A big swapfile on
-      # the roomy /mnt disk gives the OS headroom to absorb the peak instead of
-      # killing the build; the heap stays at 8 GB (NODE_OPTIONS in the Build step).
-      # Slower under pressure, but it completes — and it scales to es/fr without
-      # re-tuning the heap each time.
+      # Add swap so the astro static build survives its peak RSS. The build is
+      # squeezed between two walls on the ~16 GB runner: an 8 GB V8 heap fits the
+      # live working set but peak RSS crosses physical RAM (OS OOM-kill — the step
+      # dies with conclusion:null / "The operation was canceled"), while too small
+      # a heap thrashes GC and is itself too small for the live set (V8 "heap out
+      # of memory"). A big swapfile on the roomy /mnt disk (≈70 GB free) gives the
+      # kernel headroom to absorb the peak instead of OOM-killing the build.
+      #
+      # At 13 languages (this was first tuned for 11) the build sits right on that
+      # ceiling and OOM-kills probabilistically. Two coherent levers, both here:
+      #   • Swap raised 16G → 28G — pure kernel headroom, cannot cause a heap-OOM.
+      #   • Heap held at the intended 8 GB (NODE_OPTIONS in the Build step) so V8
+      #     keeps its working set resident and GC doesn't thrash — reclaim storms
+      #     are what tip a borderline build into an OS OOM-kill; the bigger swap
+      #     makes the higher baseline RSS safe.
+      # Slower under pressure, but it completes — and it leaves room for the next
+      # language without re-tuning. If this still OOM-kills, the next step up is a
+      # larger GitHub runner (costs money) rather than more swap.
       - name: Add swap space
         run: |
-          sudo fallocate -l 16G /mnt/swapfile
+          sudo fallocate -l 28G /mnt/swapfile
           sudo chmod 600 /mnt/swapfile
           sudo mkswap /mnt/swapfile
           sudo swapon /mnt/swapfile
@@ -141,10 +150,12 @@ jobs:
 
       - name: Build (sync + graph + astro + pagefind)
         env:
-          # Raise Node's heap: astro build renders every locale's pages (8k+ with
-          # ms/en/zh/ta/ja) and OOMs at the default old-space. 6 GB stays under the
-          # GitHub runner's 7 GB RAM (avoid the OS OOM-killer) with room to spare.
-          NODE_OPTIONS: --max-old-space-size=6144
+          # Raise Node's heap: astro build renders every locale's pages (17k+
+          # across 13 languages) and OOMs at the default old-space. 8 GB keeps the
+          # live working set resident so GC doesn't thrash; peak RSS above physical
+          # RAM is absorbed by the 28G swapfile added in the step above (reclaim
+          # thrash, not total memory, is what OOM-kills a borderline build).
+          NODE_OPTIONS: --max-old-space-size=8192
           # Visitors analytics — build-analytics.mjs reads these to pull counts
           # from Analytics Engine. Absent → it no-ops ("not tracked yet").
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
