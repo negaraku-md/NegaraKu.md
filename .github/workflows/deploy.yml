@@ -122,24 +122,30 @@ jobs:
           npm run sync
           python3 scripts/health/scan.py --strict
 
-      # Add swap so the astro static build survives its peak RSS. The build is
-      # squeezed between two walls on the ~16 GB runner: an 8 GB V8 heap fits the
-      # live working set but peak RSS crosses physical RAM (OS OOM-kill — the step
-      # dies with conclusion:null / "The operation was canceled"), while too small
-      # a heap thrashes GC and is itself too small for the live set (V8 "heap out
-      # of memory"). A big swapfile on the roomy /mnt disk (≈70 GB free) gives the
-      # kernel headroom to absorb the peak instead of OOM-killing the build.
+      # Add swap so the astro static build survives its peak RSS on the ~16 GB
+      # runner. The failure mode here is confirmed from the logs: the step dies
+      # with conclusion:null ("The operation was canceled") and there is NO
+      # "JavaScript heap out of memory" FATAL — so V8 is not graceful-OOMing; the
+      # process is being killed EXTERNALLY (kernel/host OOM-killer) when peak RSS
+      # crosses physical RAM. The spike comes from large NATIVE allocations
+      # OUTSIDE the V8 heap — sharp encoding OG cards, pagefind building the search
+      # index — bursting on top of the resident JS working set.
       #
-      # At 13 languages (this was first tuned for 11) the build sits right on that
-      # ceiling and OOM-kills probabilistically. Two coherent levers, both here:
-      #   • Swap raised 16G → 28G — pure kernel headroom, cannot cause a heap-OOM.
-      #   • Heap held at the intended 8 GB (NODE_OPTIONS in the Build step) so V8
-      #     keeps its working set resident and GC doesn't thrash — reclaim storms
-      #     are what tip a borderline build into an OS OOM-kill; the bigger swap
-      #     makes the higher baseline RSS safe.
-      # Slower under pressure, but it completes — and it leaves room for the next
-      # language without re-tuning. If this still OOM-kills, the next step up is a
-      # larger GitHub runner (costs money) rather than more swap.
+      # Two levers, tuned for an external RSS kill (not a heap-OOM), both free:
+      #   • Swap 16G → 28G on the roomy /mnt disk (≈70 GB free) — headroom for the
+      #     STEADY working set to overflow to disk. Note: swap can't catch a fast
+      #     allocation BURST (kernel OOM-kills before it can page out), so this
+      #     alone is necessary, not sufficient.
+      #   • Heap kept DOWN at 6 GB (NODE_OPTIONS in the Build step), NOT raised to
+      #     8 GB. A lower V8 heap means a lower resident RSS baseline, which leaves
+      #     more physical RAM for sharp/pagefind's native bursts — the actual
+      #     killer. 6 GB has never hit a V8 graceful-OOM here (no FATAL in the
+      #     history), so the JS working set fits; raising it to 8 GB only shrank
+      #     the burst margin and OOM-killed sooner (run 48203900884).
+      # This raises the odds but the kill stays probabilistic: a big enough burst
+      # still kills regardless of swap. The real cure is a larger-RAM runner
+      # (billed, needs org larger-runners enabled) or sharding the build by locale
+      # — do that if re-runs become routine rather than occasional.
       - name: Add swap space
         run: |
           sudo fallocate -l 28G /mnt/swapfile
@@ -150,12 +156,15 @@ jobs:
 
       - name: Build (sync + graph + astro + pagefind)
         env:
-          # Raise Node's heap: astro build renders every locale's pages (17k+
-          # across 13 languages) and OOMs at the default old-space. 8 GB keeps the
-          # live working set resident so GC doesn't thrash; peak RSS above physical
-          # RAM is absorbed by the 28G swapfile added in the step above (reclaim
-          # thrash, not total memory, is what OOM-kills a borderline build).
-          NODE_OPTIONS: --max-old-space-size=8192
+          # Node heap: astro build renders every locale's page (17k+ across 13
+          # languages) and OOMs at the default old-space, so it must be raised —
+          # but kept DOWN at 6 GB, not 8 GB. The build is killed EXTERNALLY by the
+          # kernel when peak RSS crosses physical RAM (sharp/pagefind native-memory
+          # bursts), never by a V8 graceful heap-OOM (no FATAL in the logs). A
+          # lower heap → lower resident RSS → more physical RAM left for those
+          # native bursts. See the "Add swap space" step above for the full
+          # rationale; do not raise this without also moving to a larger runner.
+          NODE_OPTIONS: --max-old-space-size=6144
           # Visitors analytics — build-analytics.mjs reads these to pull counts
           # from Analytics Engine. Absent → it no-ops ("not tracked yet").
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
