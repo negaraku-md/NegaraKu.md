@@ -95,7 +95,7 @@ relations:
   - { rel: "administered-by", to: "mida" }
   - { rel: "part-of", to: "business-licence-malaysia" }
   - { rel: "related-to", to: "sector-licence-directory" }
-related: ["business-licence-malaysia", "sector-licence-directory", "premise-licence-malaysia", "wrt-licence-malaysia"]
+related: ["business-licence-malaysia", "sector-licence-directory", "premise-licence-malaysia", "wrt-licence-malaysia", "factory-operating-licences-malaysia", "warehouse-licence-malaysia"]
 keywords:
   - "manufacturing licence Malaysia"
   - "ICA 1975"

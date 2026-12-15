@@ -69,7 +69,7 @@ relations:
   - { rel: "governs", to: "companies-act-2016" }
   - { rel: "related-to", to: "company-director-requirements" }
   - { rel: "related-to", to: "contracts-act-malaysia" }
-related: ["company-director-requirements", "contracts-act-malaysia", "shareholders-agreement-malaysia", "employment-contract-malaysia"]
+related: ["company-director-requirements", "contracts-act-malaysia", "shareholders-agreement-malaysia", "employment-contract-malaysia", "compensation-loss-of-employment-tax"]
 keywords:
   - "मलेशिया में निदेशक सेवा-अनुबंध"
   - "director service contract Malaysia"

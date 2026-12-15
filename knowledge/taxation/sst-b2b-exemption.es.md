@@ -65,7 +65,7 @@ relations:
   - { rel: "administered-by", to: "rmcd" }
   - { rel: "governs", to: "service-tax-act-2018" }
   - { rel: "part-of", to: "sst-explained" }
-related: ["sst-explained", "sst-expansion-2025", "sst-registration", "sst-02-filing"]
+related: ["sst-explained", "sst-expansion-2025", "sst-registration", "sst-02-filing", "sst-rental-exemption-sme"]
 keywords: ["exención SST B2B", "impuesto de servicios B2B Malasia", "exención de empresa a empresa impuesto de servicios", "exención mismo servicio imponible", "service tax B2B Malaysia"]
 framework: rules
 ---

@@ -73,7 +73,7 @@ wikidata: "Q6741941"
 relations:
   - { rel: "governs", to: "advocates-and-solicitors-disciplinary-board" }
   - { rel: "related-to", to: "federal-constitution-of-malaysia" }
-related: ["federal-constitution"]
+related: ["federal-constitution", "bar-council-malaysia"]
 keywords: ["Akta Profesion Guaman 1976", "Majlis Peguam", "Malaysian Bar", "peguam bela dan peguam cara", "Lembaga Tatatertib", "Akta 166", "profesion guaman Malaysia"]
 framework: explainer
 ---

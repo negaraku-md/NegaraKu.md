@@ -89,7 +89,7 @@ relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "form-e-ea-cp8d-malaysia" }
-related: ["personal-tax-rates", "individual-tax-residence", "form-e-ea-cp8d-malaysia", "form-c-and-cp204"]
+related: ["personal-tax-rates", "individual-tax-residence", "form-e-ea-cp8d-malaysia", "form-c-and-cp204", "freelancer-and-gig-tax"]
 keywords: ["borang LHDN yang mana", "Borang BE vs Borang B", "borang BE tarikh akhir", "Borang M bukan pemastautin Malaysia", "tarikh akhir memfail LHDN 2026", "tempoh tangguh e-Filing Malaysia"]
 framework: data-reference
 ---

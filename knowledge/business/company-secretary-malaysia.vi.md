@@ -97,7 +97,7 @@ relations:
   - { rel: "part-of", to: "sdn-bhd-first-year-compliance" }
   - { rel: "related-to", to: "statutory-registers" }
   - { rel: "related-to", to: "annual-return" }
-related: ["register-sdn-bhd", "appoint-company-secretary", "statutory-registers", "annual-return"]
+related: ["register-sdn-bhd", "appoint-company-secretary", "statutory-registers", "annual-return", "switching-corporate-services-firm-malaysia"]
 keywords:
   - "company secretary Malaysia"
   - "setiausaha syarikat"

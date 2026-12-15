@@ -1,5 +1,5 @@
 ---
-topicId: MY-BIZ-0148
+topicId: MY-BIZ-0151
 title: "Cómo cambiar de secretario de empresa, contable, auditor o agente fiscal en Malasia"
 seoTitle: "Cambiar de firma de servicios corporativos en Malasia"
 socialTitle: "¿Deja a su secretario de empresa o auditor? Se aplican cuatro reglas distintas, y la del auditor tiene una salvaguarda legal que la mayoría pasa por alto."

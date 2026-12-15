@@ -134,7 +134,7 @@ relations:
   - { rel: "related-to", to: "industrial-building-allowance" }
   - { rel: "related-to", to: "section-33-deductibility" }
   - { rel: "related-to", to: "non-deductible-expenses" }
-related: ["losses-and-group-relief", "form-c-and-cp204", "basis-period-and-accounting-date"]
+related: ["losses-and-group-relief", "form-c-and-cp204", "basis-period-and-accounting-date", "industrial-building-allowance"]
 keywords: ["पूंजी भत्ता मलेशिया", "अनुसूची 3 आयकर अधिनियम 1967", "प्रारंभिक भत्ता वार्षिक भत्ता", "संतुलन-प्रभार मलेशिया", "capital allowance malaysia", "schedule 3 income tax act 1967", "balancing charge malaysia", "small value asset RM2000", "qualifying plant expenditure"]
 framework: explainer
 ---

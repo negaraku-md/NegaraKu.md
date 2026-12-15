@@ -66,7 +66,7 @@ relations:
   - { rel: "administered-by", to: "rmcd" }
   - { rel: "governs", to: "service-tax-act-2018" }
   - { rel: "part-of", to: "sst-explained" }
-related: ["sst-explained", "sst-expansion-2025", "sst-registration", "sst-02-filing"]
+related: ["sst-explained", "sst-expansion-2025", "sst-registration", "sst-02-filing", "sst-rental-exemption-sme"]
 keywords: ["pengecualian SST B2B", "cukai perkhidmatan B2B Malaysia", "pengecualian perniagaan ke perniagaan cukai perkhidmatan", "pengecualian perkhidmatan bercukai yang sama"]
 framework: rules
 ---

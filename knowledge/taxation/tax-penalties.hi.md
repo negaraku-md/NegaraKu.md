@@ -95,7 +95,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "tax-audit" }
   - { rel: "related-to", to: "tax-appeal" }
-related: ["tax-audit", "tax-appeal", "tax-clearance", "withholding-tax-non-compliance", "stamp-duty-self-assessment", "sst-02-filing"]
+related: ["tax-audit", "tax-appeal", "tax-clearance", "withholding-tax-non-compliance", "stamp-duty-self-assessment", "sst-02-filing", "tax-investigation"]
 keywords: ["कर शास्ति मलेशिया", "tax penalty Malaysia", "LHDN शास्ति दरें", "धारा 113(2) शास्ति", "SST विलंब-भुगतान शास्ति", "मुद्रांक शुल्क विलंब-मुद्रांकन शास्ति", "RPGT शास्ति", "kesalahan denda dan penalti", "धारा 112(3) तिगुना कर"]
 framework: data-reference
 ---

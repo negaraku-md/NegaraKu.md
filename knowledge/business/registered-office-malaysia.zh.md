@@ -82,7 +82,7 @@ relations:
   - { rel: "part-of", to: "sdn-bhd-first-year-compliance" }
   - { rel: "related-to", to: "statutory-registers" }
   - { rel: "affects", to: "wrt-licence-malaysia" }
-related: ["register-sdn-bhd", "statutory-registers"]
+related: ["register-sdn-bhd", "statutory-registers", "corporate-bank-account-malaysia"]
 keywords:
   - "registered office Malaysia"
   - "alamat berdaftar syarikat"

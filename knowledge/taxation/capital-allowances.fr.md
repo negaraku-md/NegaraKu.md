@@ -134,7 +134,7 @@ relations:
   - { rel: "related-to", to: "industrial-building-allowance" }
   - { rel: "related-to", to: "section-33-deductibility" }
   - { rel: "related-to", to: "non-deductible-expenses" }
-related: ["losses-and-group-relief", "form-c-and-cp204", "basis-period-and-accounting-date"]
+related: ["losses-and-group-relief", "form-c-and-cp204", "basis-period-and-accounting-date", "industrial-building-allowance"]
 keywords: ["capital allowance malaisie", "annexe 3 income tax act 1967", "allowance initiale allowance annuelle", "charge d'ajustement malaisie", "actif de faible valeur RM2000", "dépense admissible en machines"]
 framework: explainer
 ---

@@ -94,7 +94,7 @@ relations:
   - { rel: "compares-with", to: "court-hierarchy" }
   - { rel: "related-to", to: "federal-constitution" }
   - { rel: "related-to", to: "article-3-religion" }
-related: ["court-hierarchy", "federal-constitution", "article-3-religion", "fundamental-liberties"]
+related: ["court-hierarchy", "federal-constitution", "article-3-religion", "fundamental-liberties", "suhakam-human-rights-commission"]
 keywords: ["civil court vs Syariah court Malaysia", "Article 121(1A) Federal Constitution", "Mahkamah Tinggi Syariah jurisdiction", "Ninth Schedule State List item 1", "Syariah Courts Criminal Jurisdiction Act 1965", "Act 355", "mahkamah sivil dan mahkamah syariah"]
 framework: explainer
 ---

@@ -98,7 +98,7 @@ relations:
   - { rel: "administered-by", to: "bank-negara-malaysia" }
   - { rel: "governs", to: "financial-services-act-2013" }
   - { rel: "affects", to: "business" }
-related: ["labuan-company-vs-sdn-bhd", "foreign-ownership-malaysia"]
+related: ["labuan-company-vs-sdn-bhd", "foreign-ownership-malaysia", "foreign-currency-borrowing-malaysia"]
 keywords: ["politique de change Malaisie", "foreign exchange policy malaysia", "Avis FEP", "FEP notices", "contrôle des changes BNM", "BNM exchange control", "emprunt national en ringgit", "domestic ringgit borrowing", "compte en devises étrangères Malaisie", "foreign currency account malaysia", "investissement à l'étranger Malaisie", "résident non-résident BNM"]
 framework: explainer
 ---

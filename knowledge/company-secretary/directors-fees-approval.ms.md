@@ -94,7 +94,7 @@ relations:
   - { rel: "administered-by", to: "ssm" }
   - { rel: "part-of", to: "directors-duties" }
   - { rel: "related-to", to: "directors-report" }
-related: ["directors-duties", "directors-report", "loans-to-directors", "disclosure-of-interest"]
+related: ["directors-duties", "directors-report", "loans-to-directors", "disclosure-of-interest", "compensation-loss-of-employment-tax"]
 keywords: ["fi pengarah Malaysia", "seksyen 230 Akta Syarikat 2016", "pampasan kehilangan jawatan Malaysia", "kelulusan fi pengarah Sdn Bhd", "seksyen 227 bayaran kehilangan jawatan"]
 framework: rules
 ---

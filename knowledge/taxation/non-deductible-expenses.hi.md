@@ -93,7 +93,7 @@ relations:
   - { rel: "related-to", to: "withholding-tax-non-compliance" }
   - { rel: "related-to", to: "labuan-tax-regime" }
   - { rel: "related-to", to: "entertainment-expenses" }
-related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates"]
+related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates", "entertainment-expenses"]
 keywords: ["धारा 39 आयकर अधिनियम 1967", "मलेशिया गैर-कटौती-योग्य व्यय", "कर गणना में अस्वीकृत व्यय", "39(1)(j) रोक-कर", "39(1)(r) लाबुआन", "मलेशिया कर गणना में जोड़-वापसी", "section 39 income tax act 1967", "non deductible expenses malaysia"]
 framework: rules
 ---

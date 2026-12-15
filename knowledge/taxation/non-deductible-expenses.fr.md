@@ -92,7 +92,7 @@ relations:
   - { rel: "related-to", to: "withholding-tax-non-compliance" }
   - { rel: "related-to", to: "labuan-tax-regime" }
   - { rel: "related-to", to: "entertainment-expenses" }
-related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates"]
+related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates", "entertainment-expenses"]
 keywords: ["section 39 income tax act 1967", "dépenses non déductibles Malaisie", "dépenses refusées calcul fiscal", "39(1)(j) retenue à la source", "39(1)(r) labuan", "réintégration calcul fiscal Malaisie", "non deductible expenses malaysia"]
 framework: rules
 ---

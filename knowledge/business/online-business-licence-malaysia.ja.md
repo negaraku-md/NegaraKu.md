@@ -110,7 +110,7 @@ relations:
   - { rel: "administered-by", to: "kpdn" }
   - { rel: "part-of", to: "business-licence-malaysia" }
   - { rel: "related-to", to: "register-enterprise-ezbiz" }
-related: ["business-licence-malaysia", "register-enterprise-ezbiz", "register-sdn-bhd", "msic-codes-malaysia", "sector-licence-directory"]
+related: ["business-licence-malaysia", "register-enterprise-ezbiz", "register-sdn-bhd", "msic-codes-malaysia", "sector-licence-directory", "social-media-licensing-malaysia"]
 keywords:
   - "online business licence Malaysia"
   - "e-commerce licence Malaysia"

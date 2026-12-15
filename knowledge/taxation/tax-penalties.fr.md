@@ -95,7 +95,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "tax-audit" }
   - { rel: "related-to", to: "tax-appeal" }
-related: ["tax-audit", "tax-appeal", "tax-clearance", "withholding-tax-non-compliance", "stamp-duty-self-assessment", "sst-02-filing"]
+related: ["tax-audit", "tax-appeal", "tax-clearance", "withholding-tax-non-compliance", "stamp-duty-self-assessment", "sst-02-filing", "tax-investigation"]
 keywords: ["pénalité fiscale Malaisie", "tax penalty Malaysia", "taux de pénalité LHDN", "pénalité section 113(2)", "pénalité paiement tardif SST", "pénalité timbrage tardif droit de timbre", "pénalité RPGT", "kesalahan denda dan penalti", "section 112(3) triple de l'impôt"]
 framework: data-reference
 ---

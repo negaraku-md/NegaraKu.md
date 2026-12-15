@@ -1,5 +1,5 @@
 ---
-topicId: MY-BIZ-0148
+topicId: MY-BIZ-0151
 title: "Cách thay đổi thư ký công ty, kế toán, kiểm toán viên hoặc đại lý thuế ở Malaysia"
 seoTitle: "Thay đổi một hãng dịch vụ doanh nghiệp ở Malaysia"
 socialTitle: "Rời bỏ thư ký công ty hoặc kiểm toán viên của bạn? Bốn quy tắc khác nhau áp dụng — và quy tắc về kiểm toán viên có một biện pháp bảo vệ pháp lý mà hầu hết mọi người bỏ sót."

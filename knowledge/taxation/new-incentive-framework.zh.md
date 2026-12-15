@@ -84,7 +84,7 @@ sources:
 
 entity: "New Incentive Framework"
 relations: []
-related: []
+related: ["special-zones-and-hubs"]
 keywords: ["New Incentive Framework Malaysia", "NIF Malaysia tax incentive", "Pioneer Status Malaysia 2026", "Special Tax Rate Malaysia", "NIA Scorecard", "PIA 1986 deadline"]
 framework: explainer
 ---

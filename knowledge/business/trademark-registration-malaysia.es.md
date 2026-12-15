@@ -105,7 +105,7 @@ relations:
   - { rel: "governs", to: "trademarks-act-2019" }
   - { rel: "explained-in", to: "trademark-classes-fees-malaysia" }
   - { rel: "related-to", to: "ip-ownership-malaysia" }
-related: ["trademark-classes-fees-malaysia", "ip-ownership-malaysia", "company-name-search-ssm"]
+related: ["trademark-classes-fees-malaysia", "ip-ownership-malaysia", "company-name-search-ssm", "geographical-indications-malaysia", "myipo-intellectual-property-corporation"]
 keywords: ["registro de marcas malasia", "marca myipo", "tasa de marca malasia", "trademarks act 2019", "protocolo de madrid malasia", "registrar marca malasia"]
 framework: explainer
 ---

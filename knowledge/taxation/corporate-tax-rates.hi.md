@@ -109,7 +109,7 @@ relations:
   - { rel: "explained-in", to: "form-c-and-cp204" }
   - { rel: "compares-with", to: "business-structure-tax-comparison" }
   - { rel: "related-to", to: "losses-and-group-relief" }
-related: ["income-tax-in-malaysia", "form-c-and-cp204", "company-tax-residence", "losses-and-group-relief"]
+related: ["income-tax-in-malaysia", "form-c-and-cp204", "company-tax-residence", "losses-and-group-relief", "petroleum-income-tax"]
 keywords: ["मलेशिया कॉर्पोरेट कर दर", "मलेशिया SME कर दर", "Malaysia corporate tax rate", "SME tax rate Malaysia", "कंपनी आयकर"]
 framework: rules
 ---

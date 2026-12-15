@@ -1,5 +1,5 @@
 ---
-topicId: MY-BIZ-0148
+topicId: MY-BIZ-0151
 title: "Cara Mengganti Sekretaris Perusahaan, Akuntan, Auditor, atau Agen Pajak Anda di Malaysia"
 seoTitle: "Mengganti Firma Jasa Korporat di Malaysia"
 socialTitle: "Meninggalkan sekretaris perusahaan atau auditor Anda? Empat aturan berbeda berlaku — dan aturan auditor memiliki pengaman hukum yang kebanyakan orang lewatkan."

@@ -97,7 +97,7 @@ relations:
   - { rel: "part-of", to: "sdn-bhd-first-year-compliance" }
   - { rel: "related-to", to: "resident-director-malaysia" }
   - { rel: "related-to", to: "company-secretary-malaysia" }
-related: ["register-sdn-bhd", "what-is-sdn-bhd", "companies-act-2016"]
+related: ["register-sdn-bhd", "what-is-sdn-bhd", "companies-act-2016", "director-service-contracts"]
 keywords:
   - "director requirements Malaysia"
   - "syarat pengarah syarikat"

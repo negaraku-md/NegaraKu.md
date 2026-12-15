@@ -109,7 +109,7 @@ relations:
   - { rel: "related-to", to: "investment-agency-directory" }
   - { rel: "related-to", to: "resident-director-malaysia" }
   - { rel: "governs", to: "companies-act-2016" }
-related: ["register-sdn-bhd", "business-structures-malaysia", "branch-vs-subsidiary-malaysia", "share-capital-malaysia"]
+related: ["register-sdn-bhd", "business-structures-malaysia", "branch-vs-subsidiary-malaysia", "share-capital-malaysia", "repatriate-profits-malaysia"]
 keywords:
   - "मलेशिया में विदेशी स्वामित्व"
   - "मलेशिया में 100 प्रतिशत विदेशी स्वामित्व वाली कंपनी"

@@ -110,7 +110,7 @@ relations:
   - { rel: "governs", to: "foreign-exchange-policy-malaysia" }
   - { rel: "related-to", to: "inflation-cpi" }
   - { rel: "related-to", to: "corporate-bank-account-malaysia" }
-related: ["opr-monetary-policy", "ringgit", "foreign-exchange-policy-malaysia", "payment-regulation-malaysia"]
+related: ["opr-monetary-policy", "ringgit", "foreign-exchange-policy-malaysia", "payment-regulation-malaysia", "anti-money-laundering-act"]
 keywords: ["Bank Negara Malaysia", "BNM", "Central Bank of Malaysia Act 2009", "Malaysia central bank", "Monetary Policy Committee Malaysia"]
 framework: profile
 hero: '/media/economy/bank-negara-malaysia/hero.webp'

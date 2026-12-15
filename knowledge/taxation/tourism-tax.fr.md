@@ -72,7 +72,7 @@ entity: "Tourism Tax (TTx)"
 relations:
   - { rel: "administered-by", to: "sst-explained" }
   - { rel: "related-to", to: "sst-registration" }
-related: ["sst-explained", "sst-registration"]
+related: ["sst-explained", "sst-registration", "departure-levy"]
 keywords: ["tourism tax", "TTx", "taxe de séjour Malaisie", "Tourism Tax Act 2017", "RM10 par chambre", "MyTTx", "RMCD", "taxe Agoda", "taxe hôtelière Malaisie"]
 framework: explainer
 ---

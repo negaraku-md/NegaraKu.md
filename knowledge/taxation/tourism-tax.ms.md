@@ -72,7 +72,7 @@ entity: "Tourism Tax (TTx)"
 relations:
   - { rel: "administered-by", to: "sst-explained" }
   - { rel: "related-to", to: "sst-registration" }
-related: ["sst-explained", "sst-registration"]
+related: ["sst-explained", "sst-registration", "departure-levy"]
 keywords: ["tourism tax", "TTx", "Tourism Tax Act 2017", "RM10 per room", "MyTTx", "RMCD", "Agoda tax", "hotel tax Malaysia"]
 framework: explainer
 ---

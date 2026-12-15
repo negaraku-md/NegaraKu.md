@@ -115,7 +115,7 @@ relations:
   - { rel: "administered-by", to: "royal-malaysian-customs-department" }
   - { rel: "related-to", to: "sales-and-service-tax" }
   - { rel: "related-to", to: "import-duty" }
-related: ["sales-and-service-tax"]
+related: ["sales-and-service-tax", "gaming-and-betting-duty", "windfall-profit-levy"]
 keywords: ["الرسوم الانتقائية ماليزيا", "excise duty", "duti eksais", "Excise Act 1976", "ضريبة السيارات ماليزيا", "ضريبة السكر", "المشروبات المحلّاة", "RMCD", "الجمارك"]
 framework: explainer
 ---

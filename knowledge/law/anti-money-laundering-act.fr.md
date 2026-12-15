@@ -75,7 +75,7 @@ wikidata: "Q26910843"
 relations:
   - { rel: "administered-by", to: "bank-negara-malaysia" }
   - { rel: "related-to", to: "financial-intelligence-unit" }
-related: ["bank-negara-malaysia"]
+related: ["bank-negara-malaysia", "amla-dnfbp-compliance-malaysia"]
 keywords: ["AMLA", "AMLATFPUAA 2001", "Act 613", "blanchiment de capitaux Malaisie", "financement du terrorisme", "institution déclarante", "déclaration d'opération suspecte", "Bank Negara Malaysia", "gel et saisie", "conformité LBC FT", "money laundering Malaysia", "terrorism financing", "reporting institution", "suspicious transaction report", "AML CFT compliance"]
 framework: rules
 ---

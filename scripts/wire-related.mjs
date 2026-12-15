@@ -83,6 +83,28 @@ const PLAN = [
   { base: 'tourism/taman-negara-ecotourism-guide', add: ['gunung-mulu-national-park', 'kuala-lumpur-visitor-guide', 'cameron-highlands-visitor-guide'] },
 ];
 
+// ---- optional external plan (--plan <file.json>) --------------------------
+// For bulk passes (e.g. orphan reconnection) the plan can live in a reviewable
+// JSON data file instead of bloating the hardcoded PLAN above. The file is a
+// JSON array of { base: "category/slug", add: ["slug", ...] } — same shape as
+// PLAN — and its entries are appended, so the built-in edges still apply.
+const planArgIdx = process.argv.indexOf('--plan');
+if (planArgIdx !== -1) {
+  const planPath = process.argv[planArgIdx + 1];
+  if (!planPath) { console.error('[wire-related] --plan needs a file path'); process.exit(1); }
+  let ext;
+  try { ext = JSON.parse(readFileSync(planPath, 'utf8')); }
+  catch (e) { console.error(`[wire-related] cannot read --plan ${planPath}: ${e.message}`); process.exit(1); }
+  if (!Array.isArray(ext)) { console.error('[wire-related] --plan file must be a JSON array of { base, add }'); process.exit(1); }
+  for (const entry of ext) {
+    if (!entry || typeof entry.base !== 'string' || !Array.isArray(entry.add)) {
+      console.error(`[wire-related] bad --plan entry: ${JSON.stringify(entry)}`); process.exit(1);
+    }
+    PLAN.push(entry);
+  }
+  console.log(`[wire-related] +${ext.length} plan entries from ${planPath}`);
+}
+
 // ---- validate every slug in the plan actually exists on disk --------------
 const allSlugs = new Set();
 (function walk(d) {
@@ -94,8 +116,12 @@ const allSlugs = new Set();
 
 let missing = 0;
 for (const { base, add } of PLAN) {
-  const baseSlug = base.split('/')[1];
-  if (!allSlugs.has(baseSlug)) { console.error(`  ✗ base missing: ${base}`); missing++; }
+  const [cat, baseSlug] = base.split('/');
+  // Base must resolve to a real master FILE at exactly category/slug — a
+  // slug-only check would let a wrong category silently wire zero files.
+  if (!cat || !baseSlug || !existsSync(join(KDIR, cat, `${baseSlug}.md`))) {
+    console.error(`  ✗ base master not found at path: ${base}.md`); missing++;
+  }
   for (const t of add) if (!allSlugs.has(t)) { console.error(`  ✗ target missing: ${t} (for ${base})`); missing++; }
 }
 if (missing) { console.error(`\n[wire-related] ${missing} slug(s) not found on disk — fix the PLAN before applying.`); process.exit(1); }

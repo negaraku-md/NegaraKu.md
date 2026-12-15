@@ -89,7 +89,7 @@ relations:
   - { rel: "governs", to: "real-property-gains-tax-act-1976" }
   - { rel: "compares-with", to: "capital-gains-tax" }
   - { rel: "explained-in", to: "rpgt-exemptions" }
-related: ["rpgt-exemptions", "capital-gains-tax", "capital-or-revenue", "lhdn"]
+related: ["rpgt-exemptions", "capital-gains-tax", "capital-or-revenue", "lhdn", "inheritance-and-estate-tax"]
 keywords: ["kadar RPGT Malaysia", "cukai keuntungan harta tanah", "pengiraan RPGT", "RPGT tahun ke-6", "Jadual 5 RPGTA", "CKHT"]
 framework: data-reference
 ---

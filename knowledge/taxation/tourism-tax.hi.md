@@ -72,7 +72,7 @@ entity: "Tourism Tax (TTx)"
 relations:
   - { rel: "administered-by", to: "sst-explained" }
   - { rel: "related-to", to: "sst-registration" }
-related: ["sst-explained", "sst-registration"]
+related: ["sst-explained", "sst-registration", "departure-levy"]
 keywords: ["पर्यटन कर मलेशिया", "tourism tax", "TTx", "Tourism Tax Act 2017", "RM10 प्रति कक्ष", "MyTTx", "RMCD", "Agoda कर", "होटल कर मलेशिया"]
 framework: explainer
 ---

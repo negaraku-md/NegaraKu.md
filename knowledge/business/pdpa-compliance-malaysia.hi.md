@@ -137,7 +137,7 @@ relations:
   - { rel: "explained-in", to: "data-protection-officer-malaysia" }
   - { rel: "explained-in", to: "data-breach-notification-malaysia" }
   - { rel: "explained-in", to: "pdpa-registration-classes" }
-related: ["online-business-licence-malaysia"]
+related: ["online-business-licence-malaysia", "pdpa-registration-classes"]
 keywords: ["pdpa मलेशिया", "व्यक्तिगत डेटा संरक्षण अधिनियम 2010", "act a1727", "डेटा नियंत्रक मलेशिया", "pdpa संशोधन 2024", "pdpa अनुपालन"]
 framework: rules
 ---

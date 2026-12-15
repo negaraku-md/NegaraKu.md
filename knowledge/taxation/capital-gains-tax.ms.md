@@ -89,7 +89,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "compares-with", to: "rpgt-rates" }
   - { rel: "explained-in", to: "capital-or-revenue" }
-related: ["capital-or-revenue", "rpgt-rates", "corporate-tax-rates", "income-tax-act-1967"]
+related: ["capital-or-revenue", "rpgt-rates", "corporate-tax-rates", "income-tax-act-1967", "reit-taxation"]
 keywords: ["cukai keuntungan modal Malaysia", "CKM saham tidak tersenarai", "cukai keuntungan modal", "e-CKM", "seksyen 15C", "2% harga pelupusan kasar"]
 framework: explainer
 ---

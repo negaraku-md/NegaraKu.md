@@ -84,7 +84,7 @@ relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "personal-tax-reliefs" }
-related: ["income-tax-in-malaysia", "personal-tax-reliefs", "corporate-tax-rates"]
+related: ["income-tax-in-malaysia", "personal-tax-reliefs", "corporate-tax-rates", "rental-income-tax"]
 keywords: ["kadar cukai pendapatan individu Malaysia", "kadar cukai individu", "jalur cukai Malaysia", "jadual kadar cukai LHDN", "kadar cukai bukan pemastautin Malaysia 30", "kadar cukai individu YA2025"]
 framework: data-reference
 ---

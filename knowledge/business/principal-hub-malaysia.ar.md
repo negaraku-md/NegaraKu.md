@@ -67,7 +67,7 @@ relations:
   - { rel: "administered-by", to: "mida" }
   - { rel: "related-to", to: "special-zones-and-hubs" }
   - { rel: "related-to", to: "representative-regional-office-malaysia" }
-related: ["mida"]
+related: ["mida", "representative-regional-office-malaysia"]
 keywords: ["المركز الرئيسي ماليزيا", "مركز الخدمات العالمية ماليزيا", "المقر الإقليمي ماليزيا", "حافز MIDA", "principal hub malaysia", "global services hub malaysia", "regional headquarters malaysia", "GSH tax incentive malaysia"]
 framework: explainer
 ---

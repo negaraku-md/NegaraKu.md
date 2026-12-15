@@ -99,7 +99,7 @@ relations:
   - { rel: "part-of", to: "business-licence-malaysia" }
   - { rel: "requires", to: "signboard-licence-malaysia" }
   - { rel: "related-to", to: "registered-office-malaysia" }
-related: ["business-licence-malaysia", "signboard-licence-malaysia", "fnb-licence-malaysia", "registered-office-malaysia", "register-business-sabah"]
+related: ["business-licence-malaysia", "signboard-licence-malaysia", "fnb-licence-malaysia", "registered-office-malaysia", "register-business-sabah", "before-signing-a-shop-or-office-lease"]
 keywords:
   - "व्यवसाय परिसर लाइसेंस मलेशिया"
   - "lesen premis perniagaan"

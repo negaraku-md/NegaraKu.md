@@ -75,7 +75,7 @@ sources:
 entity: "Road Transport Department (Jabatan Pengangkutan Jalan, JPJ)"
 wikidata: "Q6742016"
 relations: []
-related: []
+related: ["road-transport-act"]
 keywords: ["JPJ", "सड़क परिवहन विभाग", "Jabatan Pengangkutan Jalan", "Road Transport Department Malaysia", "MyJPJ", "सड़क कर नवीनीकरण", "road tax renewal", "ड्राइविंग लाइसेंस नवीनीकरण", "driving licence renewal", "e-LKM", "e-LMM", "MySIKAP", "JPJeBid", "Road Transport Act 1987", "KEJARA", "cukai jalan", "lesen memandu"]
 framework: profile
 ---

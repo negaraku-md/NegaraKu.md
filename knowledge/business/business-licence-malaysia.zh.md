@@ -85,7 +85,7 @@ sources:
 
 entity: "Business licensing in Malaysia"
 relations: []
-related: []
+related: ["start-home-based-business-malaysia"]
 keywords:
   - "business licence Malaysia"
   - "lesen perniagaan Malaysia"

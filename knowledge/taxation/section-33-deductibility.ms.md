@@ -117,7 +117,7 @@ relations:
   - { rel: "related-to", to: "non-deductible-expenses" }
   - { rel: "related-to", to: "capital-allowances" }
   - { rel: "related-to", to: "entertainment-expenses" }
-related: ["losses-and-group-relief", "form-c-and-cp204", "withholding-tax-non-compliance"]
+related: ["losses-and-group-relief", "form-c-and-cp204", "withholding-tax-non-compliance", "entertainment-expenses"]
 keywords: ["section 33 income tax act", "wholly and exclusively malaysia", "allowable business expenses malaysia", "tax deductible expenses sdn bhd", "section 33(1) deduction", "lhdn disallowed expenses"]
 framework: explainer
 ---

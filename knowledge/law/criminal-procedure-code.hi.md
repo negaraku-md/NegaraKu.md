@@ -69,7 +69,7 @@ wikidata: "Q25184392"
 relations:
   - { rel: "related-to", to: "penal-code" }
   - { rel: "explained-in", to: "rights-when-arrested-malaysia" }
-related: ["penal-code"]
+related: ["penal-code", "evidence-act-1950"]
 keywords: ["kanun tatacara jenayah", "akta 593", "criminal procedure code", "आपराधिक प्रक्रिया संहिता", "रिमांड", "seksyen 117", "ज़मानत", "seksyen 28A", "गिरफ़्तारी", "आपराधिक मुकदमा", "prima facie"]
 framework: explainer
 ---

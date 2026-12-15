@@ -88,7 +88,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "compares-with", to: "rpgt-rates" }
   - { rel: "explained-in", to: "capital-or-revenue" }
-related: ["capital-or-revenue", "rpgt-rates", "corporate-tax-rates", "income-tax-act-1967"]
+related: ["capital-or-revenue", "rpgt-rates", "corporate-tax-rates", "income-tax-act-1967", "reit-taxation"]
 keywords: ["पूंजीगत लाभ कर मलेशिया", "CGT गैर-सूचीबद्ध शेयर", "पूंजीगत लाभ कर", "capital gains tax Malaysia", "CGT unlisted shares", "e-CKM", "section 15C", "2% gross disposal price"]
 framework: explainer
 ---

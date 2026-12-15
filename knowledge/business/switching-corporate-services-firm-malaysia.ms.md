@@ -1,5 +1,5 @@
 ---
-topicId: MY-BIZ-0148
+topicId: MY-BIZ-0151
 title: "Cara Menukar Setiausaha Syarikat, Akauntan, Juruaudit atau Ejen Cukai Anda di Malaysia"
 seoTitle: "Menukar Firma Perkhidmatan Korporat di Malaysia"
 socialTitle: "Meninggalkan setiausaha syarikat atau juruaudit anda? Empat peraturan berbeza terpakai — dan peraturan juruaudit mempunyai perlindungan undang-undang yang kebanyakan orang terlepas pandang."

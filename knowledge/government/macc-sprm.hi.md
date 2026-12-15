@@ -84,7 +84,7 @@ relations:
   - { rel: "related-to", to: "dewan-negara" }
   - { rel: "affects", to: "glc" }
   - { rel: "related-to", to: "ssm" }
-related: ["parliament", "federal-constitution", "ssm", "malaysia-courts-business-disputes"]
+related: ["parliament", "federal-constitution", "ssm", "malaysia-courts-business-disputes", "whistleblower-protection-act-2010"]
 keywords: ["MACC", "SPRM", "Suruhanjaya Pencegahan Rasuah Malaysia", "मलेशियाई भ्रष्टाचार-रोधी आयोग", "MACC Act 2009", "Act 694", "भ्रष्टाचार-रोधी सलाहकार बोर्ड", "Anti-Corruption Advisory Board", "भ्रष्टाचार पर विशेष समिति", "Special Committee on Corruption"]
 framework: profile
 hero: '/media/government/macc-sprm/hero.webp'

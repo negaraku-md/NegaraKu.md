@@ -105,7 +105,7 @@ relations:
   - { rel: "governs", to: "trademarks-act-2019" }
   - { rel: "explained-in", to: "trademark-classes-fees-malaysia" }
   - { rel: "related-to", to: "ip-ownership-malaysia" }
-related: ["trademark-classes-fees-malaysia", "ip-ownership-malaysia", "company-name-search-ssm"]
+related: ["trademark-classes-fees-malaysia", "ip-ownership-malaysia", "company-name-search-ssm", "geographical-indications-malaysia", "myipo-intellectual-property-corporation"]
 keywords: ["تسجيل العلامات التجارية ماليزيا", "العلامات التجارية myipo", "رسم العلامة التجارية ماليزيا", "قانون العلامات التجارية 2019", "بروتوكول مدريد ماليزيا", "trademark registration malaysia"]
 framework: explainer
 ---

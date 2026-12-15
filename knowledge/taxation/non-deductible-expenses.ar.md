@@ -93,7 +93,7 @@ relations:
   - { rel: "related-to", to: "withholding-tax-non-compliance" }
   - { rel: "related-to", to: "labuan-tax-regime" }
   - { rel: "related-to", to: "entertainment-expenses" }
-related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates"]
+related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates", "entertainment-expenses"]
 keywords: ["المادة 39 قانون ضريبة الدخل 1967", "النفقات غير القابلة للخصم في ماليزيا", "النفقات المرفوضة في حساب الضريبة", "39(1)(j) ضريبة الاستقطاع", "39(1)(r) لابوان", "الإضافات في حساب الضريبة في ماليزيا", "section 39 income tax act 1967", "non deductible expenses malaysia"]
 framework: rules
 ---

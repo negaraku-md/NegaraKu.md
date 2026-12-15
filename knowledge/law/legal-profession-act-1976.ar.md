@@ -74,7 +74,7 @@ wikidata: "Q6741941"
 relations:
   - { rel: "governs", to: "advocates-and-solicitors-disciplinary-board" }
   - { rel: "related-to", to: "federal-constitution-of-malaysia" }
-related: ["federal-constitution"]
+related: ["federal-constitution", "bar-council-malaysia"]
 keywords: ["قانون مهنة المحاماة 1976", "مجلس المحامين", "Malaysian Bar", "المحامي المرافع والوكيل القانوني", "المجلس التأديبي", "Act 166", "مهنة المحاماة في ماليزيا"]
 framework: explainer
 ---

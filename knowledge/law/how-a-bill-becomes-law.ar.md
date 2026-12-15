@@ -82,7 +82,7 @@ relations:
   - { rel: "part-of", to: "malaysia" }
   - { rel: "related-to", to: "parliament" }
   - { rel: "explained-in", to: "akta" }
-related: ["federal-constitution", "parliament", "dewan-negara", "warta-kerajaan"]
+related: ["federal-constitution", "parliament", "dewan-negara", "warta-kerajaan", "sources-of-malaysian-law"]
 keywords: ["كيف يصبح مشروع القانون قانونًا", "عملية التشريع في ماليزيا", "القراءة الأولى الثانية الثالثة", "الموافقة الملكية يانغ دي-بيرتوان أغونغ", "المادة 66 الدستور الاتحادي", "Dewan Negara", "نشر القانون في الجريدة الرسمية", "المادة 68 مشروع القانون المالي"]
 framework: explainer
 ---

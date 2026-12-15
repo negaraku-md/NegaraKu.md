@@ -74,7 +74,7 @@ wikidata: "Q6741941"
 relations:
   - { rel: "governs", to: "advocates-and-solicitors-disciplinary-board" }
   - { rel: "related-to", to: "federal-constitution-of-malaysia" }
-related: ["federal-constitution"]
+related: ["federal-constitution", "bar-council-malaysia"]
 keywords: ["विधिक पेशा अधिनियम 1976", "बार काउंसिल", "Malaysian Bar", "अधिवक्ता एवं सॉलिसिटर", "अनुशासन बोर्ड", "Act 166", "मलेशिया का विधिक पेशा"]
 framework: explainer
 ---

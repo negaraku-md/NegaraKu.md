@@ -82,7 +82,7 @@ relations:
   - { rel: "part-of", to: "malaysia" }
   - { rel: "related-to", to: "parliament" }
   - { rel: "explained-in", to: "akta" }
-related: ["federal-constitution", "parliament", "dewan-negara", "warta-kerajaan"]
+related: ["federal-constitution", "parliament", "dewan-negara", "warta-kerajaan", "sources-of-malaysian-law"]
 keywords: ["विधेयक अधिनियम कैसे बनता है", "मलेशिया में विधान प्रक्रिया", "पहली दूसरी तीसरी रीडिंग", "राजकीय अनुमोदन Yang di-Pertuan Agong", "Article 66 संघीय संविधान", "Dewan Negara", "अधिनियम का राजपत्रीकरण", "Article 68 धन विधेयक"]
 framework: explainer
 ---

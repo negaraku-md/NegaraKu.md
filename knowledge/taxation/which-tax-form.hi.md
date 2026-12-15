@@ -88,7 +88,7 @@ relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "form-e-ea-cp8d-malaysia" }
-related: ["personal-tax-rates", "individual-tax-residence", "form-e-ea-cp8d-malaysia", "form-c-and-cp204"]
+related: ["personal-tax-rates", "individual-tax-residence", "form-e-ea-cp8d-malaysia", "form-c-and-cp204", "freelancer-and-gig-tax"]
 keywords: ["कौन-सा LHDN फ़ॉर्म", "which LHDN form", "Form BE बनाम Form B", "Form BE vs Form B", "borang BE tarikh akhir", "Form M अनिवासी मलेशिया", "Form M non-resident Malaysia", "LHDN दाख़िली समय-सीमा 2026", "e-Filing रियायत-अवधि मलेशिया"]
 framework: data-reference
 ---

@@ -71,7 +71,7 @@ relations:
   - { rel: "related-to", to: "parliament" }
   - { rel: "related-to", to: "yang-di-pertuan-agong" }
   - { rel: "related-to", to: "majlis-raja-raja" }
-related: ["three-tiers-of-government", "federal-constitution", "parliament", "dewan-rakyat", "yang-di-pertuan-agong", "majlis-raja-raja"]
+related: ["three-tiers-of-government", "federal-constitution", "parliament", "dewan-rakyat", "yang-di-pertuan-agong", "majlis-raja-raja", "elections-act-and-election-commission"]
 keywords: ["المفوضية الماليزية للانتخابات", "لجنة الانتخابات", "Suruhanjaya Pilihan Raya", "SPR", "Election Commission", "المادة 113", "المادة 114", "Perkara 113", "Perkara 114", "الدستور الاتحادي", "Perlembagaan Persekutuan", "إعادة ترسيم الدوائر", "سجل الناخبين", "الجدول الثالث عشر", "Jadual Ketiga Belas"]
 framework: profile
 ---

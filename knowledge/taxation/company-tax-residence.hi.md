@@ -83,7 +83,7 @@ relations:
   - { rel: "affects", to: "corporate-tax-rates" }
   - { rel: "related-to", to: "losses-and-group-relief" }
   - { rel: "compares-with", to: "permanent-establishment" }
-related: ["corporate-tax-rates", "income-tax-act-1967", "lhdn", "sdn-bhd"]
+related: ["corporate-tax-rates", "income-tax-act-1967", "lhdn", "sdn-bhd", "foreign-source-income"]
 keywords: ["कंपनी कर-निवास मलेशिया", "प्रबंधन और नियंत्रण", "धारा 8 आय कर अधिनियम", "taraf mastautin syarikat", "resident company Malaysia"]
 framework: explainer
 ---

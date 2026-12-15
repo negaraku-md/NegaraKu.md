@@ -93,7 +93,7 @@ relations:
   - { rel: "related-to", to: "withholding-tax-non-compliance" }
   - { rel: "related-to", to: "labuan-tax-regime" }
   - { rel: "related-to", to: "entertainment-expenses" }
-related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates"]
+related: ["section-33-deductibility", "labuan-tax-regime", "withholding-tax-non-compliance", "withholding-tax-rates", "entertainment-expenses"]
 keywords: ["seksyen 39 akta cukai pendapatan 1967", "perbelanjaan tidak boleh ditolak malaysia", "perbelanjaan ditolak pengiraan cukai", "39(1)(j) cukai pegangan", "39(1)(r) labuan", "campuran semula pengiraan cukai malaysia"]
 framework: rules
 ---

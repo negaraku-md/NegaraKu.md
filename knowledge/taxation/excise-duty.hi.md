@@ -115,7 +115,7 @@ relations:
   - { rel: "administered-by", to: "royal-malaysian-customs-department" }
   - { rel: "related-to", to: "sales-and-service-tax" }
   - { rel: "related-to", to: "import-duty" }
-related: ["sales-and-service-tax"]
+related: ["sales-and-service-tax", "gaming-and-betting-duty", "windfall-profit-levy"]
 keywords: ["उत्पाद शुल्क मलेशिया", "excise duty", "duti eksais", "Excise Act 1976", "कार कर मलेशिया", "शर्करा कर", "शर्करायुक्त पेय", "RMCD", "सीमा शुल्क"]
 framework: explainer
 ---

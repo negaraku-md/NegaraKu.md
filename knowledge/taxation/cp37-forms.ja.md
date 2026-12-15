@@ -72,7 +72,7 @@ entity: "CP37 withholding tax forms"
 relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "part-of", to: "withholding-tax-rates" }
-related: ["withholding-tax-rates", "withholding-tax-special-classes", "withholding-tax-digital-services", "withholding-tax-non-compliance"]
+related: ["withholding-tax-rates", "withholding-tax-special-classes", "withholding-tax-digital-services", "withholding-tax-non-compliance", "e-wht-electronic-withholding-tax"]
 keywords: ["CP37", "CP37A", "CP37D", "CP37DS", "CP37S", "withholding tax form Malaysia", "LHDN withholding tax payment form"]
 framework: data-reference
 ---

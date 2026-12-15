@@ -132,7 +132,7 @@ relations:
   - { rel: "administered-by", to: "ssm" }
   - { rel: "requires", to: "stamp-duty-share-transfer" }
   - { rel: "related-to", to: "register-of-members" }
-related: ["stamp-duty-share-transfer", "register-of-members", "share-allotment", "share-transmission", "capital-gains-tax", "beneficial-ownership"]
+related: ["stamp-duty-share-transfer", "register-of-members", "share-allotment", "share-transmission", "capital-gains-tax", "beneficial-ownership", "mergers-acquisitions-malaysia"]
 keywords: ["share transfer Malaysia", "transfer shares Sdn Bhd", "Form 32A share transfer", "section 106 Companies Act 2016", "share transfer stamp duty 30 days"]
 framework: how-to
 ---

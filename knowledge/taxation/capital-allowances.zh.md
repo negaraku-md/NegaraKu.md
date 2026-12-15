@@ -130,7 +130,7 @@ sources:
 
 entity: "Capital allowances under Schedule 3 of the Income Tax Act 1967"
 relations: []
-related: []
+related: ["industrial-building-allowance"]
 keywords: ["capital allowance malaysia", "schedule 3 income tax act 1967", "initial allowance annual allowance", "balancing charge malaysia", "small value asset RM2000", "qualifying plant expenditure"]
 framework: explainer
 ---

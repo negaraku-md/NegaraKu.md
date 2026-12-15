@@ -140,7 +140,7 @@ relations:
   - { rel: "part-of", to: "sst-explained" }
   - { rel: "explained-in", to: "sst-rate-table" }
   - { rel: "requires", to: "sst-registration" }
-related: ["sst-explained", "sst-registration", "sst-rate-table", "sst-b2b-exemption", "sst-02-filing"]
+related: ["sst-explained", "sst-registration", "sst-rate-table", "sst-b2b-exemption", "sst-02-filing", "sst-rental-exemption-sme"]
 keywords: ["توسعة SST 2025", "SST expansion 2025", "توسعة ضريبة الخدمات ماليزيا", "ضريبة خدمات المجموعة K التأجير", "ضريبة خدمات الإنشاء 6%", "إعفاء العقد غير القابل لإعادة النظر", "ضريبة خدمات الرعاية الصحية الخاصة"]
 framework: rules
 ---

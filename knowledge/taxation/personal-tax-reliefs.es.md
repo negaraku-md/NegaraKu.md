@@ -65,7 +65,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "corporate-tax-rates" }
   - { rel: "compares-with", to: "corporate-tax-rates" }
-related: ["income-tax-in-malaysia", "corporate-tax-rates", "sst-explained", "epf-socso-guide"]
+related: ["income-tax-in-malaysia", "corporate-tax-rates", "sst-explained", "epf-socso-guide", "joint-or-separate-assessment"]
 keywords: ["desgravación fiscal Malasia", "Malaysia tax relief", "pelepasan cukai individu", "lista de comprobación de desgravaciones fiscales Malasia", "desgravaciones Formulario BE", "desgravación individual LHDN"]
 framework: how-to
 ---

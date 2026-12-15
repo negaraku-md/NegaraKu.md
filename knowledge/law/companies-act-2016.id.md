@@ -83,7 +83,7 @@ relations:
   - { rel: "governs", to: "close-a-company" }
   - { rel: "requires", to: "appoint-company-secretary" }
   - { rel: "explained-in", to: "sdn-bhd-filing-calendar" }
-related: ["ssm", "register-sdn-bhd", "sdn-bhd", "directors-duties", "annual-return"]
+related: ["ssm", "register-sdn-bhd", "sdn-bhd", "directors-duties", "annual-return", "companies-amendment-act-2024", "insolvency-and-bankruptcy-law", "winding-up-by-court-malaysia"]
 keywords: ["Akta Syarikat 2016", "Akta 777", "Akta A1701", "undang-undang korporat Malaysia", "kerangka undang-undang SSM"]
 framework: data-reference
 wikidata: "Q142235973"

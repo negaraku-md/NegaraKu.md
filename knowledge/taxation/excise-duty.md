@@ -114,7 +114,7 @@ relations:
   - { rel: "administered-by", to: "royal-malaysian-customs-department" }
   - { rel: "related-to", to: "sales-and-service-tax" }
   - { rel: "related-to", to: "import-duty" }
-related: ["sales-and-service-tax"]
+related: ["sales-and-service-tax", "gaming-and-betting-duty", "windfall-profit-levy"]
 keywords: ["duti eksais", "excise duty", "Akta Eksais 1976", "cukai kereta", "duti eksais rokok", "cukai gula", "minuman bergula", "JKDM", "kastam"]
 framework: explainer
 ---

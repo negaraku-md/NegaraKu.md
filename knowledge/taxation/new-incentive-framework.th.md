@@ -90,7 +90,7 @@ relations:
   - { rel: "related-to", to: "tax-incentives-directory" }
   - { rel: "compares-with", to: "special-zones-and-hubs" }
   - { rel: "affects", to: "global-minimum-tax-pillar-two" }
-related: ["corporate-tax-rates", "global-minimum-tax-pillar-two", "reinvestment-allowance"]
+related: ["corporate-tax-rates", "global-minimum-tax-pillar-two", "reinvestment-allowance", "special-zones-and-hubs"]
 keywords: ["New Incentive Framework Malaysia", "NIF Malaysia tax incentive", "Pioneer Status Malaysia 2026", "Special Tax Rate Malaysia", "NIA Scorecard", "PIA 1986 deadline"]
 framework: explainer
 ---

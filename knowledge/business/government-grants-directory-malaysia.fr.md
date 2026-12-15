@@ -73,7 +73,7 @@ relations:
   - { rel: "related-to", to: "sme-financing-malaysia" }
   - { rel: "related-to", to: "venture-capital-private-equity-malaysia" }
   - { rel: "related-to", to: "mdec-digital-status" }
-related: ["sme-financing-malaysia"]
+related: ["sme-financing-malaysia", "mdec-digital-grants", "msme-digital-grant-madani"]
 keywords: ["subventions publiques Malaisie", "subvention PME Malaisie", "subvention startup Malaisie", "cradle CIP grant", "MDEC digital grant", "MSME digital grant madani", "subvention de contrepartie Malaisie", "financement d'entreprise Malaisie"]
 framework: data-reference
 ---

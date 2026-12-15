@@ -135,7 +135,7 @@ relations:
   - { rel: "administered-by", to: "ssm" }
   - { rel: "requires", to: "stamp-duty-share-transfer" }
   - { rel: "related-to", to: "register-of-members" }
-related: ["stamp-duty-share-transfer", "register-of-members", "share-allotment", "share-transmission", "capital-gains-tax", "beneficial-ownership"]
+related: ["stamp-duty-share-transfer", "register-of-members", "share-allotment", "share-transmission", "capital-gains-tax", "beneficial-ownership", "mergers-acquisitions-malaysia"]
 keywords: ["transfert d'actions Malaisie", "share transfer Malaysia", "transférer des actions Sdn Bhd", "transfer shares Sdn Bhd", "Form 32A transfert d'actions", "Form 32A share transfer", "section 106 Companies Act 2016", "droit de timbre transfert d'actions 30 jours"]
 framework: how-to
 ---

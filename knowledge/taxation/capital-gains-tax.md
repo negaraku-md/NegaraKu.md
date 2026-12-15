@@ -86,7 +86,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "compares-with", to: "rpgt-rates" }
   - { rel: "explained-in", to: "capital-or-revenue" }
-related: ["capital-or-revenue", "rpgt-rates", "corporate-tax-rates", "income-tax-act-1967"]
+related: ["capital-or-revenue", "rpgt-rates", "corporate-tax-rates", "income-tax-act-1967", "reit-taxation"]
 keywords: ["capital gains tax Malaysia", "CGT unlisted shares", "cukai keuntungan modal", "e-CKM", "section 15C", "2% gross disposal price"]
 framework: explainer
 ---

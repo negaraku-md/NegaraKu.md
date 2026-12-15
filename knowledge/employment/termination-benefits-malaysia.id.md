@@ -90,7 +90,7 @@ relations:
   - { rel: "administered-by", to: "jtksm" }
   - { rel: "part-of", to: "termination-of-employment-malaysia" }
   - { rel: "related-to", to: "retrenchment-malaysia" }
-related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist"]
+related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist", "compensation-loss-of-employment-tax"]
 keywords: ["faedah penamatan malaysia", "pengiraan faedah pemberhentian kerja", "peraturan tblb 1980", "bayaran pampasan malaysia", "faedah lay off malaysia", "gaji 10 15 20 hari"]
 framework: rules
 ---

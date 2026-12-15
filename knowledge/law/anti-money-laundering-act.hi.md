@@ -75,7 +75,7 @@ wikidata: "Q26910843"
 relations:
   - { rel: "administered-by", to: "bank-negara-malaysia" }
   - { rel: "related-to", to: "financial-intelligence-unit" }
-related: ["bank-negara-malaysia"]
+related: ["bank-negara-malaysia", "amla-dnfbp-compliance-malaysia"]
 keywords: ["AMLA", "AMLATFPUAA 2001", "Act 613", "धन शोधन मलेशिया", "आतंकवाद वित्तपोषण", "रिपोर्टिंग संस्थान", "संदिग्ध लेनदेन रिपोर्ट", "बैंक नेगारा मलेशिया", "फ्रीज़िंग और जब्ती", "AML CFT अनुपालन", "money laundering Malaysia", "terrorism financing", "reporting institution", "suspicious transaction report", "Bank Negara Malaysia", "AML CFT compliance"]
 framework: rules
 ---

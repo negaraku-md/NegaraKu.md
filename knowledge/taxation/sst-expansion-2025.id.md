@@ -135,7 +135,7 @@ sources:
 
 entity: "Service tax expansion 2025"
 relations: []
-related: []
+related: ["sst-rental-exemption-sme"]
 keywords: ["SST expansion 2025", "service tax expansion Malaysia", "Group K rental leasing service tax", "construction service tax 6%", "non-reviewable contract exemption", "private healthcare service tax"]
 framework: rules
 ---

@@ -90,7 +90,7 @@ relations:
   - { rel: "administered-by", to: "jtksm" }
   - { rel: "part-of", to: "termination-of-employment-malaysia" }
   - { rel: "related-to", to: "retrenchment-malaysia" }
-related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist"]
+related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist", "compensation-loss-of-employment-tax"]
 keywords: ["indemnités de licenciement malaisie", "calcul de l'indemnité de licenciement collectif", "règlement TBLB 1980", "indemnité de départ malaisie", "indemnités de mise à pied malaisie", "10 15 20 jours de salaire", "termination benefits malaysia", "TBLB regulations 1980"]
 framework: rules
 ---

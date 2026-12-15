@@ -90,7 +90,7 @@ relations:
   - { rel: "administered-by", to: "jtksm" }
   - { rel: "part-of", to: "termination-of-employment-malaysia" }
   - { rel: "related-to", to: "retrenchment-malaysia" }
-related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist"]
+related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist", "compensation-loss-of-employment-tax"]
 keywords: ["सेवा-समाप्ति लाभ मलेशिया", "छंटनी लाभ गणना", "TBLB विनियम 1980", "सेवा-निवृत्ति भुगतान मलेशिया", "अस्थायी-निलंबन लाभ मलेशिया", "10 15 20 दिन मज़दूरी", "termination benefits malaysia", "TBLB regulations 1980"]
 framework: rules
 ---

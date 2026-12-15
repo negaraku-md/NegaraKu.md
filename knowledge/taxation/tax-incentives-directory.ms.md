@@ -86,7 +86,7 @@ relations:
   - { rel: "related-to", to: "new-incentive-framework" }
   - { rel: "compares-with", to: "special-zones-and-hubs" }
   - { rel: "related-to", to: "investment-agency-directory" }
-related: ["new-incentive-framework", "reinvestment-allowance", "double-deduction-list", "corporate-tax-rates", "global-minimum-tax-pillar-two"]
+related: ["new-incentive-framework", "reinvestment-allowance", "double-deduction-list", "corporate-tax-rates", "global-minimum-tax-pillar-two", "angel-investor-tax-incentive", "approved-research-allowance", "special-zones-and-hubs"]
 keywords: ["senarai insentif cukai Malaysia", "insentif cukai MIDA", "status Taraf Perintis Malaysia", "insentif Global Services Hub", "perintah warta insentif Malaysia", "direktori insentif cukai Malaysia"]
 framework: data-reference
 ---

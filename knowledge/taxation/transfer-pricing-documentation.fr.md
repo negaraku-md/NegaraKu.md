@@ -112,7 +112,7 @@ relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "cbcr-and-master-file" }
-related: ["cbcr-and-master-file", "permanent-establishment", "corporate-tax-rates", "losses-and-group-relief"]
+related: ["cbcr-and-master-file", "permanent-establishment", "corporate-tax-rates", "losses-and-group-relief", "advance-pricing-arrangement"]
 keywords: ["documentation prix de transfert Malaisie", "transfer pricing documentation Malaysia", "documentation TPD contemporaine Malaisie", "pénalité section 113B", "surtaxe section 140A(3C)", "P.U.(A) 165/2023", "seuil prix de transfert Malaisie"]
 framework: rules
 ---

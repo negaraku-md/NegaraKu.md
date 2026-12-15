@@ -90,7 +90,7 @@ relations:
   - { rel: "explained-in", to: "premise-licence-malaysia" }
   - { rel: "explained-in", to: "sector-licence-directory" }
   - { rel: "related-to", to: "msic-codes-malaysia" }
-related: ["premise-licence-malaysia", "signboard-licence-malaysia", "sector-licence-directory", "online-business-licence-malaysia", "msic-codes-malaysia", "register-business-sabah", "register-business-sarawak", "register-sdn-bhd"]
+related: ["premise-licence-malaysia", "signboard-licence-malaysia", "sector-licence-directory", "online-business-licence-malaysia", "msic-codes-malaysia", "register-business-sabah", "register-business-sarawak", "register-sdn-bhd", "start-home-based-business-malaysia"]
 keywords:
   - "business licence Malaysia"
   - "मलेशिया व्यवसाय लाइसेंस"

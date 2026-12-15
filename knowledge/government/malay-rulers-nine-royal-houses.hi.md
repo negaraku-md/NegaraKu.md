@@ -83,7 +83,7 @@ relations:
   - { rel: "compares-with", to: "yang-di-pertuan-agong" }
   - { rel: "related-to", to: "conference-of-rulers-majlis-raja-raja" }
   - { rel: "explained-in", to: "federal-constitution-malaysia" }
-related: ["yang-di-pertuan-agong", "federal-constitution"]
+related: ["yang-di-pertuan-agong", "federal-constitution", "yang-di-pertuan-agong-and-conference-of-rulers"]
 keywords: ["मलय शासक", "raja melayu", "सुल्तान", "sultan", "yang di-pertuan besar", "Perlis के राजा", "raja perlis", "राजगद्दी का उत्तराधिकार", "pewarisan takhta", "संवैधानिक राजा", "raja berperlembagaan", "आदत परपातिह", "adat perpatih", "राज्य संविधान", "perlembagaan negeri", "शासक सम्मेलन", "majlis raja-raja"]
 framework: explainer
 ---

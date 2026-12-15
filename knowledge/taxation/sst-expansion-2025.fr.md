@@ -140,7 +140,7 @@ relations:
   - { rel: "part-of", to: "sst-explained" }
   - { rel: "explained-in", to: "sst-rate-table" }
   - { rel: "requires", to: "sst-registration" }
-related: ["sst-explained", "sst-registration", "sst-rate-table", "sst-b2b-exemption", "sst-02-filing"]
+related: ["sst-explained", "sst-registration", "sst-rate-table", "sst-b2b-exemption", "sst-02-filing", "sst-rental-exemption-sme"]
 keywords: ["extension SST 2025", "extension taxe sur les services Malaisie", "taxe sur les services location Groupe K", "taxe sur les services construction 6%", "exonération contrat non révisable", "taxe sur les services santé privée", "SST expansion 2025"]
 framework: rules
 ---

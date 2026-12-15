@@ -81,7 +81,7 @@ relations:
   - { rel: "part-of", to: "malaysia" }
   - { rel: "related-to", to: "parliament" }
   - { rel: "explained-in", to: "akta" }
-related: ["federal-constitution", "parliament", "dewan-negara", "warta-kerajaan"]
+related: ["federal-constitution", "parliament", "dewan-negara", "warta-kerajaan", "sources-of-malaysian-law"]
 keywords: ["rang undang-undang menjadi akta", "proses penggubalan undang-undang Malaysia", "bacaan pertama kedua ketiga", "perkenan diraja Yang di-Pertuan Agong", "Perkara 66 Perlembagaan Persekutuan", "Dewan Negara rang undang-undang", "pewartaan akta", "Perkara 68 rang undang-undang wang"]
 framework: explainer
 ---

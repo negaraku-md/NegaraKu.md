@@ -90,7 +90,7 @@ relations:
   - { rel: "administered-by", to: "jtksm" }
   - { rel: "part-of", to: "termination-of-employment-malaysia" }
   - { rel: "related-to", to: "retrenchment-malaysia" }
-related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist"]
+related: ["termination-of-employment-malaysia", "retrenchment-malaysia", "offboarding-statutory-checklist", "compensation-loss-of-employment-tax"]
 keywords: ["termination benefits malaysia", "retrenchment benefit calculation", "TBLB regulations 1980", "severance pay malaysia", "lay off benefits malaysia", "10 15 20 days wages"]
 framework: rules
 ---

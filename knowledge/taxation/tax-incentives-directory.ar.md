@@ -86,7 +86,7 @@ relations:
   - { rel: "related-to", to: "new-incentive-framework" }
   - { rel: "compares-with", to: "special-zones-and-hubs" }
   - { rel: "related-to", to: "investment-agency-directory" }
-related: ["new-incentive-framework", "reinvestment-allowance", "double-deduction-list", "corporate-tax-rates", "global-minimum-tax-pillar-two"]
+related: ["new-incentive-framework", "reinvestment-allowance", "double-deduction-list", "corporate-tax-rates", "global-minimum-tax-pillar-two", "angel-investor-tax-incentive", "approved-research-allowance", "special-zones-and-hubs"]
 keywords: ["قائمة الحوافز الضريبية ماليزيا", "Malaysia tax incentives list", "حافز MIDA الضريبي", "حالة Pioneer Status ماليزيا", "حافز Global Services Hub", "أمر توريد الحوافز ماليزيا", "دليل الحوافز الضريبية ماليزيا"]
 framework: data-reference
 ---

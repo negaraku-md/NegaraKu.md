@@ -65,7 +65,7 @@ relations:
   - { rel: "related-to", to: "federal-constitution" }
   - { rel: "related-to", to: "fundamental-liberties" }
   - { rel: "related-to", to: "court-hierarchy" }
-related: ["penal-code", "federal-constitution", "fundamental-liberties", "court-hierarchy"]
+related: ["penal-code", "federal-constitution", "fundamental-liberties", "court-hierarchy", "prevention-of-crime-act-poca"]
 keywords: ["SOSMA", "Security Offences Special Measures Act 2012", "Act 747", "security offence Malaysia", "28-day detention", "First Schedule Penal Code Chapter VI VIA", "protected witness"]
 framework: explainer
 ---

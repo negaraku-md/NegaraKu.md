@@ -83,7 +83,7 @@ relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "personal-tax-reliefs" }
-related: ["income-tax-in-malaysia", "personal-tax-reliefs", "corporate-tax-rates"]
+related: ["income-tax-in-malaysia", "personal-tax-reliefs", "corporate-tax-rates", "rental-income-tax"]
 keywords: ["tipo del impuesto sobre la renta personal Malasia", "personal income tax rate Malaysia", "kadar cukai individu", "tramo impositivo Malasia", "tabla de tipos LHDN", "tipo impositivo no residente Malasia 30", "tipo impositivo individual YA2025"]
 framework: data-reference
 ---

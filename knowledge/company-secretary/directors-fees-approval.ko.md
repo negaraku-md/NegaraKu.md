@@ -90,7 +90,7 @@ relations:
   - { rel: "administered-by", to: "ssm" }
   - { rel: "part-of", to: "directors-duties" }
   - { rel: "related-to", to: "directors-report" }
-related: ["directors-duties", "directors-report", "loans-to-directors", "disclosure-of-interest"]
+related: ["directors-duties", "directors-report", "loans-to-directors", "disclosure-of-interest", "compensation-loss-of-employment-tax"]
 keywords: ["directors fees Malaysia", "section 230 Companies Act 2016", "compensation for loss of office Malaysia", "yuran pengarah syarikat", "director remuneration approval Sdn Bhd", "section 227 payment loss of office"]
 framework: rules
 ---

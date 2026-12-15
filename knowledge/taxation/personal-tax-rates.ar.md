@@ -84,7 +84,7 @@ relations:
   - { rel: "administered-by", to: "lhdn" }
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "personal-tax-reliefs" }
-related: ["income-tax-in-malaysia", "personal-tax-reliefs", "corporate-tax-rates"]
+related: ["income-tax-in-malaysia", "personal-tax-reliefs", "corporate-tax-rates", "rental-income-tax"]
 keywords: ["معدل ضريبة الدخل الشخصي ماليزيا", "personal income tax rate Malaysia", "kadar cukai individu", "شريحة ضريبية ماليزيا", "جدول معدلات ضريبة LHDN", "معدل ضريبة غير المقيم ماليزيا 30", "معدل ضريبة الفرد YA2025"]
 framework: data-reference
 ---

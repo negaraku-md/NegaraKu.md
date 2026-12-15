@@ -109,7 +109,7 @@ relations:
   - { rel: "related-to", to: "investment-agency-directory" }
   - { rel: "related-to", to: "resident-director-malaysia" }
   - { rel: "governs", to: "companies-act-2016" }
-related: ["register-sdn-bhd", "business-structures-malaysia", "branch-vs-subsidiary-malaysia", "share-capital-malaysia"]
+related: ["register-sdn-bhd", "business-structures-malaysia", "branch-vs-subsidiary-malaysia", "share-capital-malaysia", "repatriate-profits-malaysia"]
 keywords:
   - "propriété étrangère Malaisie"
   - "entreprise détenue à 100 pour cent par des étrangers Malaisie"

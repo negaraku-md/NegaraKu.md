@@ -112,7 +112,7 @@ relations:
   - { rel: "requires", to: "premise-licence-malaysia" }
   - { rel: "requires", to: "signboard-licence-malaysia" }
   - { rel: "administered-by", to: "jakim" }
-related: ["business-licence-malaysia", "premise-licence-malaysia", "signboard-licence-malaysia", "wrt-licence-malaysia"]
+related: ["business-licence-malaysia", "premise-licence-malaysia", "signboard-licence-malaysia", "wrt-licence-malaysia", "halal-certification-malaysia", "starting-a-restaurant-business-malaysia"]
 keywords:
   - "licencia de restaurante Malasia"
   - "restaurant licence Malaysia"

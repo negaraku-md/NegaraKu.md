@@ -69,7 +69,7 @@ wikidata: "Q25184392"
 relations:
   - { rel: "related-to", to: "penal-code" }
   - { rel: "explained-in", to: "rights-when-arrested-malaysia" }
-related: ["penal-code"]
+related: ["penal-code", "evidence-act-1950"]
 keywords: ["kanun tatacara jenayah", "akta 593", "criminal procedure code", "código de procedimiento penal", "prisión preventiva", "seksyen 117", "fianza", "seksyen 28A", "arresto", "juicio penal", "prima facie"]
 framework: explainer
 ---

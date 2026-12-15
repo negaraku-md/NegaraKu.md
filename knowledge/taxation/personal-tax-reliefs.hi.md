@@ -65,7 +65,7 @@ relations:
   - { rel: "governs", to: "income-tax-act-1967" }
   - { rel: "related-to", to: "corporate-tax-rates" }
   - { rel: "compares-with", to: "corporate-tax-rates" }
-related: ["income-tax-in-malaysia", "corporate-tax-rates", "sst-explained", "epf-socso-guide"]
+related: ["income-tax-in-malaysia", "corporate-tax-rates", "sst-explained", "epf-socso-guide", "joint-or-separate-assessment"]
 keywords: ["मलेशिया कर छूट", "Malaysia tax relief", "pelepasan cukai individu", "कर छूट जाँच-सूची मलेशिया", "Form BE छूटें", "LHDN व्यक्तिगत छूट"]
 framework: how-to
 ---

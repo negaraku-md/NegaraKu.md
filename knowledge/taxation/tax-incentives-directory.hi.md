@@ -86,7 +86,7 @@ relations:
   - { rel: "related-to", to: "new-incentive-framework" }
   - { rel: "compares-with", to: "special-zones-and-hubs" }
   - { rel: "related-to", to: "investment-agency-directory" }
-related: ["new-incentive-framework", "reinvestment-allowance", "double-deduction-list", "corporate-tax-rates", "global-minimum-tax-pillar-two"]
+related: ["new-incentive-framework", "reinvestment-allowance", "double-deduction-list", "corporate-tax-rates", "global-minimum-tax-pillar-two", "angel-investor-tax-incentive", "approved-research-allowance", "special-zones-and-hubs"]
 keywords: ["मलेशिया कर प्रोत्साहन सूची", "Malaysia tax incentives list", "MIDA कर प्रोत्साहन", "Pioneer Status मलेशिया स्थिति", "Global Services Hub प्रोत्साहन", "मलेशिया प्रोत्साहन राजपत्र आदेश", "मलेशिया कर प्रोत्साहन निर्देशिका"]
 framework: data-reference
 ---

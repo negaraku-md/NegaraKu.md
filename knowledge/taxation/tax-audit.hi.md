@@ -102,7 +102,7 @@ relations:
   - { rel: "related-to", to: "tax-appeal" }
   - { rel: "related-to", to: "tax-penalties" }
   - { rel: "affects", to: "transfer-pricing-documentation" }
-related: ["transfer-pricing-documentation", "form-c-and-cp204", "withholding-tax-non-compliance"]
+related: ["transfer-pricing-documentation", "form-c-and-cp204", "withholding-tax-non-compliance", "tax-investigation"]
 keywords: ["LHDN कर-ऑडिट", "audit cukai LHDN", "कर-ऑडिट फ्रेमवर्क मलेशिया", "स्वैच्छिक प्रकटन LHDN", "penalti audit cukai", "rangka kerja audit cukai", "tax audit Malaysia"]
 framework: explainer
 ---

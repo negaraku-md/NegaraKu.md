@@ -86,7 +86,7 @@ relations:
   - { rel: "governs", to: "forced-labour-compliance-malaysia" }
   - { rel: "governs", to: "hiring-foreign-workers-malaysia" }
   - { rel: "compares-with", to: "sabah-sarawak-labour-ordinance" }
-related: ["employment-act-1955-guide", "employment-act-coverage", "labour-law-map-malaysia", "sabah-sarawak-labour-ordinance"]
+related: ["employment-act-1955-guide", "employment-act-coverage", "labour-law-map-malaysia", "sabah-sarawak-labour-ordinance", "epf-and-socso", "industrial-relations-act-1967", "occupational-safety-and-health-act"]
 keywords: ["Employment Act 1955", "Act 265", "Act A1651", "Akta Kerja 1955", "मलेशियाई रोज़गार अधिनियम", "श्रम कानून"]
 framework: data-reference
 ---

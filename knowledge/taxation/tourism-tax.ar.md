@@ -72,7 +72,7 @@ entity: "Tourism Tax (TTx)"
 relations:
   - { rel: "administered-by", to: "sst-explained" }
   - { rel: "related-to", to: "sst-registration" }
-related: ["sst-explained", "sst-registration"]
+related: ["sst-explained", "sst-registration", "departure-levy"]
 keywords: ["ضريبة السياحة ماليزيا", "tourism tax", "TTx", "Tourism Tax Act 2017", "RM10 لكل غرفة", "MyTTx", "RMCD", "ضريبة Agoda", "ضريبة الفنادق ماليزيا"]
 framework: explainer
 ---

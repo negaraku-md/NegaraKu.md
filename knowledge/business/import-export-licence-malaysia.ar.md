@@ -92,7 +92,7 @@ relations:
   - { rel: "administered-by", to: "royal-malaysian-customs-department" }
   - { rel: "requires", to: "ssm-company-registration-malaysia" }
   - { rel: "related-to", to: "hs-code-classification-malaysia" }
-related: ["sales-and-service-tax"]
+related: ["sales-and-service-tax", "approved-permit-ap-malaysia"]
 keywords: ["رخصة استيراد ماليزيا", "تصريح تصدير ماليزيا", "التصريح المعتمَد AP", "تصريح استيراد SIRIM", "تصريح MAQIS", "تسجيل الجمارك ماليزيا", "import licence Malaysia", "export permit Malaysia", "ePermit", "uCustoms", "MyTRADELINK"]
 framework: rules
 ---

@@ -1,5 +1,5 @@
 ---
-topicId: MY-BIZ-0148
+topicId: MY-BIZ-0151
 title: "Comment changer de secrétaire général, de comptable, d'auditeur ou d'agent fiscal en Malaisie"
 seoTitle: "Changer de prestataire de services aux entreprises en Malaisie"
 socialTitle: "Vous quittez votre secrétaire général ou votre auditeur ? Quatre règles différentes s'appliquent — et celle de l'auditeur comporte une protection légale que la plupart des gens ignorent."

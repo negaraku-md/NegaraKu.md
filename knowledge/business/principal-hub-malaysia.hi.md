@@ -67,7 +67,7 @@ relations:
   - { rel: "administered-by", to: "mida" }
   - { rel: "related-to", to: "special-zones-and-hubs" }
   - { rel: "related-to", to: "representative-regional-office-malaysia" }
-related: ["mida"]
+related: ["mida", "representative-regional-office-malaysia"]
 keywords: ["प्रधान केंद्र मलेशिया", "वैश्विक सेवा केंद्र मलेशिया", "क्षेत्रीय मुख्यालय मलेशिया", "MIDA प्रधान केंद्र प्रोत्साहन", "GSH कर प्रोत्साहन मलेशिया", "मुख्यालय प्रोत्साहन मलेशिया"]
 framework: explainer
 ---

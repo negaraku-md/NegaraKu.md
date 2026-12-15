@@ -1,5 +1,5 @@
 ---
-topicId: MY-BIZ-0148
+topicId: MY-BIZ-0151
 title: "How to Switch Your Company Secretary, Accountant, Auditor or Tax Agent in Malaysia"
 seoTitle: "Changing a Corporate Services Firm in Malaysia"
 socialTitle: "Leaving your company secretary or auditor? Four different rules apply — and the auditor one has a legal safeguard most people miss."

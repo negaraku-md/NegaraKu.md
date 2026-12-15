@@ -109,7 +109,7 @@ relations:
   - { rel: "explained-in", to: "form-c-and-cp204" }
   - { rel: "compares-with", to: "business-structure-tax-comparison" }
   - { rel: "related-to", to: "losses-and-group-relief" }
-related: ["income-tax-in-malaysia", "form-c-and-cp204", "company-tax-residence", "losses-and-group-relief"]
+related: ["income-tax-in-malaysia", "form-c-and-cp204", "company-tax-residence", "losses-and-group-relief", "petroleum-income-tax"]
 keywords: ["kadar cukai syarikat Malaysia", "kadar cukai SME Malaysia", "kadar cukai syarikat", "cukai syarikat 2026", "cukai pendapatan syarikat"]
 framework: rules
 ---
