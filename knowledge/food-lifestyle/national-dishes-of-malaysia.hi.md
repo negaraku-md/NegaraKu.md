@@ -85,7 +85,7 @@ relations:
   - { rel: "related-to", to: "malaysian-street-food" }
   - { rel: "related-to", to: "teh-tarik" }
   - { rel: "explained-in", to: "national-heritage-act-2005" }
-related: ["teh-tarik"]
+related: ["teh-tarik", "satay"]
 keywords: ["nasi lemak", "roti canai", "char kuey teow", "laksa", "asam laksa", "मलेशियाई राष्ट्रीय व्यंजन", "विरासती भोजन", "UNESCO अमूर्त विरासत", "मलेशियाई भोजन"]
 framework: explainer
 ---

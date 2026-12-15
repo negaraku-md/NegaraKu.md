@@ -86,7 +86,7 @@ relations:
   - { rel: "related-to", to: "deepavali" }
   - { rel: "related-to", to: "gawai-dayak" }
   - { rel: "related-to", to: "kaamatan" }
-related: ["hari-raya-aidilfitri", "chinese-new-year", "deepavali", "christmas-malaysia", "gawai-dayak", "kaamatan"]
+related: ["hari-raya-aidilfitri", "chinese-new-year", "deepavali", "christmas-malaysia", "gawai-dayak", "kaamatan", "food-festivals-malaysia"]
 keywords: ["त्योहारी व्यंजन", "रया का भोजन", "ketupat", "rendang", "lemang", "yee sang", "lou sang", "murukku", "manok pansuh", "hinava", "tuak", "tumpung", "खुला घर", "kuih raya"]
 framework: history-culture
 ---

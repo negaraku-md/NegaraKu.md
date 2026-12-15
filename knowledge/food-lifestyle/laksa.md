@@ -77,6 +77,8 @@ related:
   - "national-dishes-of-malaysia"
   - "regional-and-ethnic-cuisines"
   - "peranakan"
+  - "laksa-johor"
+  - "sarawak-laksa"
 keywords:
   - "laksa"
   - "asam laksa"

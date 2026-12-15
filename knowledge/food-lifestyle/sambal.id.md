@@ -77,6 +77,7 @@ related:
   - "national-dishes-of-malaysia"
   - "nasi-lemak"
   - "regional-and-ethnic-cuisines"
+  - "belacan-cincalok-budu"
 keywords:
   - "sambal"
   - "sambal belacan"

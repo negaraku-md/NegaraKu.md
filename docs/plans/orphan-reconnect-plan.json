@@ -63,5 +63,24 @@
   { "base": "industries/construction-industry", "add": ["start-construction-business-cidb"], "why": "the CIDB start-guide is the how-to for the construction industry; reciprocal" },
   { "base": "business/business-licence-malaysia", "add": ["start-home-based-business-malaysia"], "why": "home-based setup is a business-licence case; reciprocal" },
   { "base": "tourism/tourism-malaysia-and-tourism-agencies", "add": ["start-hotel-business-malaysia", "travel-agency-licence-motac"], "why": "hotel and travel-agency setup are the tourism-business how-tos" },
-  { "base": "business/company-secretary-malaysia", "add": ["switching-corporate-services-firm-malaysia"], "why": "switching your corporate-services firm is a company-secretary decision; reciprocal" }
+  { "base": "business/company-secretary-malaysia", "add": ["switching-corporate-services-firm-malaysia"], "why": "switching your corporate-services firm is a company-secretary decision; reciprocal" },
+
+  { "base": "food-lifestyle/indian-malaysian-cuisine", "add": ["appam", "idli", "murtabak", "nasi-briyani", "putu-mayam"], "why": "the cuisine hub should list its signature dishes; each links out to it" },
+  { "base": "food-lifestyle/malay-cuisine", "add": ["asam-pedas", "ayam-percik", "keropok-lekor", "rempah-spices"], "why": "Malay-cuisine dishes/components reciprocal to the cuisine hub" },
+  { "base": "food-lifestyle/chinese-malaysian-cuisine", "add": ["char-siu-and-roast-meats", "claypot-chicken-rice"], "why": "Chinese-Malaysian dishes reciprocal to the cuisine hub" },
+  { "base": "food-lifestyle/nyonya-peranakan-cuisine", "add": ["popiah"], "why": "popiah sits in the Nyonya repertoire; reciprocal" },
+  { "base": "food-lifestyle/malaysian-noodles", "add": ["chee-cheong-fun", "hokkien-mee", "mee-goreng-mamak", "mee-rebus", "mee-siam", "pan-mee", "tuaran-mee"], "why": "the noodles hub should list the individual noodle dishes" },
+  { "base": "food-lifestyle/regional-and-ethnic-cuisines", "add": ["johor-food", "kedah-food", "kelantan-food", "negeri-sembilan-food", "terengganu-food", "orang-asli-food"], "why": "regional-and-ethnic-cuisines is the parent hub for state and indigenous food guides" },
+  { "base": "food-lifestyle/national-dishes-of-malaysia", "add": ["satay"], "why": "satay is a national dish; the hub should list it" },
+  { "base": "food-lifestyle/kopitiam-mamak-culture", "add": ["coffee-culture-malaysia", "kaya-toast", "malaysian-breakfast"], "why": "kopitiam breakfast/coffee culture sit under the kopitiam-mamak hub" },
+  { "base": "food-lifestyle/sambal", "add": ["belacan-cincalok-budu"], "why": "belacan/cincalok/budu are the fermented bases behind sambal; orphan is partOf sambal" },
+  { "base": "food-lifestyle/sarawak-food", "add": ["iban-food"], "why": "Iban food is Sarawak indigenous cuisine; orphan links out to sarawak-food" },
+  { "base": "food-lifestyle/laksa", "add": ["laksa-johor", "sarawak-laksa"], "why": "regional laksa variants reciprocal to the laksa hub" },
+  { "base": "food-lifestyle/nasi-lemak", "add": ["nasi-goreng"], "why": "nasi goreng sits beside nasi lemak as a staple rice dish; orphan links out to it" },
+  { "base": "food-lifestyle/malaysian-desserts", "add": ["pandan"], "why": "pandan is the defining flavour of Malaysian desserts; orphan links out to the desserts hub" },
+  { "base": "food-lifestyle/durian-culture-and-varieties", "add": ["pulut-durian", "tempoyak"], "why": "pulut durian and tempoyak are durian preparations; reciprocal" },
+  { "base": "food-lifestyle/festive-foods-across-malaysian-festivals", "add": ["food-festivals-malaysia"], "why": "the open-house food calendar pairs with festive foods; reciprocal" },
+  { "base": "states/kuala-lumpur", "add": ["shopping-malls-and-retail-culture"], "why": "mall/retail culture is a KL feature; orphan links out to kuala-lumpur" },
+  { "base": "tourism/langkawi-visitor-guide", "add": ["alcohol-rules-in-malaysia"], "why": "Langkawi is a duty-free island; the alcohol-rules guide links out to it" },
+  { "base": "law/sedition-act", "add": ["cinema-entertainment-and-censorship"], "why": "censorship/entertainment regulation sits beside content-speech law; orphan links out to it" }
 ]

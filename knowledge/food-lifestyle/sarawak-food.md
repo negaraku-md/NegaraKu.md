@@ -77,6 +77,7 @@ related:
   - "laksa"
   - "national-dishes-of-malaysia"
   - "regional-and-ethnic-cuisines"
+  - "iban-food"
 keywords:
   - "Sarawak food"
   - "Sarawak cuisine"

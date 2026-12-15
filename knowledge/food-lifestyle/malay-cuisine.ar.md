@@ -76,6 +76,10 @@ related:
   - "regional-and-ethnic-cuisines"
   - "nasi-lemak"
   - "rendang"
+  - "asam-pedas"
+  - "ayam-percik"
+  - "keropok-lekor"
+  - "rempah-spices"
 keywords:
   - "Malay cuisine"
   - "masakan Melayu"

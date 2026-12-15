@@ -77,6 +77,8 @@ related:
   - "regional-and-ethnic-cuisines"
   - "nyonya-peranakan-cuisine"
   - "kopitiam-mamak-culture"
+  - "char-siu-and-roast-meats"
+  - "claypot-chicken-rice"
 keywords:
   - "Chinese Malaysian cuisine"
   - "Hokkien food"

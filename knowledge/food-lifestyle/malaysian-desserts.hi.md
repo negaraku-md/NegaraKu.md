@@ -76,6 +76,7 @@ related:
   - "ais-kacang"
   - "kuih-muih"
   - "gula-melaka"
+  - "pandan"
 keywords:
   - "Malaysian desserts"
   - "cendol"

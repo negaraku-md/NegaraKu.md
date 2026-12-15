@@ -81,6 +81,13 @@ related:
   - "regional-and-ethnic-cuisines"
   - "char-kway-teow"
   - "laksa"
+  - "chee-cheong-fun"
+  - "hokkien-mee"
+  - "mee-goreng-mamak"
+  - "mee-rebus"
+  - "mee-siam"
+  - "pan-mee"
+  - "tuaran-mee"
 keywords:
   - "Malaysian noodles"
   - "mee"

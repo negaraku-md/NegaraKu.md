@@ -91,7 +91,7 @@ sources:
 relations:
   - { rel: "related-to", to: "fnb-licence-malaysia" }
   - { rel: "related-to", to: "premise-licence-malaysia" }
-related: ["fnb-licence-malaysia", "premise-licence-malaysia"]
+related: ["fnb-licence-malaysia", "premise-licence-malaysia", "coffee-culture-malaysia", "kaya-toast", "malaysian-breakfast"]
 keywords: ["kopitiam", "mamak", "teh tarik", "roti canai", "kopi", "budaya sarapan", "UNESCO", "medan selera", "nasi lemak"]
 framework: history-culture
 ---

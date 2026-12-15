@@ -73,6 +73,11 @@ related:
   - "nasi-kandar"
   - "roti-canai"
   - "kopitiam-mamak-culture"
+  - "appam"
+  - "idli"
+  - "murtabak"
+  - "nasi-briyani"
+  - "putu-mayam"
 keywords:
   - "Indian Malaysian cuisine"
   - "banana leaf rice"

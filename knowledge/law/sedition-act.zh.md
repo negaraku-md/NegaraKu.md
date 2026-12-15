@@ -75,7 +75,7 @@ relations:
   - { rel: "related-to", to: "fundamental-liberties" }
   - { rel: "related-to", to: "article-152-language" }
   - { rel: "related-to", to: "article-153-special-position" }
-related: ["federal-constitution", "penal-code", "fundamental-liberties", "article-152-language", "article-153-special-position"]
+related: ["federal-constitution", "penal-code", "fundamental-liberties", "article-152-language", "article-153-special-position", "cinema-entertainment-and-censorship"]
 keywords: ["Sedition Act 1948", "Act 15", "seditious tendency", "seditious publication", "section 3 Sedition Act", "Sedition Amendment Act 2015", "Act A1485", "Malaysia sedition law"]
 framework: explainer
 ---

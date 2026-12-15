@@ -75,6 +75,7 @@ related:
   - "national-dishes-of-malaysia"
   - "regional-and-ethnic-cuisines"
   - "malaysian-food-as-national-and-unesco-heritage"
+  - "nasi-goreng"
 keywords:
   - "nasi lemak"
   - "Malaysian national dish"

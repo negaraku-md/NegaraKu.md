@@ -80,6 +80,7 @@ related:
   - "regional-and-ethnic-cuisines"
   - "laksa"
   - "national-dishes-of-malaysia"
+  - "popiah"
 keywords:
   - "Nyonya cuisine"
   - "Peranakan cuisine"

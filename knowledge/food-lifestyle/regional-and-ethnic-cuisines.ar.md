@@ -84,7 +84,7 @@ sources:
 relations:
   - { rel: "part-of", to: "malaysia" }
   - { rel: "related-to", to: "batik" }
-related: ["batik", "borneo-indigenous-languages"]
+related: ["batik", "borneo-indigenous-languages", "johor-food", "kedah-food", "kelantan-food", "negeri-sembilan-food", "terengganu-food", "orang-asli-food"]
 keywords: ["مطبخ Peranakan Nyonya", "مطبخ الساحل الشرقي كلنتان ترينغانو", "مطبخ ساراواك صباح", "مطبخ Mamak nasi kandar", "kari debal Kristang", "ثقافة الإفطار الماليزية UNESCO"]
 framework: explainer
 ---
