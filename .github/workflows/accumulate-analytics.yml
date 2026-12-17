@@ -64,7 +64,13 @@ jobs:
           if ! git diff --quiet -- analytics/cumulative.json; then
             git add analytics/cumulative.json
             git commit -m "chore(analytics): fold visitor snapshot forward [skip deploy]"
-            git push
+            pushed=0
+            for i in 1 2 3; do
+              if git push; then pushed=1; break; fi
+              echo "push rejected (attempt $i) — rebasing on latest main"
+              git pull --rebase origin main || true
+            done
+            if [ "$pushed" != "1" ]; then echo "push failed after retries"; exit 1; fi
           else
             echo "snapshot unchanged — nothing to commit"
           fi

@@ -59,5 +59,11 @@ jobs:
             echo "GA4 snapshot unchanged — nothing to commit"
           else
             git commit -m "chore(analytics): archive Google Analytics [skip deploy]"
-            git push
+            pushed=0
+            for i in 1 2 3; do
+              if git push; then pushed=1; break; fi
+              echo "push rejected (attempt $i) — rebasing on latest main"
+              git pull --rebase origin main || true
+            done
+            if [ "$pushed" != "1" ]; then echo "push failed after retries"; exit 1; fi
           fi
