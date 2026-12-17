@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: Pudu's Michelin-Listed Roast Pork Stall"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroKind: "representative"
 heroOrigin: "third-party"

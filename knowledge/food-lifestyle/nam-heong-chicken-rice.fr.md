@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice : une institution hainanaise de 1938 à KL"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "Riz au poulet hainanais avec viandes rôties et concombre"
 heroCredit: "Chan Yong Sheng"

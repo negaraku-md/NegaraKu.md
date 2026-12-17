@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: Charcoal Claypot Rice with a Michelin Bib Gourmand"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroKind: "representative"
 heroOrigin: "third-party"

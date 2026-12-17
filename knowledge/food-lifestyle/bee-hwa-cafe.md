@@ -77,6 +77,7 @@ relations:
 related:
   - "michelin-guide-malaysia"
   - "penang-food"
+  - "char-kway-teow"
 social:
   hashtags: ["#BeeHwaCafe", "#Penang", "#BibGourmand", "#HalalFood", "#Malaysia"]
 framework: profile

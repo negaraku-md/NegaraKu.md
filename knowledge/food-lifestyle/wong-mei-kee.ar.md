@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: كشك siew yok مُدرَج في ميشلان بحي Pudu"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "char siu ولحم بطن الخنزير المشوي يُقدَّمان فوق الأرز"
 heroCredit: "Banej / Wikimedia Commons"

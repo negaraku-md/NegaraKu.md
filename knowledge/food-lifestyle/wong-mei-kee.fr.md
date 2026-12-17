@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee : l'étal de siew yok de Pudu référencé au Michelin"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "Char siu et poitrine de porc rôtie servis sur du riz"
 heroCredit: "Banej / Wikimedia Commons"

@@ -32,12 +32,6 @@ _Last reviewed: 2026-12-17._
   heroless: no acceptable free photo exists (Unsplash returns beer or a coffee-layered
   drink; Commons has none). Needs a sourced/commissioned photo of actual barley water.
   _Owner: maintainer or AI (later) · Added 2026-12-17._
-- [ ] **Dish → restaurant reciprocal links (fuzzy — needs a decision)** — restaurant
-  profiles are hub-reachable but have no inbound `related[]` from dishes. BUT
-  `michelin.json` has no cuisine/signature-dish field and most MICHELIN venues are
-  fine-dining with no single dish, so a clean mapping doesn't exist — it would mean
-  hand-curating fuzzy edges. Low confidence / debatable value; left for a maintainer
-  call. _Owner: AI (if maintainer wants it) · Assessed 2026-12-17._
 
 ## ⚪ Externally gated / parked
 
@@ -76,3 +70,7 @@ _Last reviewed: 2026-12-17._
   kopi-lingo). Memory's "DONE+HELD" marker was stale — it's live.
 - [x] **Parked-items audit** — confirmed tools hub live, compliance calendar exists
   (13 langs), gallery coverage intentional/complete. No hidden backlog surfaced.
+- [x] **Dish → restaurant reciprocal links** — hand-curated 15 dish→restaurant groups
+  (34 dish-specific hawker/Bib Gourmand venues) + reciprocal restaurant→dish edges via
+  `related[]`, 13 langs. Fine-dining venues with no single dish intentionally left out.
+  0 broken links. Plan: `docs/plans/dish-restaurant-links-plan.json`.

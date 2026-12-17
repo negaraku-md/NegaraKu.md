@@ -2,6 +2,7 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles: A Kuala Lumpur Bib Gourmand Noodle Stall"
 slug: "lai-foong-lala-noodles"
+related: ["malaysian-noodles"]
 hero: "/media/food/lai-foong-lala-noodles/hero.webp"
 heroKind: "representative"
 heroOrigin: "third-party"

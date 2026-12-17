@@ -59,7 +59,7 @@ place:
   googleReviews: 2257
   ratingAsOf: "2026-11"
   reviewsUrl: "https://www.google.com/maps/search/?api=1&query=Hai%20Kah%20Lang%2C%20Taman%20Cheras%2C%20Kuala%20Lumpur"
-  priceRange: "$$"
+  priceRange: "$"
   hours: "सोम-रवि 08:00-17:00"
   halal: "non-halal"
   service: ["dine-in"]
@@ -86,6 +86,7 @@ relations:
   - { rel: "part-of", to: "malaysia" }
 related:
   - "michelin-guide-malaysia"
+  - "malaysian-noodles"
 keywords:
   - "Hai Kah Lang"
   - "Hai Kah Lang Taman Cheras"

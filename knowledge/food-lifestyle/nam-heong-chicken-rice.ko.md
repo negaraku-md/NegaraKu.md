@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: KL의 1938년 하이난 요리 명소"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "구운 고기와 오이를 곁들인 하이난식 치킨라이스"
 heroCredit: "Chan Yong Sheng"

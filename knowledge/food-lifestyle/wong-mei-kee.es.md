@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: el puesto de siew yok de Pudu listado en Michelin"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "Char siu y panceta de cerdo asada servidos sobre arroz"
 heroCredit: "Banej / Wikimedia Commons"

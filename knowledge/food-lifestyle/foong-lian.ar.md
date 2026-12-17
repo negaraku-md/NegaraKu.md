@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: claypot rice على الفحم حائز على Michelin Bib Gourmand"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "أرز الكلاي بوت (claypot rice) على الفحم مغطى باللحوم المقددة والخضار"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

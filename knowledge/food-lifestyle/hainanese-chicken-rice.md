@@ -74,7 +74,7 @@ sources:
 
 relations:
   - { rel: "part-of", to: "malaysia" }
-related: ["national-dishes-of-malaysia", "regional-and-ethnic-cuisines", "kopitiam-mamak-culture"]
+related: ["national-dishes-of-malaysia", "regional-and-ethnic-cuisines", "kopitiam-mamak-culture", "nam-heong-chicken-rice", "nasi-ayam-hainan-chee-meng"]
 keywords:
   - "Hainanese chicken rice"
   - "nasi ayam"

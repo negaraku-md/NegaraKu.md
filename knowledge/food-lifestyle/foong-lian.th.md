@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: claypot rice เตาถ่านที่ได้ Michelin Bib Gourmand"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "claypot rice เตาถ่าน โรยหน้าด้วยเนื้อหมักและผักใบเขียว"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

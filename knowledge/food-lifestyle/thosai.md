@@ -76,6 +76,7 @@ related:
   - "indian-malaysian-cuisine"
   - "banana-leaf-rice"
   - "roti-canai"
+  - "mtr-1924"
 keywords:
   - "thosai"
   - "tosai"

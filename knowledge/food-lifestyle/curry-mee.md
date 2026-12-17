@@ -75,6 +75,9 @@ related:
   - "laksa"
   - "malaysian-noodles"
   - "penang-food"
+  - "duck-blood-curry-mee"
+  - "hot-bowl-white-curry-mee"
+  - "taman-bukit-curry-mee"
 keywords:
   - "curry mee"
   - "curry laksa"

@@ -72,6 +72,8 @@ related:
   - "kuih-muih"
   - "malaysian-desserts"
   - "pasar-malam-and-street-food"
+  - "ravis-famous-apom-manis"
+  - "bm-cathay-pancake"
 keywords:
   - "apam balik"
   - "ban jian kueh"

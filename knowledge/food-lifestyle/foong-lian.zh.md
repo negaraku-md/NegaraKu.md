@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian：摘得 MICHELIN Bib Gourmand 的炭火 claypot rice"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "炭火 claypot rice，铺上腊味与青菜"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

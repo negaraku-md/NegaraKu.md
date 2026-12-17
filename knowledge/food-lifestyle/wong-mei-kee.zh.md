@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee：Pudu 一个入选米其林的烧肉摊"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "叉烧和烧五花肉盖在饭上"
 heroCredit: "Banej / Wikimedia Commons"

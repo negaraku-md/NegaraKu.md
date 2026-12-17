@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: مؤسسة هاينانية منذ 1938 في KL"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "أرز الدجاج الهايناني مع اللحوم المشوية والخيار"
 heroCredit: "Chan Yong Sheng"

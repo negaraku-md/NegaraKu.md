@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: मिशेलिन Bib Gourmand वाला कोयला claypot rice"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "कोयले पर पकी claypot rice, ऊपर प्रिज़र्व्ड मीट और हरी सब्ज़ियाँ"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

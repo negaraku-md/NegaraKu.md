@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: Nasi Claypot Arang dengan Bib Gourmand Michelin"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "Nasi claypot arang bertabur daging awet dan sayuran hijau"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

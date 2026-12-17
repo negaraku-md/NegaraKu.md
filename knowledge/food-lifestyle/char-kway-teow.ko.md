@@ -78,6 +78,11 @@ related:
   - "national-dishes-of-malaysia"
   - "regional-and-ethnic-cuisines"
   - "kopitiam-mamak-culture"
+  - "awesome-char-koay-teow"
+  - "bee-hwa-cafe"
+  - "ming-qin-charcoal-duck-egg-char-koay-teow"
+  - "penang-road-famous-jin-kor-char-kuey-teow"
+  - "siam-road-char-koay-teow"
 keywords:
   - "char kway teow"
   - "char koay teow"

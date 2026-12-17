@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: KL में 1938 की एक हैनानी संस्था"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "भुने हुए मांस और खीरे के साथ हैनानीज़ चिकन राइस"
 heroCredit: "Chan Yong Sheng"

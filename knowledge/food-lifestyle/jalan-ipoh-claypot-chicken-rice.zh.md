@@ -81,6 +81,7 @@ relations:
 related:
   - "michelin-guide-malaysia"
   - "malaysian-rice-dishes"
+  - "claypot-chicken-rice"
 keywords:
   - "Jalan Ipoh Claypot Chicken Rice"
   - "claypot chicken rice"

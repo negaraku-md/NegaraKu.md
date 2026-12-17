@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: MICHELIN Bib Gourmand பெற்ற கரி அடுப்பு claypot rice"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "கரி அடுப்பு claypot rice, மேலே பதப்படுத்திய இறைச்சியும் கீரையும்"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

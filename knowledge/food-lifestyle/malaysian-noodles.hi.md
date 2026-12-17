@@ -86,6 +86,12 @@ related:
   - "mee-siam"
   - "pan-mee"
   - "tuaran-mee"
+  - "lemon-koay-teow-soup"
+  - "lum-lai-duck-meat-koay-teow-thng"
+  - "super-star-koay-teow-soup"
+  - "sin-kiew-yee-shin-kee-beef-noodles"
+  - "lai-foong-lala-noodles"
+  - "hai-kah-lang"
 keywords:
   - "Malaysian noodles"
   - "mee"

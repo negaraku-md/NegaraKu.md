@@ -72,6 +72,8 @@ related:
   - "national-dishes-of-malaysia"
   - "regional-and-ethnic-cuisines"
   - "char-kway-teow"
+  - "bridge-street-prawn-noodle"
+  - "green-house-prawn-mee-and-loh-mee"
 keywords:
   - "Hokkien mee"
   - "KL Hokkien mee"

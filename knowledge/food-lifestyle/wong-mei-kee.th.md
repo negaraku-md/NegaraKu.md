@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: แผง siew yok ใน Pudu ที่ติดรายชื่อมิชลิน"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "char siu และหมูสามชั้นย่างเสิร์ฟบนข้าว"
 heroCredit: "Banej / Wikimedia Commons"

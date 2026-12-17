@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: Pudu의 미쉐린 등재 siew yok 노점"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "밥 위에 올린 char siu와 로스트 삼겹살"
 heroCredit: "Banej / Wikimedia Commons"

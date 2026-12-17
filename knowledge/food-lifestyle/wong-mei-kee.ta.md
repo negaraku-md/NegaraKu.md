@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: Pudu-வில் மிச்சலின் பட்டியலிடப்பட்ட siew yok கடை"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "சாதத்தின் மேல் பரிமாறப்பட்ட char siu மற்றும் வறுத்த பன்றி வயிற்று இறைச்சி"
 heroCredit: "Banej / Wikimedia Commons"

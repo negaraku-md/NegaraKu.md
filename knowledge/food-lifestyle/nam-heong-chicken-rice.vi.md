@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: Thành trì Hải Nam từ năm 1938 ở KL"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "Cơm gà Hải Nam với các món thịt quay và dưa leo"
 heroCredit: "Chan Yong Sheng"

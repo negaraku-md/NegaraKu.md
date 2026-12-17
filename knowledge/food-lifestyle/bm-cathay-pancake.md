@@ -79,6 +79,7 @@ relations:
 related:
   - "michelin-guide-malaysia"
   - "penang-food"
+  - "apam-balik"
 social:
   hashtags: ["ApamBalik", "BibGourmand", "PenangFood", "MichelinGuide", "Malaysia"]
 framework: profile

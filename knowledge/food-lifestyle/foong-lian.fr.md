@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian : claypot rice au charbon avec un Bib Gourmand Michelin"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "Claypot rice au charbon garni de viande séchée et de légumes verts"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

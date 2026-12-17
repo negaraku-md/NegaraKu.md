@@ -2,6 +2,7 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles：吉隆坡一家 Bib Gourmand 面食摊"
 slug: "lai-foong-lala-noodles"
+related: ["malaysian-noodles"]
 hero: "/media/food/lai-foong-lala-noodles/hero.webp"
 heroKind: "representative"
 heroOrigin: "third-party"

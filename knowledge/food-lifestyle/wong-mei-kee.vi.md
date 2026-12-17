@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: Quầy siew yok được Michelin liệt kê ở Pudu"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "Char siu và thịt ba chỉ heo quay dọn trên cơm"
 heroCredit: "Banej / Wikimedia Commons"

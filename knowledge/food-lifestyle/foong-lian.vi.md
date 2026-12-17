@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: Claypot rice nấu than với Bib Gourmand của Michelin"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "Claypot rice nấu than phủ thịt ướp và rau xanh"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

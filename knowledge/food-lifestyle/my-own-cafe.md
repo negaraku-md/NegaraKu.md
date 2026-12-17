@@ -80,6 +80,7 @@ related:
   - "michelin-guide-malaysia"
   - "penang-food"
   - "nyonya-peranakan-cuisine"
+  - "laksa"
 keywords:
   - "My Own Cafe"
   - "asam laksa"

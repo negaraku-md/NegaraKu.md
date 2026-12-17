@@ -82,6 +82,7 @@ relations:
 related:
   - "michelin-guide-malaysia"
   - "penang-food"
+  - "malaysian-noodles"
 keywords:
   - "Super Star Koay Teow Soup"
   - "koay teow soup"

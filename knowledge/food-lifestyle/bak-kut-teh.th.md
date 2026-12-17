@@ -81,6 +81,7 @@ related:
   - "regional-and-ethnic-cuisines"
   - "ah-hei-bak-kut-teh"
   - "minji-bak-kut-teh"
+  - "hing-kee-bakuteh"
 keywords:
   - "bak kut teh"
   - "Klang"

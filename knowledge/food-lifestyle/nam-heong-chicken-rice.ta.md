@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: KL-இல் 1938 முதல் ஒரு ஹைனானீஸ் நிறுவனம்"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "வறுத்த இறைச்சிகள் மற்றும் வெள்ளரியுடன் ஹைனானீஸ் சிக்கன் ரைஸ்"
 heroCredit: "Chan Yong Sheng"

@@ -79,6 +79,10 @@ related:
   - "peranakan"
   - "laksa-johor"
   - "sarawak-laksa"
+  - "laksalicious"
+  - "penang-road-famous-laksa"
+  - "wan-dao-tou-assam-laksa"
+  - "my-own-cafe"
 keywords:
   - "laksa"
   - "asam laksa"

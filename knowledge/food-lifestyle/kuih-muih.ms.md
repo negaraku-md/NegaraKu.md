@@ -73,6 +73,7 @@ related:
   - "cendol"
   - "regional-and-ethnic-cuisines"
   - "pasar-malam-and-street-food"
+  - "moh-teng-pheow-nyonya-koay"
 keywords:
   - "kuih"
   - "kuih-muih"

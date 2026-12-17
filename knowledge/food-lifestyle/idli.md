@@ -74,6 +74,7 @@ related:
   - "thosai"
   - "indian-malaysian-cuisine"
   - "banana-leaf-rice"
+  - "mtr-1924"
 keywords:
   - "idli"
   - "idly"

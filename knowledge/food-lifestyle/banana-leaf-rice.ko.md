@@ -73,6 +73,7 @@ related:
   - "roti-canai"
   - "regional-and-ethnic-cuisines"
   - "dietary-restrictions-and-vegetarian-dining"
+  - "nirwana"
 keywords:
   - "banana leaf rice"
   - "South Indian food Malaysia"

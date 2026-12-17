@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice：KL の1938年創業の海南料理の名店"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "ローストした肉ときゅうりを添えた海南チキンライス"
 heroCredit: "Chan Yong Sheng"

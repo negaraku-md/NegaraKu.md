@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: สถาบันอาหารไหหลำปี 1938 ใน KL"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "ข้าวมันไก่ไหหลำกับเนื้อย่างและแตงกวา"
 heroCredit: "Chan Yong Sheng"

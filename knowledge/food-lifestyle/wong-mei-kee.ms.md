@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: Gerai Siew Yok Tersenarai Michelin di Pudu"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "Char siu dan daging perut babi panggang dihidang atas nasi"
 heroCredit: "Banej / Wikimedia Commons"

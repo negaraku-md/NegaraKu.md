@@ -80,6 +80,7 @@ related:
   - "michelin-guide-malaysia"
   - "penang-food"
   - "malaysian-noodles"
+  - "hokkien-mee"
 social:
   hashtags: ["PrawnMee", "BibGourmand", "PenangFood", "MichelinGuide", "Malaysia"]
 framework: profile

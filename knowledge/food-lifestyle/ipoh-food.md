@@ -76,6 +76,7 @@ related:
   - "regional-and-ethnic-cuisines"
   - "malaysian-noodles"
   - "hainanese-chicken-rice"
+  - "7-chai-ipoh-hor-fun"
 keywords:
   - "Ipoh food"
   - "Ipoh white coffee"

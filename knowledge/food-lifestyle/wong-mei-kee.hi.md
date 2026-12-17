@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee: Pudu में मिशेलिन-सूचीबद्ध siew yok स्टॉल"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "चावल पर परोसे गए char siu और रोस्ट पोर्क बेली"
 heroCredit: "Banej / Wikimedia Commons"

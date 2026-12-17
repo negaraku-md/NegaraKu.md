@@ -81,6 +81,7 @@ related:
   - "michelin-guide-malaysia"
   - "penang-food"
   - "malaysian-noodles"
+  - "hokkien-mee"
 social:
   hashtags: ["#PrawnMee", "#LohMee", "#BibGourmand", "#PenangFood", "#Malaysia"]
 framework: profile

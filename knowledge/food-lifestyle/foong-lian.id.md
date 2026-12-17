@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: Claypot Rice Arang dengan Bib Gourmand Michelin"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "Claypot rice arang dengan taburan daging awetan dan sayuran hijau"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

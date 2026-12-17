@@ -86,6 +86,7 @@ relations:
   - { rel: "part-of", to: "malaysia" }
 related:
   - "michelin-guide-malaysia"
+  - "malaysian-noodles"
 keywords:
   - "Hai Kah Lang"
   - "Hai Kah Lang Taman Cheras"

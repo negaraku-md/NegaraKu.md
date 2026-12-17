@@ -75,7 +75,7 @@ sources:
 
 relations:
   - { rel: "part-of", to: "malaysia" }
-related: ["chinese-malaysian-cuisine", "hainanese-chicken-rice", "kopitiam-mamak-culture"]
+related: ["chinese-malaysian-cuisine", "hainanese-chicken-rice", "kopitiam-mamak-culture", "jalan-ipoh-claypot-chicken-rice", "foong-lian"]
 keywords:
   - "claypot chicken rice"
   - "clay pot chicken rice"

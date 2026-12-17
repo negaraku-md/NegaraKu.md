@@ -2,6 +2,7 @@
 topicId: MY-MICH-0025
 title: "Foong Lian: 미쉐린 Bib Gourmand를 받은 숯불 claypot rice"
 slug: "foong-lian"
+related: ["claypot-chicken-rice"]
 hero: "/media/food/foong-lian/hero.webp"
 heroAlt: "숯불 claypot rice 위에 보존육과 채소를 올린 모습"
 heroCredit: "bryan... from Taipei, Taiwan / Wikimedia Commons"

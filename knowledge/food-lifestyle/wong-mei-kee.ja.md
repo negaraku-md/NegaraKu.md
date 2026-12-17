@@ -2,6 +2,7 @@
 topicId: MY-MICH-0024
 title: "Wong Mei Kee：Pudu のミシュラン掲載の siew yok 屋台"
 slug: "wong-mei-kee"
+related: ["char-siu-and-roast-meats"]
 hero: "/media/food/wong-mei-kee/hero.webp"
 heroAlt: "ご飯の上に盛られたchar siuと焼き豚バラ肉"
 heroCredit: "Banej / Wikimedia Commons"

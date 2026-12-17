@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice: Institusi Hainan 1938 di KL"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "Nasi ayam Hainan dengan daging panggang dan timun"
 heroCredit: "Chan Yong Sheng"

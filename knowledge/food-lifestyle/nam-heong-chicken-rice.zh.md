@@ -2,6 +2,7 @@
 topicId: MY-MICH-0023
 title: "Nam Heong Chicken Rice：吉隆坡一家始于1938年的海南老字号"
 slug: "nam-heong-chicken-rice"
+related: ["hainanese-chicken-rice"]
 hero: "/media/food/nam-heong-chicken-rice/hero.webp"
 heroAlt: "海南鸡饭配烧味和黄瓜"
 heroCredit: "Chan Yong Sheng"

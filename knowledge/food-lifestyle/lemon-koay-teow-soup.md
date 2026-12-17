@@ -76,6 +76,7 @@ relations:
 related:
   - "michelin-guide-malaysia"
   - "penang-food"
+  - "malaysian-noodles"
 social:
   hashtags: ["#LemonKoayTeowSoup", "#KoayTeowSoup", "#BibGourmand", "#PenangFood", "#Malaysia"]
 framework: profile
