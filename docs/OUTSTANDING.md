@@ -28,30 +28,30 @@ _Last reviewed: 2026-12-17._
 
 ## 🟢 Ready to pick up (actionable, not gated)
 
-- [ ] **Dish → restaurant reciprocal links** — the MICHELIN restaurant profiles are
-  hub-reachable but have no inbound `related[]` from their signature dishes. Wire a
-  curated set (e.g. char-kway-teow ↔ the stalls known for it) for discoverability.
-  Optional / low-risk. _Owner: AI._
-- [ ] **Live audit of parked items** — memory markers for the items below keep proving
-  stale; a fresh audit separates real backlog from already-shipped before acting.
-  _Owner: AI._
 - [ ] **`barley` (barley water / 薏米水) hero** — the one food-lifestyle article left
   heroless: no acceptable free photo exists (Unsplash returns beer or a coffee-layered
   drink; Commons has none). Needs a sourced/commissioned photo of actual barley water.
   _Owner: maintainer or AI (later) · Added 2026-12-17._
+- [ ] **Dish → restaurant reciprocal links (fuzzy — needs a decision)** — restaurant
+  profiles are hub-reachable but have no inbound `related[]` from dishes. BUT
+  `michelin.json` has no cuisine/signature-dish field and most MICHELIN venues are
+  fine-dining with no single dish, so a clean mapping doesn't exist — it would mean
+  hand-curating fuzzy edges. Low confidence / debatable value; left for a maintainer
+  call. _Owner: AI (if maintainer wants it) · Assessed 2026-12-17._
 
 ## ⚪ Externally gated / parked
 
 - [ ] **Per-dish live "Top-10 by state"** — blocked on the maintainer's Google Places
   billing. CF Worker + `fetch-google-places.mjs` ready; Nasi Lemak pilot planned.
   _See memory negaraku-dish-top-places._
-- [ ] **Image gallery rollout tail** — most of the program is shipped (433+ masters have
-  `images[]`); the ~155-remaining memory figure needs a live re-count. Reference
-  categories (business/tax/law/etc.) are intentionally text-only, not backlog.
-- [ ] **Tools hub / income-tax calculator** — memory marks "DONE+HELD"; verify live
-  before treating as either shipped or outstanding.
-- [ ] **Compliance-calendar redesign** — maintainer flagged a planned redesign.
-  _See memory negaraku-compliance-calendar._
+- [ ] **Image gallery rollout tail** — _audited 2026-12-17:_ galleries are well-covered
+  where intended (arts-culture 84/89, healthcare 32/33, industries 40/46, etc.). Food
+  articles use a **hero**, not a multi-image `images[]` gallery, by design — so the
+  ~155-remaining memory figure is NOT real backlog. Reference categories are
+  intentionally text-only. Nothing clean to do here.
+- [ ] **Compliance-calendar redesign** — route exists in all 13 languages; maintainer
+  flagged a planned redesign (their call on direction). _See memory
+  negaraku-compliance-calendar._
 
 ## ✅ Recently completed (this session — 2026-12-17)
 
@@ -71,3 +71,8 @@ _Last reviewed: 2026-12-17._
   `19c35f7d3`)
 - [x] **Orphan reconnection** — food-lifestyle / business / law / taxation content
   orphans rewired via `related[]` (13 langs).
+- [x] **Tools hub verified live** — 8 calculators shipped (income-tax, corporate-tax,
+  EPF-retirement, car-loan, home-financing, cost-of-living-by-state, audit-exemption,
+  kopi-lingo). Memory's "DONE+HELD" marker was stale — it's live.
+- [x] **Parked-items audit** — confirmed tools hub live, compliance calendar exists
+  (13 langs), gallery coverage intentional/complete. No hidden backlog surfaced.
