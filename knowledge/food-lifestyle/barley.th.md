@@ -3,6 +3,13 @@ topicId: MY-FDL-0093
 title: "Barley: น้ำบาร์เลย์ประจำร้านโกปี๊เตี่ยมของมาเลเซีย"
 seoTitle: "Barley (Air Barli)"
 slug: "barley"
+hero: "/media/food/barley/hero.webp"
+heroKind: "actual"
+heroOrigin: "third-party"
+heroAlt: "แก้วมัคแก้วสองใบใส่น้ำบาร์เลย์ (air barli) สีขุ่นอ่อน พร้อมหลอดดูด บนโต๊ะร้านกาแฟในมาเลเซีย"
+heroCredit: "avlxyz / Flickr"
+heroLicense: "CC BY-SA 2.0"
+heroSource: "https://www.flickr.com/photos/10559879@N00/4581382498"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

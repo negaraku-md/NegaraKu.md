@@ -3,6 +3,13 @@ topicId: MY-FDL-0093
 title: "barley（大麦水）：マレーシアのコピティアムの大麦水"
 seoTitle: "barley（air barli）"
 slug: "barley"
+hero: "/media/food/barley/hero.webp"
+heroKind: "actual"
+heroOrigin: "third-party"
+heroAlt: "マレーシアの喫茶店のテーブルに置かれた、ストロー付きの淡く濁ったバーリー水（air barli）のガラスマグ2杯"
+heroCredit: "avlxyz / Flickr"
+heroLicense: "CC BY-SA 2.0"
+heroSource: "https://www.flickr.com/photos/10559879@N00/4581382498"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

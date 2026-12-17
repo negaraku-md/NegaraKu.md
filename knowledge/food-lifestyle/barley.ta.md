@@ -3,6 +3,13 @@ topicId: MY-FDL-0093
 title: "Barley: மலேசியாவின் கோபிதியாம் பார்லி நீர்"
 seoTitle: "Barley (Air Barli)"
 slug: "barley"
+hero: "/media/food/barley/hero.webp"
+heroKind: "actual"
+heroOrigin: "third-party"
+heroAlt: "மலேசியக் காபிக் கடை மேசையில் ஸ்ட்ரா வைத்த, வெளிர் கலங்கிய பார்லி நீர் (air barli) கொண்ட இரண்டு கண்ணாடி மக்குகள்"
+heroCredit: "avlxyz / Flickr"
+heroLicense: "CC BY-SA 2.0"
+heroSource: "https://www.flickr.com/photos/10559879@N00/4581382498"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

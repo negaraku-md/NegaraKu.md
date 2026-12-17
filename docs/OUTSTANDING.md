@@ -28,10 +28,6 @@ _Last reviewed: 2026-12-17._
 
 ## 🟢 Ready to pick up (actionable, not gated)
 
-- [ ] **`barley` (barley water / 薏米水) hero** — the one food-lifestyle article left
-  heroless: no acceptable free photo exists (Unsplash returns beer or a coffee-layered
-  drink; Commons has none). Needs a sourced/commissioned photo of actual barley water.
-  _Owner: maintainer or AI (later) · Added 2026-12-17._
 
 ## ⚪ Externally gated / parked
 
@@ -70,6 +66,10 @@ _Last reviewed: 2026-12-17._
   kopi-lingo). Memory's "DONE+HELD" marker was stale — it's live.
 - [x] **Parked-items audit** — confirmed tools hub live, compliance calendar exists
   (13 langs), gallery coverage intentional/complete. No hidden backlog surfaced.
+- [x] **`barley` (air barli) hero sourced** — found a genuine CC BY-SA 2.0 Flickr photo
+  (by avlxyz) of Malaysian barley-and-gingko water in a real kopitiam. heroKind "actual";
+  built via `scripts/build-barley-flickr-hero.mjs`, injected 13 langs. Every food-lifestyle
+  article now has a hero. Unsplash/Commons still have no air-barli photo (Openverse found it).
 - [x] **Dish → restaurant reciprocal links** — hand-curated 15 dish→restaurant groups
   (34 dish-specific hawker/Bib Gourmand venues) + reciprocal restaurant→dish edges via
   `related[]`, 13 langs. Fine-dining venues with no single dish intentionally left out.

@@ -3,6 +3,13 @@ topicId: MY-FDL-0093
 title: "Barley : l'eau d'orge des kopitiam de Malaisie"
 seoTitle: "Barley (Air Barli)"
 slug: "barley"
+hero: "/media/food/barley/hero.webp"
+heroKind: "actual"
+heroOrigin: "third-party"
+heroAlt: "Deux mugs en verre d'eau d'orge (air barli) pâle et trouble avec des pailles, sur la table d'un café malaisien"
+heroCredit: "avlxyz / Flickr"
+heroLicense: "CC BY-SA 2.0"
+heroSource: "https://www.flickr.com/photos/10559879@N00/4581382498"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

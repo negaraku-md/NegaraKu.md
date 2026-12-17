@@ -3,6 +3,13 @@ topicId: MY-FDL-0093
 title: "Barley: 말레이시아 kopitiam의 보리 음료"
 seoTitle: "Barley (Air Barli)"
 slug: "barley"
+hero: "/media/food/barley/hero.webp"
+heroKind: "actual"
+heroOrigin: "third-party"
+heroAlt: "말레이시아 커피숍 테이블에 놓인, 빨대를 꽂은 뽀얗고 흐린 보리 음료(air barli) 유리 머그 두 잔"
+heroCredit: "avlxyz / Flickr"
+heroLicense: "CC BY-SA 2.0"
+heroSource: "https://www.flickr.com/photos/10559879@N00/4581382498"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

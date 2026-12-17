@@ -3,6 +3,13 @@ topicId: MY-FDL-0093
 title: "Barley: Malaysia's Kopitiam Barley Water"
 seoTitle: "Barley (Air Barli)"
 slug: "barley"
+hero: "/media/food/barley/hero.webp"
+heroKind: "actual"
+heroOrigin: "third-party"
+heroAlt: "Two glass mugs of pale, cloudy barley water with straws on a table at a Malaysian coffee shop"
+heroCredit: "avlxyz / Flickr"
+heroLicense: "CC BY-SA 2.0"
+heroSource: "https://www.flickr.com/photos/10559879@N00/4581382498"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]
