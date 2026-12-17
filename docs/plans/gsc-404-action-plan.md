@@ -2,6 +2,28 @@
 
 _Generated 2026-10-19 from Google Search Console (sc-domain:negaraku.md). Source lists + resolver in scratchpad; targets resolved against `public/api/articles.json`._
 
+> **🔁 UPDATE 2026-12-17 — second sweep (287 new redirects).** A fresh GSC Page-Indexing
+> export showed the "Not found (404)" bucket had grown to **574** and its last *Validate Fix*
+> had **failed (11/14)**. Root-cause audit: (1) the bucket is dominated by automated
+> vulnerability-scanner probes (`/.env`, `/wp-login.php`, `/.git/config`, secrets/config
+> paths) that **correctly 404** — so a whole-bucket *Validate Fix* can never pass and was
+> re-clicking into failure; (2) a genuine fixable subset remained. Of the 574, **84 already
+> resolve 200** (stale, pre-fix crawl dates — just awaiting re-crawl), **134 are scanner
+> probes** (left as correct 404s), and **287 genuinely 404'd with a real target**. Each of the
+> 287 was resolved against `public/api/articles.json` (last path segment → real category) and
+> **every target was verified live-200** before adding: stale nested internal-links
+> (`/cat/articleA/articleB` → `/cat/articleB/`), wrong-category bare slugs
+> (`/company-secretary/companies-act-2016` → `/law/companies-act-2016/`), `/…/topic/…`
+> taxonomy URLs → their category hub, missing-category article paths
+> (`/<lang>/national-dishes-of-malaysia` → `/<lang>/food-lifestyle/…`), phantom
+> `/embed/tools/<x>/` → the real `/tools/<x>/`, and a few near-misses (EIA, TNB, the Emergency,
+> company-secretary-duties → hub). `/ms/*` keys were **omitted** (the Worker strips `/ms` first,
+> so an astro-config `/ms/*` key is dead). 35 `.md`-filename crawler probes were left as 404
+> (a static redirect page at a `.md` path serves HTML under a markdown content-type). The new
+> redirects live in `astro.config.mjs` under the dated `GSC 404 sweep 2026-12-17` block. **Do
+> NOT re-click whole-bucket *Validate Fix* in GSC** — it will fail on the scanner noise; let the
+> 287 re-crawl naturally (or validate only after Google re-crawls them out of the bucket).
+
 > **✅ VERIFIED COMPLETE & LIVE (re-audit 2026-10-25; re-confirmed 2026-10-29 post sector-atlas).** Every remediation below is committed and pushed. A fresh full audit confirms: `check-internal-links --strict` = **0 broken** (0 missing / 0 not-public / 0 bare-relative); 347 redirects live in `astro.config.mjs` + worker catch-all; robots scanner-block live; `public/favicon.ico` present; the root-cause fix (checker now flags bare-relative links and fails CI) is active. Audit also extended **beyond** the original GSC list: hardcoded self-URLs in content (0), `related` frontmatter refs (0), and **all hardcoded site-chrome/component links resolve to real routes** (0). Nothing left to fix in-repo. **2026-10-29 re-audit** after the Industries sector atlas landed (Phase 1–3: ~34 new articles × 13 langs + the 44-guide hub): `check-internal-links --strict` still **0 broken** across 1,125 public articles, and the new Phase-3 content has **0** hardcoded self-URLs / `.md` self-links — the new surge introduced no new 404 vectors. Open items are user-side only: (a) click *Validate Fix* in GSC for the redirected URLs; (b) a FRESH 404 sweep needs a manual GSC **Index Coverage** export — the automated `pull-search-console.mjs` fetches Search-Analytics performance only (`public/api/gsc.json`), not index-coverage 404s.
 
 ## TL;DR
