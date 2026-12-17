@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-02T13:43:34.875Z",
+  "updatedAt": "2026-12-17T03:08:00.138Z",
   "property": "properties/559513299",
   "byMonth": {
     "2026-10": {
@@ -8,173 +8,178 @@
       "views": 1076
     },
     "2026-11": {
-      "users": 61,
-      "sessions": 68,
-      "views": 129
+      "users": 2101,
+      "sessions": 2879,
+      "views": 4247
+    },
+    "2026-12": {
+      "users": 1366,
+      "sessions": 1783,
+      "views": 2301
     }
   },
   "latest": {
     "window": {
-      "start": "2026-08-04",
-      "end": "2026-11-01"
+      "start": "2026-09-18",
+      "end": "2026-12-16"
     },
     "totals": {
-      "users": 681,
-      "sessions": 855,
-      "views": 1205,
-      "avgEngagementSec": 139,
-      "engagementRate": 42.8
+      "users": 4002,
+      "sessions": 5449,
+      "views": 7624,
+      "avgEngagementSec": 155,
+      "engagementRate": 47.5
     },
     "byChannel": [
       [
         "Organic Search",
-        526
-      ],
-      [
-        "Organic Social",
-        199
+        4177
       ],
       [
         "Direct",
-        101
+        772
+      ],
+      [
+        "Organic Social",
+        392
       ],
       [
         "AI Assistant",
-        18
+        116
       ],
       [
         "Referral",
-        7
+        35
       ],
       [
         "Unassigned",
-        4
+        17
       ]
     ],
     "byCountry": [
       [
         "Malaysia",
-        292
+        1924
       ],
       [
         "United States",
-        156
+        324
       ],
       [
         "Indonesia",
-        35
-      ],
-      [
-        "Ireland",
-        24
-      ],
-      [
-        "Sweden",
-        23
-      ],
-      [
-        "Japan",
-        22
-      ],
-      [
-        "Singapore",
-        20
+        216
       ],
       [
         "Thailand",
-        18
+        216
       ],
       [
-        "Taiwan",
-        9
+        "Singapore",
+        196
       ],
       [
-        "South Korea",
-        7
+        "Japan",
+        190
       ],
       [
         "China",
-        6
+        111
       ],
       [
-        "India",
-        6
+        "Vietnam",
+        67
+      ],
+      [
+        "Sweden",
+        62
+      ],
+      [
+        "France",
+        54
+      ],
+      [
+        "Taiwan",
+        51
+      ],
+      [
+        "Ireland",
+        49
       ]
     ],
     "byDevice": [
       [
         "mobile",
-        480
+        3173
       ],
       [
         "desktop",
-        367
+        2259
       ],
       [
         "tablet",
-        7
+        45
       ]
     ],
     "topPages": [
       [
         "/en/",
-        35
+        212
+      ],
+      [
+        "/zh/taxation/excise-duty/",
+        86
       ],
       [
         "/",
-        22
-      ],
-      [
-        "/en/search/",
-        18
-      ],
-      [
-        "/zh/law/anti-money-laundering-act/",
-        18
-      ],
-      [
-        "/en/government/syariah-court-system/",
-        15
-      ],
-      [
-        "/en/law/faraid-and-islamic-inheritance/",
-        13
-      ],
-      [
-        "/zh/settling-in/registering-a-muslim-marriage/",
-        13
+        76
       ],
       [
         "/en/settling-in/immigration-overstay-and-blacklist/",
-        12
+        58
       ],
       [
-        "/en/law/wills-and-probate-in-malaysia/",
-        9
+        "/en/search/",
+        57
+      ],
+      [
+        "/zh/",
+        56
       ],
       [
         "/en/public-safety/how-to-report-a-crime-malaysia/",
-        9
+        53
+      ],
+      [
+        "/en/doing-business/",
+        46
+      ],
+      [
+        "/en/government/syariah-court-system/",
+        45
+      ],
+      [
+        "/zh/search/",
+        37
       ],
       [
         "/en/public-safety/how-to-report-a-scam-malaysia/",
-        9
+        36
       ],
       [
-        "/arts-culture/chinese-dialects/",
-        8
+        "/th/arts-culture/jawi-script/",
+        31
       ],
       [
-        "/en/malaysia/melaka-sultanate/",
-        8
+        "/en/taxation/sst-rate-table/",
+        29
       ],
       [
-        "/glossary/perdana-menteri/",
-        8
+        "/th/settling-in/immigration-overstay-and-blacklist/",
+        29
       ],
       [
-        "/en/business/approved-permit-ap-malaysia/",
-        7
+        "/zh/public-safety/how-to-report-a-scam-malaysia/",
+        29
       ]
     ]
   }
