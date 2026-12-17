@@ -2,6 +2,13 @@
 topicId: MY-MICH-0014
 title: "De. Wan 1958: 쿠알라룸푸르에 있는 Chef Wan의 Bib Gourmand 말레이시아 레스토랑"
 slug: "de-wan-1958"
+hero: "/media/food/de-wan-1958/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "말레이시아 나시르막 한 접시 (해당 요리를 대표하는 예시 이미지)"
+heroCredit: "Kevin kevin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@0x00kevin"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ko"

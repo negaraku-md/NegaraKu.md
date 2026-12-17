@@ -3,6 +3,13 @@ topicId: MY-MICH-0040
 title: "Communal Table by Gēn: Ẩm thực Malaysia hiện đại ở George Town"
 seoTitle: "Communal Table by Gēn, George Town Penang"
 slug: "communal-table-by-gen"
+hero: "/media/food/communal-table-by-gen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món trong thực đơn nếm thử hiện đại (hình minh họa)"
+heroCredit: "Jimi Filipovski"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jimiburg"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 contentType: "place"

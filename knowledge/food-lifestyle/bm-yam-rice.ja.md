@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice：ブキット・メルタジャムの潮州系ビブグルマン店"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "豚肉の煮込みごはん一杯（潮州料理店のイメージ）"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

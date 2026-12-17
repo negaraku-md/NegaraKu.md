@@ -2,6 +2,13 @@
 topicId: MY-MICH-0014
 title: "De. Wan 1958: कुआलालंपुर में Chef Wan का Bib Gourmand मलेशियाई रेस्तरां"
 slug: "de-wan-1958"
+hero: "/media/food/de-wan-1958/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "मलेशियाई नासी लेमक की एक प्लेट (इस व्यंजन-शैली का प्रतीकात्मक)"
+heroCredit: "Kevin kevin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@0x00kevin"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "hi"

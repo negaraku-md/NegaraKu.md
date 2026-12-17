@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager: ร้านอาหารฝรั่งเศสร่วมสมัยที่ Bamboo Hills กัวลาลัมเปอร์"
 seoTitle: "Potager, กัวลาลัมเปอร์"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานอาหารฝรั่งเศสที่เน้นผัก (ภาพตัวอย่าง)"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager เป็นร้านอาหารฝรั่งเศสร่วมสมัยที่ตั้งอยู่ในย่านสวน Bamboo Hills ในเซกัมบุต (Segambut) กัวลาลัมเปอร์ นำทีมโดยเชฟ Masashi Horiuchi ชาวฟูกูโอกะ ร้านนี้ได้รับการจัดอันดับใน MICHELIN Guide Kuala Lumpur & Penang และเป็นที่รู้จักในด้านเทคนิคฝรั่งเศสคลาสสิก วัตถุดิบระดับพรีเมียม และเมนูเซ็ตหลายคอร์ส"

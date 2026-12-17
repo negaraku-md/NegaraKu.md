@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "Beta : le restaurant malaisien moderne une MICHELIN Star de Kuala Lumpur"
 seoTitle: "Beta : restaurant une MICHELIN Star à KL"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un plat moderne de menu dégustation (à titre indicatif)"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Beta est un restaurant gastronomique malaisien moderne à Jalan Perak, Kuala Lumpur. Il détient une MICHELIN Star au MICHELIN Guide Kuala Lumpur & Penang, dont la fiche décrit un menu 'Tour of Malaysia' qui réimagine les plats du pays avec des techniques modernes et un dressage élaboré. Ce profil couvre sa reconnaissance, sa cuisine, son cadre et comment le visiter."

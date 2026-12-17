@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "Akar: ร้านอาหารมาเลเซียสมัยใหม่ 1 MICHELIN Star แห่งกัวลาลัมเปอร์"
 seoTitle: "Akar: ร้าน 1 MICHELIN Star ใน KL"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานไฟน์ไดนิ่งที่จัดจานอย่างประณีต (ภาพตัวอย่าง)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Akar เป็นร้านอาหารไฟน์ไดนิงมาเลเซียสมัยใหม่ใน Taman Tun Dr Ismail, กัวลาลัมเปอร์ ร้านครอง 1 MICHELIN Star ใน MICHELIN Guide Kuala Lumpur & Penang ซึ่งรายการของร้านอธิบายเซ็ตเมนูที่รังสรรค์สูตรยุโรปขึ้นใหม่ผ่านอิทธิพลญี่ปุ่น ฝรั่งเศส และมาเลเซีย โปรไฟล์นี้ครอบคลุมการได้รับการยกย่อง อาหาร บรรยากาศสถานที่ และวิธีไปเยือน"

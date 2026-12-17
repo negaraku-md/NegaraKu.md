@@ -3,6 +3,13 @@ topicId: MY-MICH-0039
 title: "Ivy's Nyonya Cuisine：George Townのプラナカンの老舗"
 seoTitle: "Ivy's Nyonya Cuisine、George Town ペナン"
 slug: "ivys-nyonya-cuisine"
+hero: "/media/food/ivys-nyonya-cuisine/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ラクサ一杯（ニョニャ料理のイメージ）"
+heroCredit: "Advocator SY"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@advocator_sy"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 contentType: "place"

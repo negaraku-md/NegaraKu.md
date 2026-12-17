@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: 쿠알라룸푸르의 Bib Gourmand Peranakan 레스토랑"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "말레이시아 커리 요리 (해당 요리를 대표하는 예시 이미지)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ko"

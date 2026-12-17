@@ -2,6 +2,13 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles：吉隆坡一家 Bib Gourmand 面食摊"
 slug: "lai-foong-lala-noodles"
+hero: "/media/food/lai-foong-lala-noodles/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一碗啦啦（蛤蜊）汤面（示意图）"
+heroCredit: "Dan DeAlmeida"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ddealmeida"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "zh"

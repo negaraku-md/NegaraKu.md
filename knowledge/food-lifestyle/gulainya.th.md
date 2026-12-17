@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: ร้าน Peranakan ระดับ Bib Gourmand ในกัวลาลัมเปอร์"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานแกงมาเลเซีย (ภาพตัวอย่างของอาหารประเภทนี้)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "th"

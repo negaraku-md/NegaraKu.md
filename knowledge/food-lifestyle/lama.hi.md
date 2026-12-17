@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: पुरावशेषों के बीच एक Bib Gourmand नोन्या रसोई"
 seoTitle: "Lama (कुआलालंपुर)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "एक मलेशियाई करी व्यंजन (न्योन्या रसोई का प्रतीकात्मक)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama कुआलालंपुर का एक MICHELIN Bib Gourmand Peranakan रेस्तरां है, जिसे 2026 में गाइड की Kuala Lumpur और Penang चयन सूची में जोड़ा गया। एक पिता-और-पुत्री की टीम साझा करने के लिए बने प्रामाणिक घरेलू नोन्या व्यंजन पकाती है, एक ऐसे अंदरूनी स्थान में जो मालिक के चुने हुए पुरावशेष संग्रह से भरा है। यह प्रोफ़ाइल बताती है कि यह क्या है, इसका खास भोजन, माहौल और कैसे जाएं।"

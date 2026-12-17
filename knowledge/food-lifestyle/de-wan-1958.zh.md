@@ -2,6 +2,13 @@
 topicId: MY-MICH-0014
 title: "De. Wan 1958：Chef Wan 的吉隆坡 Bib Gourmand 马来西亚餐厅"
 slug: "de-wan-1958"
+hero: "/media/food/de-wan-1958/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一盘马来西亚椰浆饭（代表该菜系的示意图）"
+heroCredit: "Kevin kevin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@0x00kevin"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "zh"

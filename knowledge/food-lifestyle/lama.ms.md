@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: Dapur Nyonya Bib Gourmand dalam Kalangan Barang Antik"
 seoTitle: "Lama (Kuala Lumpur)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan kari Malaysia (contoh masakan Nyonya)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama ialah restoran Peranakan MICHELIN Bib Gourmand di Kuala Lumpur, ditambah ke pemilihan Kuala Lumpur dan Penang Panduan pada 2026. Pasukan bapa-dan-anak perempuan memasak hidangan Nyonya gaya rumah yang tulen untuk dikongsi, dalam ruang dalaman yang dipenuhi koleksi barang antik pilihan pemiliknya. Profil ini merangkumi apa itu, makanan istimewanya, suasananya dan cara untuk melawat."

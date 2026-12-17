@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama : une cuisine Nyonya Bib Gourmand parmi les antiquités"
 seoTitle: "Lama (Kuala Lumpur)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un plat de curry malaisien (représentatif de la cuisine nyonya)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama est un restaurant Peranakan MICHELIN Bib Gourmand à Kuala Lumpur, ajouté à la sélection Kuala Lumpur et Penang du Guide en 2026. Une équipe père-fille cuisine d'authentiques plats Nyonya maison faits pour être partagés, dans un intérieur rempli de la collection d'antiquités choisie par le propriétaire. Ce profil présente ce que c'est, sa cuisine signature, son cadre et comment s'y rendre."

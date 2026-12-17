@@ -3,6 +3,13 @@ topicId: MY-MICH-0055
 title: "Bibik's Kitchen: Bib Gourmand แห่งปีนังสำหรับอาหารบ้านเพอรานากัน"
 seoTitle: "Bibik's Kitchen, จอร์จทาวน์ ปีนัง"
 slug: "bibiks-kitchen"
+hero: "/media/food/bibiks-kitchen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ลักซาหนึ่งชาม (ภาพตัวอย่างของอาหารเพอรานากัน)"
+heroCredit: "Amanda Lim"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@mandimelanie"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Bibik's Kitchen เป็นร้านอาหารเพอรานากันบนถนน Jalan Sri Bahari ในจอร์จทาวน์ ปีนัง ซึ่งได้รับ Bib Gourmand จาก MICHELIN Guide สร้างขึ้นบนสูตรอาหารครอบครัวนโยนยาที่สืบทอดมาของเจ้าของ และตกแต่งด้วยลวดลายเพอรานากันคลาสสิก ขึ้นชื่อเรื่องเมนูอย่าง jiu hu char และ loh bak เสิร์ฟในสามขนาด"

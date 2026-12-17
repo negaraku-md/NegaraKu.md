@@ -3,6 +3,13 @@ topicId: MY-MICH-0055
 title: "Bibik's Kitchen：プラナカンの家庭料理のペナン・ビブグルマン"
 seoTitle: "Bibik's Kitchen、ジョージタウン・ペナン"
 slug: "bibiks-kitchen"
+hero: "/media/food/bibiks-kitchen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ラクサ一杯（プラナカン料理のイメージ）"
+heroCredit: "Amanda Lim"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@mandimelanie"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Bibik's Kitchen は、ペナン・ジョージタウンの Jalan Sri Bahari にあるプラナカン料理店で、MICHELIN Guide のビブグルマン（Bib Gourmand）を獲得しています。店主が受け継いだニョニャの家族レシピを土台に、古典的なプラナカンの意匠で彩られ、jiu hu char や loh bak などの料理で知られ、三つの量で供されます。"

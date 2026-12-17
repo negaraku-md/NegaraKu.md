@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: பழம்பொருட்களுக்கு இடையே ஒரு Bib Gourmand நோன்யா சமையலறை"
 seoTitle: "Lama (கோலாலம்பூர்)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு மலேசிய கறி உணவு (நியோன்யா சமையலின் எடுத்துக்காட்டு)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama என்பது கோலாலம்பூரில் உள்ள ஒரு MICHELIN Bib Gourmand Peranakan உணவகம்; 2026-இல் வழிகாட்டியின் Kuala Lumpur மற்றும் Penang தேர்வுப் பட்டியலில் புதிதாகச் சேர்க்கப்பட்டது. ஒரு தந்தை-மகள் குழு பகிர்ந்து உண்ணும் வகையிலான உண்மையான வீட்டுப் பாணி நோன்யா உணவுகளைச் சமைக்கிறது; உள்ளே உரிமையாளர் கவனமாகத் தேர்ந்தெடுத்த பழம்பொருள் சேகரிப்பு நிறைந்துள்ளது. இந்தப் பதிவு இது என்ன, அதன் சிறப்பு உணவு, சூழல், எப்படிச் செல்வது என்பவற்றை விளக்குகிறது."

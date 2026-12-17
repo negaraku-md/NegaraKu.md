@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin: One-MICHELIN-Star European Dining in George Town, Penang"
 seoTitle: "Au Jardin, George Town, Penang"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "An elegant European gourmet course (representative)"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

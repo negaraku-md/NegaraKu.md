@@ -3,6 +3,13 @@ topicId: MY-MICH-0044
 title: "Sifu：乔治市的 Bib Gourmand 娘惹厨房"
 seoTitle: "Sifu，乔治市 — MICHELIN Bib Gourmand"
 slug: "sifu"
+hero: "/media/food/sifu/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一道娘惹咖喱（代表该菜系的示意图）"
+heroCredit: "Aldrin Rachman Pradana"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@aldrinrachmanpradana"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "zh"

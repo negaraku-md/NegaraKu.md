@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: கோலாலம்பூரில் மிச்லின் ஒரு நட்சத்திர தாய் உயர்தர உணவகம்"
 seoTitle: "Chim by Chef Noom, கோலாலம்பூர்"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "பரிமாறப்பட்ட தாய் உணவு (அந்த உணவு வகையின் எடுத்துக்காட்டு)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom என்பது கோலாலம்பூர், Imbi-யில் உள்ள TSLAW Tower-இல் அமைந்த மிச்லின் ஒரு நட்சத்திர தாய் உயர்தர உணவகம். இது தாய்லாந்து சமையலர் Thaninthorn 'Noom' Chantrawan-இன் மலேசிய கிளை ஆகும்; மரபில் வேரூன்றிய சமகால தாய் டேஸ்டிங் மெனுவை வழங்குகிறது, இதில் 200 ஆண்டுகள் பழமையான tom yum வடிவமாக விவரிக்கப்படும் ஒரு சிறப்பு உணவும் அடங்கும்."

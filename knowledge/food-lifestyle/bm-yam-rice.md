@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: A Bukit Mertajam Teochew Bib Gourmand Shop"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A braised pork rice bowl (representative of the Teochew shop)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: Nhà hàng Thái cao cấp một sao MICHELIN tại Kuala Lumpur"
 seoTitle: "Chim by Chef Noom, Kuala Lumpur"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món Thái được bày biện (minh họa cho ẩm thực này)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom là nhà hàng Thái cao cấp một sao MICHELIN tọa lạc trong TSLAW Tower, Imbi, Kuala Lumpur. Đây là cơ sở tại Malaysia của đầu bếp Thái Thaninthorn 'Noom' Chantrawan, phục vụ thực đơn nếm (tasting menu) Thái đương đại bắt rễ từ truyền thống, bao gồm một món signature được giới thiệu là phiên bản tom yum 200 năm tuổi."

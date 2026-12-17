@@ -2,6 +2,13 @@
 topicId: MY-MICH-0014
 title: "De. Wan 1958: مطعم ماليزي حائز على Bib Gourmand للطاهي Chef Wan في كوالالمبور"
 slug: "de-wan-1958"
+hero: "/media/food/de-wan-1958/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق من ناسي ليماك الماليزي (صورة توضيحية لهذا المطبخ)"
+heroCredit: "Kevin kevin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@0x00kevin"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ar"

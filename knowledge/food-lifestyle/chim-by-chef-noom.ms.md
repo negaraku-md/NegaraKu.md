@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: Santapan Thai Mewah Berbintang Satu MICHELIN di Kuala Lumpur"
 seoTitle: "Chim by Chef Noom, Kuala Lumpur"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan Thai yang diplating (contoh masakan tersebut)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom ialah restoran santapan Thai mewah berbintang satu MICHELIN di TSLAW Tower, Imbi, Kuala Lumpur. Ia merupakan cawangan Malaysia bagi chef Thai Thaninthorn 'Noom' Chantrawan, dan menyajikan menu tasting Thai kontemporari yang berakar pada tradisi, termasuk hidangan istimewa yang digambarkan sebagai versi tom yum berusia 200 tahun."

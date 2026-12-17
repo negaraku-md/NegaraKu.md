@@ -2,6 +2,13 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles: கோலாலம்பூரில் ஒரு Bib Gourmand நூடுல்ஸ் கடை"
 slug: "lai-foong-lala-noodles"
+hero: "/media/food/lai-foong-lala-noodles/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு கிண்ணம் நெய்த்தாலி (லாலா) நூடுல் சூப் (எடுத்துக்காட்டு)"
+heroCredit: "Dan DeAlmeida"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ddealmeida"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ta"

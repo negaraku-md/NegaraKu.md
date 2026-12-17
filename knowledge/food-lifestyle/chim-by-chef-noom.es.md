@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: alta cocina tailandesa con una estrella MICHELIN en Kuala Lumpur"
 seoTitle: "Chim by Chef Noom, Kuala Lumpur"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un plato tailandés emplatado (representativo de la cocina)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom es un restaurante de alta cocina tailandesa con una estrella MICHELIN situado en la TSLAW Tower, en Imbi, Kuala Lumpur. Es la sede malasia del chef tailandés Thaninthorn 'Noom' Chantrawan y ofrece menús de degustación tailandeses contemporáneos arraigados en la tradición, incluido un plato insignia presentado como una versión del tom yum de 200 años de antigüedad."

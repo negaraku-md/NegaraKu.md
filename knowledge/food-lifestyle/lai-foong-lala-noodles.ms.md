@@ -2,6 +2,13 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles: Gerai Mi Bib Gourmand di Kuala Lumpur"
 slug: "lai-foong-lala-noodles"
+hero: "/media/food/lai-foong-lala-noodles/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Semangkuk sup mi lala (siput) (contoh)"
+heroCredit: "Dan DeAlmeida"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ddealmeida"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ms"

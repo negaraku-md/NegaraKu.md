@@ -3,6 +3,13 @@ topicId: MY-MICH-0004
 title: "Molina : le restaurant innovant une MICHELIN Star de Kuala Lumpur"
 seoTitle: "Molina : restaurant une MICHELIN Star à KL"
 slug: "molina"
+hero: "/media/food/molina/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un plat de gastronomie moderne (à titre indicatif)"
+heroCredit: "Maria Klichik"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@switchinglanes"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Molina est un restaurant gastronomique innovant au 51e étage de THE FACE Style, à Kuala Lumpur. Il détient une MICHELIN Star au MICHELIN Guide Kuala Lumpur & Penang, dont la fiche décrit des plats inventifs mêlant des influences françaises, nordiques et asiatiques, servis avec des vues panoramiques sur la ligne d'horizon de la ville. Ce profil couvre sa reconnaissance, sa cuisine, son cadre et comment le visiter."

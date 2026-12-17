@@ -3,6 +3,13 @@ topicId: MY-MICH-0055
 title: "Bibik's Kitchen: مطعم Bib Gourmand في بينانغ لطبخ البيرانكان المنزلي"
 seoTitle: "Bibik's Kitchen، George Town بينانغ"
 slug: "bibiks-kitchen"
+hero: "/media/food/bibiks-kitchen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "وعاء من اللاكسا (صورة توضيحية لمطبخ البيرانكان)"
+heroCredit: "Amanda Lim"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@mandimelanie"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "‏Bibik's Kitchen مطعم بيرانكان في شارع Jalan Sri Bahari بحي George Town في بينانغ، حائز على تصنيف Bib Gourmand من دليل MICHELIN. مبنيّ على وصفات عائلة النونيا المتوارثة لصاحبه ومُزيَّن بزخارف بيرانكان كلاسيكية، ويشتهر بأطباق مثل jiu hu char و loh bak، تُقدَّم في ثلاثة أحجام للحصص."

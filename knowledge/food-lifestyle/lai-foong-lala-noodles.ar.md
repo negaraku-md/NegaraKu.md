@@ -2,6 +2,13 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles: كشك نودلز حاصل على Bib Gourmand في كوالالمبور"
 slug: "lai-foong-lala-noodles"
+hero: "/media/food/lai-foong-lala-noodles/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "وعاء من شوربة المعكرونة بالمحار (لالا) (صورة توضيحية)"
+heroCredit: "Dan DeAlmeida"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ddealmeida"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ar"

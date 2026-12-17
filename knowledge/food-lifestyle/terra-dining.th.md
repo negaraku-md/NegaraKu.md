@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining: ไฟน์ไดนิ่งมาเลเซียระดับหนึ่งดาวมิชลินในกัวลาลัมเปอร์"
 seoTitle: "Terra Dining, กัวลาลัมเปอร์"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานไฟน์ไดนิ่งมาเลเซีย (ภาพตัวอย่าง)"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Terra Dining เป็นร้านไฟน์ไดนิ่งใน Taman Tun Dr Ismail กัวลาลัมเปอร์ ที่ได้รับหนึ่งดาวมิชลินในการคัดเลือก MICHELIN Guide Kuala Lumpur & Penang 2026 เชฟ Chong ซึ่งเรียนรู้ด้วยตนเอง สร้างสรรค์เมนูชิมแบบฝรั่งเศส 11 คอร์สบนวัตถุดิบท้องถิ่นมาเลเซีย โดยมีจานอย่างบิสก์กุ้งมังกร (lobster bisque) กลิ่นรส asam laksa และ beurre blanc สไตล์ masak lemak"

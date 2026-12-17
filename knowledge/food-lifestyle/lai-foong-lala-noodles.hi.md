@@ -2,6 +2,13 @@
 topicId: MY-MICH-0011
 title: "Lai Foong Lala Noodles: कुआलालंपुर का एक Bib Gourmand नूडल स्टॉल"
 slug: "lai-foong-lala-noodles"
+hero: "/media/food/lai-foong-lala-noodles/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "क्लैम (लाला) नूडल सूप का एक कटोरा (प्रतीकात्मक)"
+heroCredit: "Dan DeAlmeida"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ddealmeida"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "hi"

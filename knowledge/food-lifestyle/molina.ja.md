@@ -3,6 +3,13 @@ topicId: MY-MICH-0004
 title: "Molina：クアラルンプールの1つの MICHELIN Star イノベーティブ・レストラン"
 seoTitle: "Molina：KL の1つの MICHELIN Star レストラン"
 slug: "molina"
+hero: "/media/food/molina/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "モダンガストロノミーの一品（イメージ）"
+heroCredit: "Maria Klichik"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@switchinglanes"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Molina は、クアラルンプールの THE FACE Style 51階にあるイノベーティブなファインダイニングレストランです。MICHELIN Guide Kuala Lumpur & Penang で1つの MICHELIN Star を保持しており、その掲載は、フランス・北欧・アジアの影響を融合させた独創的な料理を、街のスカイラインのパノラマの眺めとともに提供すると説明しています。本プロフィールでは、その評価、料理、立地、そして訪れ方を取り上げます。"

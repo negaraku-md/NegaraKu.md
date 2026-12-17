@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "Akar: el restaurante malasio moderno de una MICHELIN Star de Kuala Lumpur"
 seoTitle: "Akar: restaurante de una MICHELIN Star en KL"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un refinado plato de alta cocina (imagen representativa)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Akar es un restaurante de alta cocina malasia moderna en Taman Tun Dr Ismail, Kuala Lumpur. Posee una MICHELIN Star en la MICHELIN Guide Kuala Lumpur & Penang, cuya ficha describe un menú fijo que reelabora recetas europeas a través de influencias japonesas, francesas y malasias. Este perfil cubre su reconocimiento, su cocina, su entorno y cómo visitarlo."

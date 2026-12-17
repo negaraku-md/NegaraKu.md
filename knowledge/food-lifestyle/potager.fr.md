@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager : cuisine française contemporaine à Bamboo Hills, Kuala Lumpur"
 seoTitle: "Potager, Kuala Lumpur"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un plat français axé sur les légumes (à titre indicatif)"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager est un restaurant français contemporain installé dans l'enclave paysagère de Bamboo Hills, à Segambut, Kuala Lumpur, dirigé par le chef Masashi Horiuchi, né à Fukuoka. Il figure au MICHELIN Guide Kuala Lumpur & Penang et est reconnu pour sa technique française classique, ses produits haut de gamme et ses menus en plusieurs services."

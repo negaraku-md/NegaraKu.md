@@ -3,6 +3,13 @@ topicId: MY-MICH-0017
 title: "Hai Kah Lang: 타만 체라스의 Bib Gourmand 해산물 국수"
 seoTitle: "Hai Kah Lang (Taman Cheras)"
 slug: "hai-kah-lang"
+hero: "/media/food/hai-kah-lang/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "해물 국수 한 그릇 (예시 이미지)"
+heroCredit: "Streets of Food"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@streets_of_food"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

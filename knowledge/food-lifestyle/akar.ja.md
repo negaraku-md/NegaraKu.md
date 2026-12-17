@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "Akar：クアラルンプールの1つの MICHELIN Star 現代マレーシア料理レストラン"
 seoTitle: "Akar：KL の1つの MICHELIN Star レストラン"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "洗練された盛り付けのファインダイニングの一品（イメージ）"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Akar は、クアラルンプールの Taman Tun Dr Ismail にある現代マレーシア料理のファインダイニングレストランです。MICHELIN Guide Kuala Lumpur & Penang で1つの MICHELIN Star を保持しており、その掲載は、日本・フランス・マレーシアの影響を通してヨーロッパのレシピを作り直すセットメニューを説明しています。本プロフィールでは、その評価、料理、立地、そして訪れ方を取り上げます。"

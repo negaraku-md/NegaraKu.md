@@ -3,6 +3,13 @@ topicId: MY-MICH-0040
 title: "Communal Table by Gēn: مطبخ ماليزي حديث في George Town"
 seoTitle: "Communal Table by Gēn، George Town بينانغ"
 slug: "communal-table-by-gen"
+hero: "/media/food/communal-table-by-gen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق عصري من قائمة التذوق (صورة توضيحية)"
+heroCredit: "Jimi Filipovski"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jimiburg"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 contentType: "place"

@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "‏Akar: مطعم كوالالمبور الماليزي الحديث الحائز على نجمة MICHELIN Star واحدة"
 seoTitle: "‏Akar: مطعم نجمة MICHELIN Star واحدة في KL"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق راقٍ من المطبخ الفاخر معدّ بعناية (صورة توضيحية)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "‏Akar مطعم fine dining ماليزي حديث في Taman Tun Dr Ismail، كوالالمبور. يحوز نجمة MICHELIN Star واحدة في MICHELIN Guide Kuala Lumpur & Penang، حيث يصف إدراجه قائمة ثابتة تعيد صياغة وصفات أوروبية عبر تأثيرات يابانية وفرنسية وماليزية. يتناول هذا الملف تكريمه، ومطبخه، وأجواءه، وكيفية زيارته."

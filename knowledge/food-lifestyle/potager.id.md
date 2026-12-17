@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager: Santapan Prancis Kontemporer di Bamboo Hills, Kuala Lumpur"
 seoTitle: "Potager, Kuala Lumpur"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan Prancis berbasis sayuran (ilustrasi)"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager adalah restoran Prancis kontemporer yang terletak di kawasan taman Bamboo Hills di Segambut, Kuala Lumpur, dipimpin oleh koki kelahiran Fukuoka, Masashi Horiuchi. Restoran ini terdaftar dalam MICHELIN Guide Kuala Lumpur & Penang dan dikenal dengan teknik Prancis klasik, bahan premium, serta menu set beberapa hidangan."

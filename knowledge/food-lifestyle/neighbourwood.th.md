@@ -3,6 +3,13 @@ topicId: MY-MICH-0043
 title: "Neighbourwood: โต๊ะอาหารยุโรป Bib Gourmand บนแผ่นดินใหญ่ของ Penang"
 seoTitle: "Neighbourwood, Seberang Perai — Bib Gourmand"
 slug: "neighbourwood"
+hero: "/media/food/neighbourwood/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานบิสโทรยุโรป (ภาพตัวอย่างของอาหารประเภทนี้)"
+heroCredit: "Keriliwi"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@keriliwi"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "th"

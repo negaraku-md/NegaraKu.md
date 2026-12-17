@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining：クアラルンプールのミシュラン一つ星マレーシア・ファインダイニング"
 seoTitle: "Terra Dining、クアラルンプール"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "マレーシアのファインダイニングの一品（イメージ）"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Terra Dining はクアラルンプールの Taman Tun Dr Ismail にあるファインダイニングレストランで、MICHELIN Guide Kuala Lumpur & Penang 2026 のセレクションでミシュラン一つ星を獲得しました。独学のシェフ Chong が、マレーシア産の食材を用いてフランス寄りの 11 品のテイスティングメニューを組み立て、asam laksa 風味のロブスター・ビスク（lobster bisque）や masak lemak 風の beurre blanc などを供します。"

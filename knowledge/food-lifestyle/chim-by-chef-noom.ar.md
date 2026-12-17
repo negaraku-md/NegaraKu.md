@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: مطعم تايلاندي راقٍ حائز على نجمة ميشلان واحدة في كوالالمبور"
 seoTitle: "Chim by Chef Noom، كوالالمبور"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق تايلاندي معدّ بعناية (صورة توضيحية لهذا المطبخ)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom مطعم تايلاندي راقٍ حائز على نجمة ميشلان واحدة في برج TSLAW Tower بحي Imbi في كوالالمبور. وهو الفرع الماليزي للطاهي التايلاندي Thaninthorn 'Noom' Chantrawan، ويقدّم قائمة تذوّق تايلاندية معاصرة متجذّرة في التقاليد، بما في ذلك طبق مميّز يُوصف بأنه نسخة من التوم يام (tom yum) عمرها 200 عام."

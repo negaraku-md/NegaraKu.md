@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: مطبخ نونيا حائز على Bib Gourmand بين التحف"
 seoTitle: "Lama (كوالالمبور)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق كاري ماليزي (صورة توضيحية لمطبخ النيونيا)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama هو مطعم Peranakan حائز على MICHELIN Bib Gourmand في كوالالمبور، أُضيف إلى قائمة اختيارات Kuala Lumpur و Penang لدى الدليل في 2026. يطهو فريق من أب وابنته أطباق نونيا منزلية أصيلة مُعدّة للمشاركة، في فضاء داخلي مليء بمجموعة تحف انتقاها المالك. يتناول هذا الملف ما هو المطعم، وأطباقه المميّزة، وأجواءه، وكيفية زيارته."

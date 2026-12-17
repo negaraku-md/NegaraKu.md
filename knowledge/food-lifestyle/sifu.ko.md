@@ -3,6 +3,13 @@ topicId: MY-MICH-0044
 title: "Sifu: 조지타운의 Bib Gourmand 페라나칸 주방"
 seoTitle: "Sifu, 조지타운 — MICHELIN Bib Gourmand"
 slug: "sifu"
+hero: "/media/food/sifu/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "페라나칸 커리 요리 (해당 요리를 대표하는 예시 이미지)"
+heroCredit: "Aldrin Rachman Pradana"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@aldrinrachmanpradana"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ko"

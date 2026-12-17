@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: Kedai Bib Gourmand Teochew di Bukit Mertajam"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Semangkuk nasi dengan daging babi masak kicap (contoh kedai Teochew)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

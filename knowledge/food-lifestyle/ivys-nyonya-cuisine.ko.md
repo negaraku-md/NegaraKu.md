@@ -3,6 +3,13 @@ topicId: MY-MICH-0039
 title: "Ivy's Nyonya Cuisine: George Town의 프라나칸 터줏대감"
 seoTitle: "Ivy's Nyonya Cuisine, George Town 페낭"
 slug: "ivys-nyonya-cuisine"
+hero: "/media/food/ivys-nyonya-cuisine/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "락사 한 그릇 (뇨냐 요리를 대표하는 예시 이미지)"
+heroCredit: "Advocator SY"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@advocator_sy"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 contentType: "place"

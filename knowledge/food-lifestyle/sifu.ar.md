@@ -3,6 +3,13 @@ topicId: MY-MICH-0044
 title: "‏Sifu: مطبخ Peranakan الحائز على Bib Gourmand في George Town"
 seoTitle: "‏Sifu، George Town — MICHELIN Bib Gourmand"
 slug: "sifu"
+hero: "/media/food/sifu/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق كاري بيرانكان (صورة توضيحية لهذا المطبخ)"
+heroCredit: "Aldrin Rachman Pradana"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@aldrinrachmanpradana"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ar"

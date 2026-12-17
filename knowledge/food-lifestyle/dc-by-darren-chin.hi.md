@@ -3,6 +3,13 @@ topicId: MY-MICH-0005
 title: "DC. by Darren Chin: कुआलालंपुर का एक MICHELIN Star फ़्रेंच रेस्तराँ"
 seoTitle: "DC. by Darren Chin: KL में एक MICHELIN Star"
 slug: "dc-by-darren-chin"
+hero: "/media/food/dc-by-darren-chin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "फ्रेंच फाइन-डाइनिंग व्यंजन (प्रतीकात्मक)"
+heroCredit: "Jay Wennington"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jaywennington"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "DC. by Darren Chin कुआलालंपुर के Taman Tun Dr Ismail में एक फ़्रेंच समकालीन फाइन डाइनिंग रेस्तराँ है, जो शेफ-मालिक Darren Chin का है। यह MICHELIN Guide Kuala Lumpur & Penang में एक MICHELIN Star रखता है, जहाँ इसकी लिस्टिंग वैश्विक और मलेशियाई लहजे के साथ फ़्रेंच परंपराओं की एक अनूठी व्याख्या का वर्णन करती है। यह प्रोफ़ाइल इसकी मान्यता, व्यंजन, परिवेश और इसे देखने के तरीके को शामिल करती है।"

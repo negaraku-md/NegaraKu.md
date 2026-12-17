@@ -3,6 +3,13 @@ topicId: MY-MICH-0001
 title: "‏Dewakan: مطعم كوالالمبور الحائز على نجمتَي MICHELIN Star"
 seoTitle: "‏Dewakan: مطعم نجمتَي MICHELIN Star في KL"
 slug: "dewakan"
+hero: "/media/food/dewakan/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق تذوق (صورة توضيحية لتجربة طعام عصرية)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "‏Dewakan مطعم fine dining في الطابق 48 من Naza Tower في كوالالمبور، يقوده الشيف Darren Teoh. يحوز نجمتَي MICHELIN Star في MICHELIN Guide Kuala Lumpur & Penang——المطعم الوحيد الحائز على نجمتين في ماليزيا——وMICHELIN Green Star للاستدامة. يتناول هذا الملف تكريمه، ومطبخه القائم على المكوّنات المحلية، وأجواءه، وكيفية زيارته."

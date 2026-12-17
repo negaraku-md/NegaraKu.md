@@ -3,6 +3,13 @@ topicId: MY-MICH-0004
 title: "Molina: Restoran Inovatif Satu MICHELIN Star di Kuala Lumpur"
 seoTitle: "Molina: Restoran Satu MICHELIN Star di KL"
 slug: "molina"
+hero: "/media/food/molina/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan gastronomi modern (ilustrasi)"
+heroCredit: "Maria Klichik"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@switchinglanes"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Molina adalah restoran fine dining inovatif di lantai 51 THE FACE Style di Kuala Lumpur. Restoran ini menyandang Satu MICHELIN Star dalam MICHELIN Guide Kuala Lumpur & Penang, yang pencantumannya menggambarkan hidangan inventif yang memadukan pengaruh Prancis, Nordik, dan Asia, disajikan dengan pemandangan panoramik cakrawala kota. Profil ini membahas pengakuannya, masakannya, suasana tempatnya, dan cara mengunjunginya."

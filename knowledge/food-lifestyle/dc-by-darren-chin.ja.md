@@ -3,6 +3,13 @@ topicId: MY-MICH-0005
 title: "DC. by Darren Chin：クアラルンプールの1つの MICHELIN Star フレンチ・レストラン"
 seoTitle: "DC. by Darren Chin：KL の1つの MICHELIN Star"
 slug: "dc-by-darren-chin"
+hero: "/media/food/dc-by-darren-chin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "フレンチのファインダイニングの一品（イメージ）"
+heroCredit: "Jay Wennington"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jaywennington"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "DC. by Darren Chin は、クアラルンプールの Taman Tun Dr Ismail にあるフレンチ・コンテンポラリーのファインダイニングレストランで、オーナーシェフ Darren Chin によるものです。MICHELIN Guide Kuala Lumpur & Penang で1つの MICHELIN Star を保持しており、その掲載は、グローバルとマレーシアのアクセントを帯びたフランスの伝統の独自の解釈を説明しています。本プロフィールでは、その評価、料理、立地、そして訪れ方を取り上げます。"

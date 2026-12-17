@@ -3,6 +3,13 @@ topicId: MY-MICH-0005
 title: "DC. by Darren Chin: Nhà hàng Pháp một MICHELIN Star của Kuala Lumpur"
 seoTitle: "DC. by Darren Chin: Một MICHELIN Star ở KL"
 slug: "dc-by-darren-chin"
+hero: "/media/food/dc-by-darren-chin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món fine-dining Pháp (hình minh họa)"
+heroCredit: "Jay Wennington"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jaywennington"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "DC. by Darren Chin là một nhà hàng fine dining Pháp đương đại ở Taman Tun Dr Ismail, Kuala Lumpur, của đầu bếp kiêm chủ nhà hàng Darren Chin. Nhà hàng giữ một MICHELIN Star trong MICHELIN Guide Kuala Lumpur & Penang, nơi mục niêm yết mô tả một diễn giải độc đáo về các truyền thống Pháp với điểm nhấn toàn cầu và Malaysia. Hồ sơ này bao quát sự ghi nhận, ẩm thực, không gian và cách ghé thăm."

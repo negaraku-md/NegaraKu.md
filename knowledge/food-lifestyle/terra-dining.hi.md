@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining: कुआलालंपुर में एक-MICHELIN-स्टार मलेशियाई फ़ाइन डाइनिंग"
 seoTitle: "Terra Dining, कुआलालंपुर"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "मलेशियाई फाइन-डाइनिंग व्यंजन (प्रतीकात्मक)"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Terra Dining कुआलालंपुर के Taman Tun Dr Ismail में स्थित एक फ़ाइन-डाइनिंग रेस्तरां है, जिसे MICHELIN Guide Kuala Lumpur & Penang 2026 चयन में एक MICHELIN स्टार मिला है। स्वयं-सीखे शेफ़ Chong मलेशियाई स्थानीय उपज पर आधारित फ़्रेंच-झुकाव वाला 11-कोर्स टेस्टिंग मेनू बनाते हैं, जिसमें asam laksa स्वाद वाला लॉबस्टर बिस्क (lobster bisque) और masak lemak शैली का beurre blanc जैसे व्यंजन शामिल हैं।"

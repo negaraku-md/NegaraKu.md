@@ -3,6 +3,13 @@ topicId: MY-MICH-0001
 title: "Dewakan: Kuala Lumpur's Two-MICHELIN-Star Restaurant"
 seoTitle: "Dewakan: Two-MICHELIN-Star KL Restaurant"
 slug: "dewakan"
+hero: "/media/food/dewakan/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A degustation course (representative of modern dining)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining: One-MICHELIN-Star Malaysian Fine Dining in Kuala Lumpur"
 seoTitle: "Terra Dining, Kuala Lumpur"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A Malaysian fine-dining course (representative)"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

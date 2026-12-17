@@ -3,6 +3,13 @@ topicId: MY-MICH-0043
 title: "Neighbourwood: Penang-இன் பிரதான நிலப்பகுதியில் ஒரு Bib Gourmand ஐரோப்பிய மேசை"
 seoTitle: "Neighbourwood, Seberang Perai — Bib Gourmand"
 slug: "neighbourwood"
+hero: "/media/food/neighbourwood/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு ஐரோப்பிய பிஸ்ட்ரோ உணவு (அந்த உணவு வகையின் எடுத்துக்காட்டு)"
+heroCredit: "Keriliwi"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@keriliwi"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ta"

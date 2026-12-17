@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: Một quán Triều Châu Bib Gourmand ở Bukit Mertajam"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một tô cơm thịt heo kho (minh họa cho quán Triều Châu)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

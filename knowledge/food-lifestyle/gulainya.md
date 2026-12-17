@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: A Kuala Lumpur Bib Gourmand Peranakan Restaurant"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A Malaysian curry dish (representative of the cuisine)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

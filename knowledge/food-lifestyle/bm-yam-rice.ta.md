@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: புக்கிட் மெர்தாஜாமில் ஒரு டியோச்சு Bib Gourmand கடை"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு கிண்ணம் பிரேஸ் செய்த பன்றி இறைச்சி சாதம் (டியோச்சூ கடையின் எடுத்துக்காட்டு)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

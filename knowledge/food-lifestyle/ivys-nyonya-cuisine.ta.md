@@ -3,6 +3,13 @@ topicId: MY-MICH-0039
 title: "Ivy's Nyonya Cuisine: George Town-இன் பேரநக்கன் தூண்"
 seoTitle: "Ivy's Nyonya Cuisine, George Town பினாங்கு"
 slug: "ivys-nyonya-cuisine"
+hero: "/media/food/ivys-nyonya-cuisine/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு கிண்ணம் லக்சா (நியோன்யா உணவின் எடுத்துக்காட்டு)"
+heroCredit: "Advocator SY"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@advocator_sy"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 contentType: "place"

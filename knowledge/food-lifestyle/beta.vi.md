@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "Beta: Nhà hàng Malaysia hiện đại một MICHELIN Star của Kuala Lumpur"
 seoTitle: "Beta: Nhà hàng một MICHELIN Star ở KL"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món trong thực đơn nếm thử hiện đại (hình minh họa)"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Beta là một nhà hàng fine dining Malaysia hiện đại trên Jalan Perak, Kuala Lumpur. Nhà hàng giữ một MICHELIN Star trong MICHELIN Guide Kuala Lumpur & Penang, nơi mục niêm yết mô tả một thực đơn 'Tour of Malaysia' tái hình dung các món ăn của quốc gia bằng kỹ thuật hiện đại và cách bày biện công phu. Hồ sơ này bao quát sự ghi nhận, ẩm thực, không gian và cách ghé thăm."

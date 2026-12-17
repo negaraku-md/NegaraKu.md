@@ -3,6 +3,13 @@ topicId: MY-MICH-0039
 title: "Ivy's Nyonya Cuisine: George Town's Peranakan Mainstay"
 seoTitle: "Ivy's Nyonya Cuisine, George Town Penang"
 slug: "ivys-nyonya-cuisine"
+hero: "/media/food/ivys-nyonya-cuisine/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A bowl of laksa (representative of Nyonya food)"
+heroCredit: "Advocator SY"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@advocator_sy"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

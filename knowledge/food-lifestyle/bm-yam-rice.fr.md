@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice : une gargote teochew Bib Gourmand à Bukit Mertajam"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un bol de riz au porc braisé (représentatif de l'échoppe teochew)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

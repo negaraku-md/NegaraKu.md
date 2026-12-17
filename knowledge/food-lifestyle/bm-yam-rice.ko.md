@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: 부킷 머르타잠의 차오저우식 빕 구르망 가게"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "돼지고기 조림 덮밥 한 그릇 (차오저우 식당을 대표하는 예시 이미지)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

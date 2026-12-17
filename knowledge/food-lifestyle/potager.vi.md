@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager: Ẩm thực Pháp đương đại tại Bamboo Hills, Kuala Lumpur"
 seoTitle: "Potager, Kuala Lumpur"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món Pháp lấy rau củ làm chủ đạo (hình minh họa)"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager là một nhà hàng Pháp đương đại nằm trong khu vườn Bamboo Hills ở Segambut, Kuala Lumpur, do bếp trưởng Masashi Horiuchi sinh tại Fukuoka dẫn dắt. Nhà hàng được liệt kê trong MICHELIN Guide Kuala Lumpur & Penang và nổi tiếng với kỹ thuật Pháp cổ điển, nguyên liệu cao cấp cùng các thực đơn set nhiều món."

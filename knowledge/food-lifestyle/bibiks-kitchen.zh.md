@@ -3,6 +3,13 @@ topicId: MY-MICH-0055
 title: "Bibik's Kitchen：槟城一家主打土生华人家常菜的米其林必比登推介"
 seoTitle: "Bibik's Kitchen，槟城乔治市"
 slug: "bibiks-kitchen"
+hero: "/media/food/bibiks-kitchen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一碗叻沙（代表娘惹厨房的示意图）"
+heroCredit: "Amanda Lim"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@mandimelanie"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Bibik's Kitchen 是槟城乔治市Sri Bahari路（Jalan Sri Bahari）上一家土生华人（Peranakan）餐厅，获得《米其林指南》必比登推介（Bib Gourmand）。它以店主传家的娘惹家族食谱为本，以经典土生华人纹饰装点，以 jiu hu char 和 loh bak 等菜式闻名，并提供三种分量。"

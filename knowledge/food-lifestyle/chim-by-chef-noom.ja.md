@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom：クアラルンプールのミシュラン一つ星タイ・ファインダイニング"
 seoTitle: "Chim by Chef Noom、クアラルンプール"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "盛り付けられたタイ料理の一品（その料理のイメージ）"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom は、クアラルンプール・Imbi の TSLAW Tower にあるミシュラン一つ星のタイ・ファインダイニングレストランです。タイ人シェフ Thaninthorn 'Noom' Chantrawan のマレーシア店であり、伝統に根ざした現代タイのテイスティングメニューを提供します。その中には、200 年の歴史を持つトムヤム（tom yum）の一品とされる看板料理も含まれます。"

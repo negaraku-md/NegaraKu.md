@@ -2,6 +2,13 @@
 topicId: MY-MICH-0014
 title: "De. Wan 1958: Nhà hàng Malaysia Bib Gourmand của Chef Wan tại KL"
 slug: "de-wan-1958"
+hero: "/media/food/de-wan-1958/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một đĩa nasi lemak Malaysia (minh họa cho ẩm thực này)"
+heroCredit: "Kevin kevin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@0x00kevin"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "vi"

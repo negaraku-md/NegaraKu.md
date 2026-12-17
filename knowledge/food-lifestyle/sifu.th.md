@@ -3,6 +3,13 @@ topicId: MY-MICH-0044
 title: "Sifu: ครัว Peranakan Bib Gourmand แห่ง George Town"
 seoTitle: "Sifu, George Town — MICHELIN Bib Gourmand"
 slug: "sifu"
+hero: "/media/food/sifu/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานแกงเพอรานากัน (ภาพตัวอย่างของอาหารประเภทนี้)"
+heroCredit: "Aldrin Rachman Pradana"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@aldrinrachmanpradana"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "th"

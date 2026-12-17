@@ -3,6 +3,13 @@ topicId: MY-MICH-0044
 title: "Sifu：ジョージタウンのBib Gourmandプラナカン料理店"
 seoTitle: "Sifu、ジョージタウン — MICHELIN Bib Gourmand"
 slug: "sifu"
+hero: "/media/food/sifu/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "プラナカンのカレー料理（その料理のイメージ）"
+heroCredit: "Aldrin Rachman Pradana"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@aldrinrachmanpradana"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ja"

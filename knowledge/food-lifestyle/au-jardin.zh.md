@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin：槟城乔治市的一星米其林欧陆餐厅"
 seoTitle: "Au Jardin，槟城乔治市"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一道优雅的欧式美馔（示意图）"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Au Jardin 是一家一星米其林欧陆当代餐厅，坐落于槟城乔治市的 Hin Bus Depot 艺术空间内。餐厅由主厨兼东主 Kim Hock Su 掌舵，供应每月更换的品鉴菜单（tasting menu），以带有本地风味的创意欧陆料理为特色，招牌菜包括 hay-aged Penang duck。"

@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining: Fine Dining Malaysia Bintang Satu MICHELIN di Kuala Lumpur"
 seoTitle: "Terra Dining, Kuala Lumpur"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan fine-dining Malaysia (ilustrasi)"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Terra Dining adalah restoran fine-dining di Taman Tun Dr Ismail, Kuala Lumpur, yang dianugerahi satu bintang MICHELIN dalam seleksi MICHELIN Guide Kuala Lumpur & Penang 2026. Chef Chong yang otodidak menyusun menu cicip 11 hidangan bergaya Prancis di atas bahan lokal Malaysia, dengan hidangan seperti bisque lobster (lobster bisque) bercita rasa asam laksa dan beurre blanc bergaya masak lemak."

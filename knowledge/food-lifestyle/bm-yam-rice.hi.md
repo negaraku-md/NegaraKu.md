@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: बुकित मेरताजाम की एक तेओचew बिब गुरमों दुकान"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ब्रेज़्ड पोर्क राइस का एक कटोरा (टियोचew दुकान का प्रतीकात्मक)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

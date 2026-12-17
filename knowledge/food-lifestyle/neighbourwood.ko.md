@@ -3,6 +3,13 @@ topicId: MY-MICH-0043
 title: "Neighbourwood: 페낭 본토의 Bib Gourmand 유러피언 식당"
 seoTitle: "Neighbourwood, Seberang Perai — Bib Gourmand"
 slug: "neighbourwood"
+hero: "/media/food/neighbourwood/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "유러피언 비스트로 요리 (해당 요리를 대표하는 예시 이미지)"
+heroCredit: "Keriliwi"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@keriliwi"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ko"

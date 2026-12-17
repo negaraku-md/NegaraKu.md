@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: ครัวนอนย่าระดับ Bib Gourmand ท่ามกลางของเก่า"
 seoTitle: "Lama (กัวลาลัมเปอร์)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานแกงมาเลเซีย (ภาพตัวอย่างของครัวย่าหยา)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama เป็นร้านอาหาร Peranakan ระดับ MICHELIN Bib Gourmand ในกรุงกัวลาลัมเปอร์ ซึ่งเพิ่มเข้าสู่การคัดเลือก Kuala Lumpur และ Penang ของไกด์ในปี 2026 ทีมพ่อลูกสาวปรุงอาหารนอนย่าแบบบ้าน ๆ ที่แท้จริงไว้แบ่งปันกัน ในพื้นที่ภายในที่เต็มไปด้วยของเก่าที่เจ้าของคัดสรร บทความนี้ครอบคลุมว่าร้านนี้คืออะไร อาหารเด่น บรรยากาศ และวิธีไปเยือน"

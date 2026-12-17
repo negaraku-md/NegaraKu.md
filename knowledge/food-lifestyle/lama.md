@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: A Bib Gourmand Nyonya Kitchen Among Antiques"
 seoTitle: "Lama (Kuala Lumpur)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A Malaysian curry dish (representative of the Nyonya kitchen)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

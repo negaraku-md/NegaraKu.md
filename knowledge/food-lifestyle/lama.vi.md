@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama: Một bếp Nyonya đạt Bib Gourmand giữa đồ cổ"
 seoTitle: "Lama (Kuala Lumpur)"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món cà ri Malaysia (minh họa cho ẩm thực Nyonya)"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama là một nhà hàng Peranakan đạt MICHELIN Bib Gourmand ở Kuala Lumpur, được thêm vào danh sách tuyển chọn Kuala Lumpur và Penang của Guide năm 2026. Một đội cha-và-con gái nấu các món Nyonya gia đình đích thực để chia sẻ, trong không gian nội thất đầy bộ sưu tập đồ cổ do chủ nhà tuyển chọn. Bài viết này trình bày quán là gì, món đặc trưng, không gian và cách ghé thăm."

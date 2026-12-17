@@ -3,6 +3,13 @@ topicId: MY-MICH-0039
 title: "Ivy's Nyonya Cuisine：乔治市峇峇娘惹餐桌的中流砥柱"
 seoTitle: "Ivy's Nyonya Cuisine，乔治市槟城"
 slug: "ivys-nyonya-cuisine"
+hero: "/media/food/ivys-nyonya-cuisine/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一碗叻沙（代表娘惹美食的示意图）"
+heroCredit: "Advocator SY"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@advocator_sy"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 contentType: "place"

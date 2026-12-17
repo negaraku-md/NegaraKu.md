@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "Beta: Kuala Lumpur's One-MICHELIN-Star Modern Malaysian Restaurant"
 seoTitle: "Beta: One-MICHELIN-Star KL Restaurant"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A modern plated tasting-menu course (representative)"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

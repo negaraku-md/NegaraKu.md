@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya：吉隆坡一家 Bib Gourmand Peranakan 餐厅"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一道马来西亚咖喱（代表该菜系的示意图）"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "zh"

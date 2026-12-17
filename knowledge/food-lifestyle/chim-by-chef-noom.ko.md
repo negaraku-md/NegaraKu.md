@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: 쿠알라룸푸르의 미쉐린 1스타 태국 파인다이닝"
 seoTitle: "Chim by Chef Noom, 쿠알라룸푸르"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "플레이팅된 타이 요리 코스 (해당 요리를 대표하는 예시 이미지)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom은 쿠알라룸푸르 Imbi의 TSLAW Tower에 자리한 미쉐린 1스타 태국 파인다이닝 레스토랑입니다. 태국 셰프 Thaninthorn 'Noom' Chantrawan의 말레이시아 분점으로, 전통에 뿌리를 둔 현대 태국식 테이스팅 메뉴를 선보이며, 200년 역사의 똠얌(tom yum) 버전으로 소개되는 시그니처 요리도 포함됩니다."

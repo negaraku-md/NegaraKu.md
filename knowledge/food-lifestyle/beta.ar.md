@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "‏Beta: مطعم كوالالمبور الماليزي الحديث الحائز على نجمة MICHELIN Star واحدة"
 seoTitle: "‏Beta: مطعم نجمة MICHELIN Star واحدة في KL"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق عصري من قائمة التذوق (صورة توضيحية)"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "‏Beta مطعم fine dining ماليزي حديث في Jalan Perak، كوالالمبور. يحوز نجمة MICHELIN Star واحدة في MICHELIN Guide Kuala Lumpur & Penang، حيث يصف إدراجه قائمة 'Tour of Malaysia' تعيد تصوّر أطباق البلاد بتقنيات حديثة وتزيين متقن. يتناول هذا الملف تكريمه، ومطبخه، وأجواءه، وكيفية زيارته."

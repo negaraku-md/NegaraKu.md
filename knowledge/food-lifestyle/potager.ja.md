@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager：クアラルンプール、バンブーヒルズのコンテンポラリー・フレンチ"
 seoTitle: "Potager、クアラルンプール"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "野菜を主役にしたフレンチの一品（イメージ）"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager は、クアラルンプール・スガンブット（Segambut）のバンブーヒルズという庭園エンクレーブにあるコンテンポラリー・フレンチのレストランで、福岡出身のシェフ Masashi Horiuchi が率いています。MICHELIN Guide Kuala Lumpur & Penang に掲載され、古典的なフレンチの技法、上質な食材、複数コースのセットメニューで知られています。"

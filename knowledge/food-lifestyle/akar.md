@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "Akar: Kuala Lumpur's One-MICHELIN-Star Modern Malaysian Restaurant"
 seoTitle: "Akar: One-MICHELIN-Star KL Restaurant"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A refined plated fine-dining course (representative)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

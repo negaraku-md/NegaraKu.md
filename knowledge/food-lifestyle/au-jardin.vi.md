@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin: Nhà hàng Âu một sao MICHELIN tại George Town, Penang"
 seoTitle: "Au Jardin, George Town, Penang"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món gourmet châu Âu thanh lịch (hình minh họa)"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Au Jardin là nhà hàng Âu đương đại một sao MICHELIN nằm trong không gian nghệ thuật Hin Bus Depot ở George Town, Penang. Do bếp trưởng kiêm chủ nhà hàng Kim Hock Su dẫn dắt, nơi đây phục vụ thực đơn nếm (tasting menu) thay đổi hằng tháng gồm các món Âu sáng tạo mang chút dấu ấn bản địa, với món đặc trưng hay-aged Penang duck."

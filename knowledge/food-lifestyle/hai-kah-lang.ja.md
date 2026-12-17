@@ -3,6 +3,13 @@ topicId: MY-MICH-0017
 title: "Hai Kah Lang：タマン・チェラスの Bib Gourmand シーフード麺"
 seoTitle: "Hai Kah Lang (Taman Cheras)"
 slug: "hai-kah-lang"
+hero: "/media/food/hai-kah-lang/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "シーフードのヌードルスープ一杯（イメージ）"
+heroCredit: "Streets of Food"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@streets_of_food"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

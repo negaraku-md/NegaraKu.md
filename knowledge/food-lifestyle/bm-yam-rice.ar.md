@@ -3,6 +3,13 @@ topicId: MY-MICH-0048
 title: "BM Yam Rice: متجر Bib Gourmand تيوتشو في بوكيت مرتاجام"
 seoTitle: "BM Yam Rice"
 slug: "bm-yam-rice"
+hero: "/media/food/bm-yam-rice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "وعاء من الأرز مع لحم الخنزير المطهو ببطء (صورة توضيحية لمطعم التيوتشو)"
+heroCredit: "Xavier Chng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@cohesionsingapore"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

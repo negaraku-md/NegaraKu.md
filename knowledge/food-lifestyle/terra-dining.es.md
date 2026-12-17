@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining: alta cocina malasia con una estrella MICHELIN en Kuala Lumpur"
 seoTitle: "Terra Dining, Kuala Lumpur"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un plato de alta cocina malasia (imagen representativa)"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Terra Dining es un restaurante de alta cocina en Taman Tun Dr Ismail, Kuala Lumpur, galardonado con una estrella MICHELIN en la selección de la MICHELIN Guide Kuala Lumpur & Penang 2026. El chef autodidacta Chong construye un menú degustación de 11 platos de inclinación francesa sobre productos malasios, con platos como un bisque de langosta (lobster bisque) inspirado en el asam laksa y un beurre blanc al estilo masak lemak."

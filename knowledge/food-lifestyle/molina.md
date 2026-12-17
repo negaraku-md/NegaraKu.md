@@ -3,6 +3,13 @@ topicId: MY-MICH-0004
 title: "Molina: Kuala Lumpur's One-MICHELIN-Star Innovative Restaurant"
 seoTitle: "Molina: One-MICHELIN-Star KL Restaurant"
 slug: "molina"
+hero: "/media/food/molina/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A modern gastronomy course (representative)"
+heroCredit: "Maria Klichik"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@switchinglanes"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 foodType: "place"

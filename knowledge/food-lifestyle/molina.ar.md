@@ -3,6 +3,13 @@ topicId: MY-MICH-0004
 title: "‏Molina: مطعم كوالالمبور الابتكاري الحائز على نجمة MICHELIN Star واحدة"
 seoTitle: "‏Molina: مطعم نجمة MICHELIN Star واحدة في KL"
 slug: "molina"
+hero: "/media/food/molina/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق من فن الطهي العصري (صورة توضيحية)"
+heroCredit: "Maria Klichik"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@switchinglanes"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "‏Molina مطعم fine dining ابتكاري في الطابق 51 من THE FACE Style في كوالالمبور. يحوز نجمة MICHELIN Star واحدة في MICHELIN Guide Kuala Lumpur & Penang، حيث يصف إدراجه أطباقًا مبتكرة تمزج تأثيرات فرنسية ونوردية وآسيوية، تُقدَّم مع إطلالات بانورامية على أفق المدينة. يتناول هذا الملف تكريمه، ومطبخه، وأجواءه، وكيفية زيارته."

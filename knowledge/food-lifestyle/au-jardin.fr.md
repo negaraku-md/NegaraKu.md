@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin : cuisine européenne une étoile MICHELIN à George Town, Penang"
 seoTitle: "Au Jardin, George Town, Penang"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un élégant plat gastronomique européen (à titre indicatif)"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Au Jardin est un restaurant européen contemporain une étoile MICHELIN installé dans l'espace artistique Hin Bus Depot, à George Town, Penang. Dirigé par le chef-propriétaire Kim Hock Su, il propose un menu dégustation qui change chaque mois, composé d'une cuisine européenne créative aux touches locales, avec pour plat signature le hay-aged Penang duck."

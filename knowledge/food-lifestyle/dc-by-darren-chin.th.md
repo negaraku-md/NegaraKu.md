@@ -3,6 +3,13 @@ topicId: MY-MICH-0005
 title: "DC. by Darren Chin: ร้านอาหารฝรั่งเศส 1 MICHELIN Star แห่งกัวลาลัมเปอร์"
 seoTitle: "DC. by Darren Chin: 1 MICHELIN Star ใน KL"
 slug: "dc-by-darren-chin"
+hero: "/media/food/dc-by-darren-chin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานไฟน์ไดนิ่งฝรั่งเศส (ภาพตัวอย่าง)"
+heroCredit: "Jay Wennington"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jaywennington"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "DC. by Darren Chin เป็นร้านอาหารไฟน์ไดนิงฝรั่งเศสร่วมสมัยใน Taman Tun Dr Ismail, กัวลาลัมเปอร์ จากเชฟเจ้าของ Darren Chin ร้านครอง 1 MICHELIN Star ใน MICHELIN Guide Kuala Lumpur & Penang ซึ่งรายการของร้านอธิบายการตีความประเพณีฝรั่งเศสที่เป็นเอกลักษณ์พร้อมสำเนียงระดับโลกและมาเลเซีย โปรไฟล์นี้ครอบคลุมการได้รับการยกย่อง อาหาร บรรยากาศสถานที่ และวิธีไปเยือน"

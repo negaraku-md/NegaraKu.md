@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "Beta：クアラルンプールの1つの MICHELIN Star 現代マレーシア料理レストラン"
 seoTitle: "Beta：KL の1つの MICHELIN Star レストラン"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "モダンな盛り付けのテイスティングメニューの一品（イメージ）"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Beta は、クアラルンプールの Jalan Perak にある現代マレーシア料理のファインダイニングレストランです。MICHELIN Guide Kuala Lumpur & Penang で1つの MICHELIN Star を保持しており、その掲載は、現代的な技法と手の込んだ盛り付けで同国の料理を再構想する「Tour of Malaysia」メニューを説明しています。本プロフィールでは、その評価、料理、立地、そして訪れ方を取り上げます。"

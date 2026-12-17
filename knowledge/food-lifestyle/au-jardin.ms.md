@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin: Santapan Eropah Satu Bintang MICHELIN di George Town, Pulau Pinang"
 seoTitle: "Au Jardin, George Town, Pulau Pinang"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan gourmet Eropah yang elegan (contoh)"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Au Jardin ialah restoran kontemporari Eropah satu bintang MICHELIN yang terletak di ruang seni Hin Bus Depot di George Town, Pulau Pinang. Diterajui oleh cef-pemilik Kim Hock Su, ia menyajikan menu rasa yang bertukar setiap bulan dengan hidangan Eropah kreatif bersama sentuhan tempatan, termasuk hidangan istimewa hay-aged Penang duck."

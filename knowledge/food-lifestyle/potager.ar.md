@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager: مطعم فرنسي معاصر في بامبو هيلز، كوالالمبور"
 seoTitle: "Potager، كوالالمبور"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق فرنسي يتصدره الخضار (صورة توضيحية)"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager مطعم فرنسي معاصر يقع في مجمّع حدائق بامبو هيلز في سيغامبوت بكوالالمبور، ويقوده الطاهي ماساشي هوريوتشي (Masashi Horiuchi) المولود في فوكوكا. وهو مُدرَج في دليل ميشلان كوالالمبور وبينانج، ومعروف بالتقنية الفرنسية الكلاسيكية والمكوّنات الفاخرة وقوائم الطعام المحدّدة المكوّنة من أطباق متعددة."

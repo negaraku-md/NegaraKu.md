@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya：クアラルンプールの Bib Gourmand Peranakan レストラン"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "マレーシアのカレー料理（その料理のイメージ）"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ja"

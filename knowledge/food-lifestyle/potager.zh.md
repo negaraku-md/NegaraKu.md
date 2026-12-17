@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager：吉隆坡 Bamboo Hills 的当代法式餐厅"
 seoTitle: "Potager，吉隆坡"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一道以蔬菜为主的法式料理（示意图）"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager 是一家当代法式餐厅，坐落于吉隆坡双溪毛糯（Segambut）的 Bamboo Hills 花园隐地，由福冈出生的主厨 Masashi Horiuchi 掌舵。它获列入《MICHELIN Guide Kuala Lumpur & Penang》，以经典法式技法、顶级食材和多道式套餐闻名。"

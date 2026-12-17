@@ -3,6 +3,13 @@ topicId: MY-MICH-0055
 title: "Bibik's Kitchen: un Bib Gourmand de Penang para la cocina casera peranakan"
 seoTitle: "Bibik's Kitchen, George Town Penang"
 slug: "bibiks-kitchen"
+hero: "/media/food/bibiks-kitchen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un tazón de laksa (representativo de la cocina peranakan)"
+heroCredit: "Amanda Lim"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@mandimelanie"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Bibik's Kitchen es un restaurante peranakan en Jalan Sri Bahari, en George Town, Penang, que posee un Bib Gourmand de la Guía MICHELIN. Construido sobre las recetas familiares nyonya heredadas por su propietario y decorado con motivos peranakan clásicos, es conocido por platos como el jiu hu char y el loh bak, servidos en tres tamaños de ración."

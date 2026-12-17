@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom：吉隆坡的米其林一星泰式高级餐厅"
 seoTitle: "Chim by Chef Noom，吉隆坡"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一道摆盘的泰式料理（代表该菜系的示意图）"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom 是一家位于吉隆坡 Imbi TSLAW Tower 的米其林一星泰式高级餐厅。它是泰国厨师 Thaninthorn 'Noom' Chantrawan 在马来西亚的据点，供应植根于传统的当代泰式品鉴菜单，当中包括一道被称为「200 年历史版本」冬阴功的招牌菜。"

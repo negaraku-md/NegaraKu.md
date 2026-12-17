@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: கோலாலம்பூரில் ஒரு Bib Gourmand Peranakan உணவகம்"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு மலேசிய கறி உணவு (அந்த உணவு வகையின் எடுத்துக்காட்டு)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ta"

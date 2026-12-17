@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: Restoran Peranakan Bib Gourmand di Kuala Lumpur"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan kari Malaysia (contoh masakan tersebut)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "id"

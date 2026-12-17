@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: कुआलालंपुर में मिशलिन एक-सितारा थाई फाइन डाइनिंग"
 seoTitle: "Chim by Chef Noom, कुआलालंपुर"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "सजा हुआ थाई व्यंजन (इस व्यंजन-शैली का प्रतीकात्मक)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom कुआलालंपुर के Imbi में TSLAW Tower में स्थित एक मिशलिन एक-सितारा थाई फाइन-डाइनिंग रेस्तरां है। यह थाई शेफ Thaninthorn 'Noom' Chantrawan का मलेशियाई ठिकाना है, और परंपरा में निहित समकालीन थाई टेस्टिंग मेन्यू परोसता है, जिसमें एक सिग्नेचर व्यंजन शामिल है जिसे tom yum का 200 साल पुराना रूप बताया जाता है।"

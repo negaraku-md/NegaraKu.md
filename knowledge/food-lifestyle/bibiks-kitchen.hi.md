@@ -3,6 +3,13 @@ topicId: MY-MICH-0055
 title: "Bibik's Kitchen: पेरानाकन घरेलू खाने के लिए पेनांग का एक बिब गूरमां"
 seoTitle: "Bibik's Kitchen, जॉर्ज टाउन पेनांग"
 slug: "bibiks-kitchen"
+hero: "/media/food/bibiks-kitchen/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "लक्सा का एक कटोरा (पेरानाकन व्यंजन का प्रतीकात्मक)"
+heroCredit: "Amanda Lim"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@mandimelanie"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Bibik's Kitchen पेनांग के जॉर्ज टाउन में Jalan Sri Bahari पर स्थित एक पेरानाकन रेस्तराँ है, जिसे MICHELIN Guide का Bib Gourmand प्राप्त है। मालिक के विरासत में मिले नन्योन्या पारिवारिक व्यंजनों पर आधारित और क्लासिक पेरानाकन नमूनों से सजा, यह jiu hu char और loh bak जैसे व्यंजनों के लिए जाना जाता है, जो तीन हिस्से-आकारों में परोसे जाते हैं।"

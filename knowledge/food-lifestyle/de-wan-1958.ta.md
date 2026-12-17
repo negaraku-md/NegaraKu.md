@@ -2,6 +2,13 @@
 topicId: MY-MICH-0014
 title: "De. Wan 1958: கோலாலம்பூரில் Chef Wan-இன் Bib Gourmand மலேசிய உணவகம்"
 slug: "de-wan-1958"
+hero: "/media/food/de-wan-1958/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு தட்டு மலேசிய நாசி லெமாக் (அந்த உணவு வகையின் எடுத்துக்காட்டு)"
+heroCredit: "Kevin kevin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@0x00kevin"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ta"

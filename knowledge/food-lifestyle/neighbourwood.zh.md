@@ -3,6 +3,13 @@ topicId: MY-MICH-0043
 title: "Neighbourwood：槟城威省的 Bib Gourmand 欧陆餐桌"
 seoTitle: "Neighbourwood，威省 — Bib Gourmand"
 slug: "neighbourwood"
+hero: "/media/food/neighbourwood/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一道欧式小酒馆菜（代表该菜系的示意图）"
+heroCredit: "Keriliwi"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@keriliwi"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "zh"

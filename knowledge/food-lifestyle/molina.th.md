@@ -3,6 +3,13 @@ topicId: MY-MICH-0004
 title: "Molina: ร้านอาหารสร้างสรรค์ 1 MICHELIN Star แห่งกัวลาลัมเปอร์"
 seoTitle: "Molina: ร้าน 1 MICHELIN Star ใน KL"
 slug: "molina"
+hero: "/media/food/molina/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานแกสโตรโนมีสไตล์โมเดิร์น (ภาพตัวอย่าง)"
+heroCredit: "Maria Klichik"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@switchinglanes"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Molina เป็นร้านอาหารไฟน์ไดนิงเชิงสร้างสรรค์บนชั้น 51 ของ THE FACE Style ในกัวลาลัมเปอร์ ร้านครอง 1 MICHELIN Star ใน MICHELIN Guide Kuala Lumpur & Penang ซึ่งรายการของร้านอธิบายอาหารที่สร้างสรรค์อย่างแยบยลซึ่งผสานอิทธิพลฝรั่งเศส นอร์ดิก และเอเชีย เสิร์ฟพร้อมวิวพาโนรามาของเส้นขอบฟ้าเมือง โปรไฟล์นี้ครอบคลุมการได้รับการยกย่อง อาหาร บรรยากาศสถานที่ และวิธีไปเยือน"

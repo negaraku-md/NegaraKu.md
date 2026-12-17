@@ -3,6 +3,13 @@ topicId: MY-MICH-0001
 title: "Dewakan: கோலாலம்பூரின் இரண்டு MICHELIN Star உணவகம்"
 seoTitle: "Dewakan: KL-ல் இரண்டு MICHELIN Star உணவகம்"
 slug: "dewakan"
+hero: "/media/food/dewakan/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு சுவையுணர் உணவு (நவீன உணவு அனுபவத்தின் எடுத்துக்காட்டு)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Dewakan என்பது கோலாலம்பூரில் Naza Tower-இன் 48ஆவது மாடியில் அமைந்துள்ள ஒரு ஃபைன் டைனிங் உணவகம், செஃப் Darren Teoh தலைமையில் இயங்குகிறது. இது MICHELIN Guide Kuala Lumpur & Penang-இல் இரண்டு MICHELIN Star வைத்துள்ளது——மலேசியாவின் ஒரே இரண்டு-Star உணவகம்——மேலும் நிலைத்தன்மைக்கான MICHELIN Green Star-ஐயும் கொண்டுள்ளது. இந்தச் சுயவிவரம் அதன் அங்கீகாரம், உள்ளூர் பொருட்களை மையமாகக் கொண்ட சமையல், சூழல் மற்றும் எப்படி வருகை தருவது என்பதை உள்ளடக்குகிறது."

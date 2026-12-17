@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin：ペナン・ジョージタウンのミシュラン1つ星ヨーロピアン・レストラン"
 seoTitle: "Au Jardin、ジョージタウン、ペナン"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "エレガントなヨーロッパのグルメ料理（イメージ）"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Au Jardin は、ペナン・ジョージタウンのアートスペース Hin Bus Depot 内にあるミシュラン1つ星のヨーロピアン・コンテンポラリー・レストラン。シェフ兼オーナーの Kim Hock Su が率い、地元の要素を取り入れた創造的なヨーロッパ料理を、毎月替わるテイスティングメニューで提供する。シグネチャーには hay-aged Penang duck がある。"

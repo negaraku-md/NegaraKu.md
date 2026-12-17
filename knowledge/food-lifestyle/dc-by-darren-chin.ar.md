@@ -3,6 +3,13 @@ topicId: MY-MICH-0005
 title: "‏DC. by Darren Chin: مطعم كوالالمبور الفرنسي الحائز على نجمة MICHELIN Star واحدة"
 seoTitle: "‏DC. by Darren Chin: نجمة MICHELIN Star واحدة في KL"
 slug: "dc-by-darren-chin"
+hero: "/media/food/dc-by-darren-chin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "طبق فرنسي من المطبخ الفاخر (صورة توضيحية)"
+heroCredit: "Jay Wennington"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jaywennington"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "‏DC. by Darren Chin مطعم fine dining فرنسي معاصر في Taman Tun Dr Ismail، كوالالمبور، من الشيف المالك Darren Chin. يحوز نجمة MICHELIN Star واحدة في MICHELIN Guide Kuala Lumpur & Penang، حيث يصف إدراجه قراءة فريدة للتقاليد الفرنسية بلمسات عالمية وماليزية. يتناول هذا الملف تكريمه، ومطبخه، وأجواءه، وكيفية زيارته."

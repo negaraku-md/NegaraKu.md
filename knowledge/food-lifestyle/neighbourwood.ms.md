@@ -3,6 +3,13 @@ topicId: MY-MICH-0043
 title: "Neighbourwood: Meja Eropah Bib Gourmand di Tanah Besar Pulau Pinang"
 seoTitle: "Neighbourwood, Seberang Perai — Bib Gourmand"
 slug: "neighbourwood"
+hero: "/media/food/neighbourwood/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan bistro Eropah (contoh masakan tersebut)"
+heroCredit: "Keriliwi"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@keriliwi"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "ms"

@@ -3,6 +3,13 @@ topicId: MY-MICH-0017
 title: "Hai Kah Lang: Taman Cheras-இல் Bib Gourmand கடல் உணவு நூடுல்ஸ்"
 seoTitle: "Hai Kah Lang (Taman Cheras)"
 slug: "hai-kah-lang"
+hero: "/media/food/hai-kah-lang/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஒரு கிண்ணம் கடல் உணவு நூடுல் சூப் (எடுத்துக்காட்டு)"
+heroCredit: "Streets of Food"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@streets_of_food"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "Beta: कुआलालंपुर का एक MICHELIN Star आधुनिक मलेशियाई रेस्तराँ"
 seoTitle: "Beta: KL में एक MICHELIN Star रेस्तराँ"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "आधुनिक तरीके से सजाया गया टेस्टिंग-मेनू व्यंजन (प्रतीकात्मक)"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Beta कुआलालंपुर के Jalan Perak में एक आधुनिक मलेशियाई फाइन डाइनिंग रेस्तराँ है। यह MICHELIN Guide Kuala Lumpur & Penang में एक MICHELIN Star रखता है, जहाँ इसकी लिस्टिंग एक 'Tour of Malaysia' मेन्यू का वर्णन करती है जो देश के व्यंजनों को आधुनिक तकनीकों और विस्तृत प्लेटिंग के साथ पुनर्कल्पित करता है। यह प्रोफ़ाइल इसकी मान्यता, व्यंजन, परिवेश और इसे देखने के तरीके को शामिल करती है।"

@@ -3,6 +3,13 @@ topicId: MY-MICH-0007
 title: "Potager: कुआलालंपुर के बैम्बू हिल्स में समकालीन फ़्रेंच भोजन"
 seoTitle: "Potager, कुआलालंपुर"
 slug: "potager"
+hero: "/media/food/potager/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "सब्ज़ी-प्रधान फ्रेंच व्यंजन (प्रतीकात्मक)"
+heroCredit: "Sebastian Coman Photography"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sebastiancoman"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Potager कुआलालंपुर के सेगम्बुत स्थित बैम्बू हिल्स उद्यान परिक्षेत्र में स्थित एक समकालीन फ़्रेंच रेस्तराँ है, जिसका नेतृत्व फ़ुकुओका में जन्मे शेफ़ Masashi Horiuchi करते हैं। यह MICHELIN Guide Kuala Lumpur & Penang में सूचीबद्ध है और शास्त्रीय फ़्रेंच तकनीक, प्रीमियम सामग्री तथा बहु-कोर्स सेट मेन्यू के लिए जाना जाता है।"

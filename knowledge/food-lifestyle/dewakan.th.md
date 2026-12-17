@@ -3,6 +3,13 @@ topicId: MY-MICH-0001
 title: "Dewakan: ร้านอาหาร 2 MICHELIN Star แห่งกัวลาลัมเปอร์"
 seoTitle: "Dewakan: ร้าน 2 MICHELIN Star ใน KL"
 slug: "dewakan"
+hero: "/media/food/dewakan/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานเดกูสตาซียง (ภาพตัวอย่างของมื้ออาหารสไตล์โมเดิร์น)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Dewakan เป็นร้านอาหารไฟน์ไดนิงบนชั้น 48 ของ Naza Tower ในกัวลาลัมเปอร์ นำโดยเชฟ Darren Teoh ร้านครอง 2 MICHELIN Star ใน MICHELIN Guide Kuala Lumpur & Penang——เป็นร้าน 2-Star แห่งเดียวในมาเลเซีย——และยังได้ MICHELIN Green Star ด้านความยั่งยืน โปรไฟล์นี้ครอบคลุมการได้รับการยกย่อง อาหารที่เน้นวัตถุดิบท้องถิ่น บรรยากาศสถานที่ และวิธีไปเยือน"

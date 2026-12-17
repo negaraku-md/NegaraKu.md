@@ -3,6 +3,13 @@ topicId: MY-MICH-0006
 title: "Terra Dining: கோலாலம்பூரில் ஒரு MICHELIN நட்சத்திர மலேசிய ஃபைன் டைனிங்"
 seoTitle: "Terra Dining, கோலாலம்பூர்"
 slug: "terra-dining"
+hero: "/media/food/terra-dining/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "மலேசிய உயர்தர உணவு (எடுத்துக்காட்டு)"
+heroCredit: "Julien Sarazin"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@sjulien"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Terra Dining என்பது கோலாலம்பூரின் Taman Tun Dr Ismail பகுதியில் உள்ள ஒரு ஃபைன் டைனிங் உணவகம் ஆகும்; இது MICHELIN Guide Kuala Lumpur & Penang 2026 தேர்வில் ஒரு MICHELIN நட்சத்திரம் பெற்றது. சுயமாகக் கற்ற Chef Chong, மலேசிய உள்ளூர் பொருட்களைக் கொண்டு பிரெஞ்சு சாய்வுள்ள 11-படி ருசி மெனுவை உருவாக்குகிறார்; asam laksa சுவையிலான lobster bisque, masak lemak பாணியிலான beurre blanc போன்ற உணவுகள் இதில் அடங்கும்."

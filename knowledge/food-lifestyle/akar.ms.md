@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "Akar: Restoran Malaysia Moden Satu MICHELIN Star di Kuala Lumpur"
 seoTitle: "Akar: Restoran Satu MICHELIN Star di KL"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan fine-dining yang diplating halus (contoh)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Akar ialah sebuah restoran fine dining Malaysia moden di Taman Tun Dr Ismail, Kuala Lumpur. Ia memegang Satu MICHELIN Star dalam MICHELIN Guide Kuala Lumpur & Penang, yang penyenaraiannya menggambarkan sebuah set menu yang mengolah semula resipi Eropah menerusi pengaruh Jepun, Perancis dan Malaysia. Profil ini merangkumi pengiktirafannya, masakannya, latar tempatnya dan cara mengunjunginya."

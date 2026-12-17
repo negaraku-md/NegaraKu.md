@@ -3,6 +3,13 @@ topicId: MY-MICH-0002
 title: "Akar: Nhà hàng Malaysia hiện đại một MICHELIN Star của Kuala Lumpur"
 seoTitle: "Akar: Nhà hàng một MICHELIN Star ở KL"
 slug: "akar"
+hero: "/media/food/akar/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món fine-dining được bày biện tinh tế (hình minh họa)"
+heroCredit: "Delightin Dee"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@delightindee"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Akar là một nhà hàng fine dining Malaysia hiện đại ở Taman Tun Dr Ismail, Kuala Lumpur. Nhà hàng giữ một MICHELIN Star trong MICHELIN Guide Kuala Lumpur & Penang, nơi mục niêm yết mô tả một thực đơn set tái chế biến các công thức châu Âu qua ảnh hưởng Nhật Bản, Pháp và Malaysia. Hồ sơ này bao quát sự ghi nhận, ẩm thực, không gian và cách ghé thăm."

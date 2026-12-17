@@ -3,6 +3,13 @@ topicId: MY-MICH-0003
 title: "Beta: ร้านอาหารมาเลเซียสมัยใหม่ 1 MICHELIN Star แห่งกัวลาลัมเปอร์"
 seoTitle: "Beta: ร้าน 1 MICHELIN Star ใน KL"
 slug: "beta"
+hero: "/media/food/beta/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานเทสติ้งเมนูสไตล์โมเดิร์น (ภาพตัวอย่าง)"
+heroCredit: "Martin Baron"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@elmartinbaron"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Beta เป็นร้านอาหารไฟน์ไดนิงมาเลเซียสมัยใหม่บน Jalan Perak, กัวลาลัมเปอร์ ร้านครอง 1 MICHELIN Star ใน MICHELIN Guide Kuala Lumpur & Penang ซึ่งรายการของร้านอธิบายเมนู 'Tour of Malaysia' ที่จินตนาการอาหารของประเทศขึ้นใหม่ด้วยเทคนิคสมัยใหม่และการจัดจานที่ประณีต โปรไฟล์นี้ครอบคลุมการได้รับการยกย่อง อาหาร บรรยากาศสถานที่ และวิธีไปเยือน"

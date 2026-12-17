@@ -3,6 +3,13 @@ topicId: MY-MICH-0043
 title: "Neighbourwood: Một bàn ăn châu Âu Bib Gourmand trên đất liền Penang"
 seoTitle: "Neighbourwood, Seberang Perai — Bib Gourmand"
 slug: "neighbourwood"
+hero: "/media/food/neighbourwood/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món bistro châu Âu (minh họa cho ẩm thực này)"
+heroCredit: "Keriliwi"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@keriliwi"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "vi"

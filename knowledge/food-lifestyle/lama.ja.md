@@ -3,6 +3,13 @@ topicId: MY-MICH-0033
 title: "Lama：骨董に囲まれた Bib Gourmand のニョニャ厨房"
 seoTitle: "Lama（クアラルンプール）"
 slug: "lama"
+hero: "/media/food/lama/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "マレーシアのカレー料理（ニョニャ料理のイメージ）"
+heroCredit: "8-Low Ural"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@ural_8_low"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Lama はクアラルンプールの MICHELIN Bib Gourmand の Peranakan レストランで、2026年にガイドの Kuala Lumpur と Penang のセレクションに加わりました。父娘のチームが、分け合うための本格的な家庭風ニョニャ料理を、オーナーが厳選した骨董コレクションで満たされた店内で作ります。本稿では、この店が何か、名物料理、空間、訪れ方を紹介します。"

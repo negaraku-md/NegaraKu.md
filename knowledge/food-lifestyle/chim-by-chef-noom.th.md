@@ -3,6 +3,13 @@ topicId: MY-MICH-0008
 title: "Chim by Chef Noom: ร้านอาหารไทยไฟน์ไดนิ่งระดับมิชลินหนึ่งดาวในกัวลาลัมเปอร์"
 seoTitle: "Chim by Chef Noom, กัวลาลัมเปอร์"
 slug: "chim-by-chef-noom"
+hero: "/media/food/chim-by-chef-noom/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "จานอาหารไทยที่จัดจาน (ภาพตัวอย่างของอาหารประเภทนี้)"
+heroCredit: "Nick Karvounis"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@nickkarvounis"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Chim by Chef Noom เป็นร้านอาหารไทยไฟน์ไดนิ่งระดับมิชลินหนึ่งดาวใน TSLAW Tower ย่าน Imbi กัวลาลัมเปอร์ เป็นสาขามาเลเซียของเชฟชาวไทย Thaninthorn 'Noom' Chantrawan และเสิร์ฟเทสติ้งเมนูอาหารไทยร่วมสมัยที่หยั่งรากในขนบดั้งเดิม รวมถึงจานซิกเนเจอร์ที่นำเสนอว่าเป็นต้มยำ (tom yum) ในเวอร์ชันอายุ 200 ปี"

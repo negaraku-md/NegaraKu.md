@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: कुआलालंपुर का एक Bib Gourmand Peranakan रेस्तराँ"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "एक मलेशियाई करी व्यंजन (इस व्यंजन-शैली का प्रतीकात्मक)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "hi"

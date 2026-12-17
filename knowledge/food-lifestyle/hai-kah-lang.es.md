@@ -3,6 +3,13 @@ topicId: MY-MICH-0017
 title: "Hai Kah Lang: fideos de marisco Bib Gourmand en Taman Cheras"
 seoTitle: "Hai Kah Lang (Taman Cheras)"
 slug: "hai-kah-lang"
+hero: "/media/food/hai-kah-lang/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un tazón de sopa de fideos con mariscos (imagen representativa)"
+heroCredit: "Streets of Food"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@streets_of_food"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 

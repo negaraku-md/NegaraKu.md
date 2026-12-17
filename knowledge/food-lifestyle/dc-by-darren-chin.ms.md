@@ -3,6 +3,13 @@ topicId: MY-MICH-0005
 title: "DC. by Darren Chin: Restoran Perancis Satu MICHELIN Star di Kuala Lumpur"
 seoTitle: "DC. by Darren Chin: Satu MICHELIN Star di KL"
 slug: "dc-by-darren-chin"
+hero: "/media/food/dc-by-darren-chin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Hidangan fine-dining Perancis (contoh)"
+heroCredit: "Jay Wennington"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@jaywennington"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "DC. by Darren Chin ialah sebuah restoran fine dining Perancis kontemporari di Taman Tun Dr Ismail, Kuala Lumpur, daripada cef-pemilik Darren Chin. Ia memegang Satu MICHELIN Star dalam MICHELIN Guide Kuala Lumpur & Penang, yang penyenaraiannya menggambarkan olahan unik terhadap tradisi Perancis dengan sentuhan global dan Malaysia. Profil ini merangkumi pengiktirafannya, masakannya, latar tempatnya dan cara mengunjunginya."

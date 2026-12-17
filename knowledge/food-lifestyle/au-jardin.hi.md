@@ -3,6 +3,13 @@ topicId: MY-MICH-0009
 title: "Au Jardin: जॉर्ज टाउन, पेनांग में एक-MICHELIN-स्टार यूरोपीय फ़ाइन डाइनिंग"
 seoTitle: "Au Jardin, जॉर्ज टाउन, पेनांग"
 slug: "au-jardin"
+hero: "/media/food/au-jardin/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "एक सुरुचिपूर्ण यूरोपीय गूरमे व्यंजन (प्रतीकात्मक)"
+heroCredit: "Patrick Browne"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@kiltimagh01"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 summary: "Au Jardin जॉर्ज टाउन, पेनांग के Hin Bus Depot कला-स्थल में स्थित एक-MICHELIN-स्टार यूरोपीय समकालीन रेस्तराँ है। शेफ-मालिक Kim Hock Su के नेतृत्व में यह हर महीने बदलने वाला टेस्टिंग मेनू (tasting menu) परोसता है, जिसमें स्थानीय स्पर्श लिए रचनात्मक यूरोपीय व्यंजन होते हैं; हस्ताक्षर व्यंजनों में hay-aged Penang duck शामिल है।"

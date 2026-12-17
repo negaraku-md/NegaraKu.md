@@ -2,6 +2,13 @@
 topicId: MY-MICH-0015
 title: "Gulainya: Nhà hàng Peranakan đạt Bib Gourmand ở Kuala Lumpur"
 slug: "gulainya"
+hero: "/media/food/gulainya/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Một món cà ri Malaysia (minh họa cho ẩm thực này)"
+heroCredit: "emy"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@emysong_"
 category: "food-lifestyle"
 subcategory: ["michelin-guide"]
 lang: "vi"
