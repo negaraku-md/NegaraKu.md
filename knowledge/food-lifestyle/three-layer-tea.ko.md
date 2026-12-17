@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "Three-Layer Tea: 사라왁의 teh C peng special"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "층을 이룬 아이스 밀크티 (삼층차 예시 이미지)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson : la boisson soja-cincau de Malaisie"
 seoTitle: "Boisson Michael Jackson"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Une boisson à la gelée d'herbe (représentatif du soya cincau)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

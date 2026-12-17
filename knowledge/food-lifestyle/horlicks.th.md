@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: เครื่องดื่มมอลต์ประจำโกปี๊เตี่ยมของมาเลเซีย"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "เครื่องดื่มมอลต์เย็น (ภาพแทนของ Horlicks)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "Teh Tiga Lapis: Teh C Peng Special Khas Sarawak"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Teh susu dingin berlapis (mewakili teh tiga lapis)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

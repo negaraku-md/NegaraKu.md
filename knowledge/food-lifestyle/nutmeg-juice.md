@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "Nutmeg Juice: Penang's Buah Pala Cooler"
 seoTitle: "Nutmeg Juice (Jus Buah Pala)"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A chilled fruit cordial (representative of nutmeg juice)"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

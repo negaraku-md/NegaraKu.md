@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Cuisine orang asli : les traditions alimentaires de cueillette des peuples autochtones de la Malaisie péninsulaire"
 seoTitle: "Cuisine orang asli : alimentation autochtone"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Des aliments de cueillette (représentatif des traditions culinaires Orang Asli)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "La cuisine orang asli (Orang Asli) est la tradition alimentaire de cueillette et de subsistance des peuples autochtones de la Malaisie péninsulaire : les groupes Semang (Negrito), Senoi et Proto-Malay. Ce guide décrit les tubercules sauvages et l'ubi kayu qui ancrent le régime, les fougères et légumes de la jungle cueillis, la cuisson en tube de bambou et au feu ouvert, le poisson de rivière et le gibier de forêt, le miel sauvage et les fruits, ainsi que le savoir écologique traditionnel qui les sous-tend — tout en soulignant combien de tout cela n'est documenté qu'à travers de petites études locales, et comment la déforestation et la perte d'accès à la forêt le remodèlent."

@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "Thé à trois couches : le teh C peng special du Sarawak"
 seoTitle: "Thé à trois couches"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un thé au lait glacé en couches (représentatif du thé à trois couches)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

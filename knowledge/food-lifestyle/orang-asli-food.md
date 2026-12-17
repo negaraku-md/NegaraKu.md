@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Orang Asli Food: The Foraging Foodways of Peninsular Malaysia's Indigenous Peoples"
 seoTitle: "Orang Asli Food: Indigenous Foodways"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Foraged foods (representative of Orang Asli foodways)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 foodType: "cuisine"

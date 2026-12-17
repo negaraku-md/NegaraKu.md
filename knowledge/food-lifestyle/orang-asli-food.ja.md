@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "オラン・アスリの食：マレー半島先住民族の採集食文化"
 seoTitle: "オラン・アスリの食：先住民族の食文化"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "採集した食材（Orang Asli の食文化のイメージ）"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "オラン・アスリ（Orang Asli）の食とは、マレー半島の先住民族——Semang（Negrito）、Senoi、Proto-Malay の諸集団——の採集と自給を軸とした食文化である。本ガイドでは、食を支える野生の塊茎とキャッサバ（ubi kayu）、採集されるシダや森の野菜、竹筒と直火での調理、川魚と森の獲物、野生の蜂蜜と果実、そしてその背後にある伝統的な生態学的知識を紹介する——同時に、その多くが小規模な地域研究を通じてしか記録されていないこと、そして森林破壊と森へのアクセス喪失がそれをどのように作り変えつつあるかにも触れる。"

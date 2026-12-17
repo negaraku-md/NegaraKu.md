@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "شاي الطبقات الثلاث: Teh C Peng Special في Sarawak"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "شاي بالحليب مثلج متعدد الطبقات (صورة تمثيلية لشاي الطبقات الثلاث)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

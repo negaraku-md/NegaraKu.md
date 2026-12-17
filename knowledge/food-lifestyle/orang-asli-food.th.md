@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "อาหารโอรังอัสลี: วิถีอาหารแบบหาของป่าของชนพื้นเมืองคาบสมุทรมาเลเซีย"
 seoTitle: "อาหารโอรังอัสลี: วิถีอาหารชนพื้นเมือง"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "อาหารที่หาจากป่า (ภาพแทนของวัฒนธรรมอาหารชาว Orang Asli)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "อาหารโอรังอัสลี (Orang Asli) คือวิถีอาหารแบบหาของป่าและพึ่งพาตนเองของชนพื้นเมืองคาบสมุทรมาเลเซีย — กลุ่ม Semang (Negrito), Senoi และ Proto-Malay คู่มือนี้อธิบายถึงหัวมันป่าและมันสำปะหลัง (ubi kayu) ที่เป็นแกนของอาหาร เฟิร์นและผักป่าที่เก็บมา การหุงต้มในกระบอกไม้ไผ่และบนไฟเปิด ปลาแม่น้ำและสัตว์ป่าที่ล่ามา น้ำผึ้งป่าและผลไม้ ตลอดจนความรู้ทางนิเวศแบบดั้งเดิมที่อยู่เบื้องหลัง — พร้อมกับชี้ให้เห็นว่ามีมากเพียงใดที่ถูกบันทึกไว้ผ่านงานศึกษาท้องถิ่นขนาดเล็กเท่านั้น และการทำลายป่ากับการสูญเสียการเข้าถึงป่ากำลังปรับเปลี่ยนมันอย่างไร"

@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "ชาสามชั้น: เตห์ซีเป็งสเปเชียลของซาราวัก"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ชานมเย็นแบบสามชั้น (ภาพแทนของชาสามชั้น)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

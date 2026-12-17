@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: மலேசியாவின் மால்ட் கோபிதியாம் பானம்"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ஐஸ் சேர்த்த மால்ட் பானம் (Horlicks-ஐ பிரதிநிதித்துவப்படுத்தும் படம்)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

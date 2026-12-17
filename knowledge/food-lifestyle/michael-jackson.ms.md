@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson: Minuman Soya Cincau Malaysia"
 seoTitle: "Minuman Michael Jackson"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Minuman cincau (mewakili soya cincau)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

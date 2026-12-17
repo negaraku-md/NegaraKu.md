@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: Malaysia's Malted Kopitiam Drink"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "An iced malted drink (representative of Horlicks)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

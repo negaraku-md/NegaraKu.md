@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Makanan Orang Asli: Tradisi Pangan Meramu Masyarakat Pribumi Semenanjung Malaysia"
 seoTitle: "Makanan Orang Asli: Tradisi Pangan Pribumi"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Makanan hasil meramu (mewakili tradisi kuliner Orang Asli)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "Makanan Orang Asli adalah tradisi pangan meramu dan swasembada masyarakat pribumi Semenanjung Malaysia — kelompok Semang (Negrito), Senoi, dan Proto-Malay. Panduan ini menjelaskan umbi liar dan ubi kayu yang menjadi tulang punggung pola makan, paku-pakuan dan sayur hutan yang diramu, memasak dalam buluh dan di atas api terbuka, ikan sungai dan hewan buruan hutan, madu liar dan buah-buahan, serta pengetahuan ekologi tradisional di baliknya — sembari mencatat betapa banyaknya hal yang hanya terdokumentasi melalui kajian lokal kecil, dan bagaimana penggundulan hutan serta hilangnya akses ke hutan sedang membentuk ulang semuanya."

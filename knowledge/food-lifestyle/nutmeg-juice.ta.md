@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "Nutmeg Juice: Penang-இன் Buah Pala குளிர்பானம்"
 seoTitle: "Nutmeg Juice (Jus Buah Pala)"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "குளிர்ந்த பழ பானம் (ஜாதிக்காய் சாற்றைப் பிரதிநிதித்துவப்படுத்தும் படம்)"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

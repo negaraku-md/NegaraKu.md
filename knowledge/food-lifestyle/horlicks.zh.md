@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks：马来西亚的麦芽咖啡店饮品"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一杯冰麦芽饮品（Horlicks 示意图）"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

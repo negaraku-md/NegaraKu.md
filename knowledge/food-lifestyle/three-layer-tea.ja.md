@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "teh C peng special（サラワクの三層茶）"
 seoTitle: "teh C peng special"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "層になったアイスミルクティー（三層茶のイメージ）"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "Jus de muscade : le rafraîchissement au buah pala de Penang"
 seoTitle: "Nutmeg Juice (Jus Buah Pala)"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un sirop de fruits glacé (représentatif du jus de muscade)"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

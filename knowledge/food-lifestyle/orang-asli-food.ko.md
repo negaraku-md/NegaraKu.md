@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "오랑 아슬리 음식: 말레이반도 원주민의 채집 식문화"
 seoTitle: "오랑 아슬리 음식: 원주민 식문화"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "채집한 음식 (Orang Asli 음식 문화 예시 이미지)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "오랑 아슬리(Orang Asli) 음식은 말레이반도 원주민——Semang(Negrito), Senoi, Proto-Malay 집단——의 채집과 자급을 중심으로 한 식문화다. 이 안내서는 식단을 떠받치는 야생 덩이줄기와 카사바(ubi kayu), 채집한 고사리와 정글 채소, 대나무 통과 모닥불 조리, 강 물고기와 숲의 사냥감, 야생 꿀과 과일, 그리고 그 배후의 전통 생태 지식을 설명한다——동시에 그 많은 부분이 작은 지역 연구를 통해서만 기록되어 있다는 점과, 삼림 파괴와 숲 접근권의 상실이 이를 어떻게 다시 빚어내고 있는지도 짚는다."

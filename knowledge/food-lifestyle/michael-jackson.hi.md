@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson: मलेशिया का सोया cincau पेय"
 seoTitle: "Michael Jackson पेय"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "ग्रास-जेली ड्रिंक (soya cincau का प्रतिनिधि चित्र)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

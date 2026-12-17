@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Comida orang asli: las tradiciones alimentarias de recolección de los pueblos indígenas de la Malasia peninsular"
 seoTitle: "Comida orang asli: alimentación indígena"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Alimentos recolectados (imagen representativa de la gastronomía Orang Asli)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "La comida orang asli (Orang Asli) es la tradición alimentaria de recolección y subsistencia de los pueblos indígenas de la Malasia peninsular: los grupos Semang (Negrito), Senoi y Proto-Malay. Esta guía describe los tubérculos silvestres y la ubi kayu que anclan la dieta, los helechos y las verduras de la selva recolectados, la cocción en tubos de bambú y al fuego abierto, el pescado de río y la caza del bosque, la miel silvestre y la fruta, y el conocimiento ecológico tradicional que los sustenta, señalando a la vez cuánto de ello solo está documentado a través de pequeños estudios locales, y cómo la deforestación y la pérdida de acceso al bosque lo están remodelando."

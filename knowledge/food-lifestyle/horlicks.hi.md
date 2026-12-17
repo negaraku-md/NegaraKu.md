@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: मलेशिया का माल्टेड kopitiam पेय"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "आइस्ड माल्टेड ड्रिंक (Horlicks का प्रतिनिधि चित्र)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

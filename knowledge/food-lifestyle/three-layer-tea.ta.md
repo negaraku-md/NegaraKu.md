@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "மூன்று-அடுக்கு தேநீர்: சரவாக்கின் Teh C Peng Special"
 seoTitle: "மூன்று-அடுக்கு தேநீர்"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "அடுக்கு ஐஸ் பால் தேநீர் (மூன்று அடுக்கு தேநீரைப் பிரதிநிதித்துவப்படுத்தும் படம்)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

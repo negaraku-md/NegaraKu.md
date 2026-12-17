@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "Nutmeg Juice: Penang의 buah pala 청량 음료"
 seoTitle: "Nutmeg Juice (Jus Buah Pala)"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "차갑게 식힌 과일 코디얼 (너트메그 주스 예시 이미지)"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

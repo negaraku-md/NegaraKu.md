@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: 말레이시아의 맥아 kopitiam 음료"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "아이스 맥아 음료 (Horlicks 예시 이미지)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

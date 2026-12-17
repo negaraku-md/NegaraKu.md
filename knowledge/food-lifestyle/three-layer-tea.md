@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "Three-Layer Tea: Sarawak's Teh C Peng Special"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "A layered iced milk tea (representative of three-layer tea)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

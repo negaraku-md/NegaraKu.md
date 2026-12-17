@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson: 말레이시아의 두유 cincau 음료"
 seoTitle: "Michael Jackson Drink"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "그래스젤리 음료 (soya cincau 예시 이미지)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

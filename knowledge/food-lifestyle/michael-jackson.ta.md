@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson: மலேசியாவின் சோயா சின்சாவ் பானம்"
 seoTitle: "Michael Jackson பானம்"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "புல்-ஜெல்லி பானம் (soya cincau-ஐ பிரதிநிதித்துவப்படுத்தும் படம்)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

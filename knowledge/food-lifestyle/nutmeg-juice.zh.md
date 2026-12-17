@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "肉豆蔻汁：槟城的 Buah Pala 凉饮"
 seoTitle: "肉豆蔻汁（Jus Buah Pala）"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一杯冰镇果汁饮品（肉豆蔻汁示意图）"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

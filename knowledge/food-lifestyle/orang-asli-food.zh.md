@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Orang Asli 的食物：马来半岛原住民的采集觅食饮食方式"
 seoTitle: "Orang Asli 食物：原住民饮食方式"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "采集而来的食物（Orang Asli 饮食传统示意图）"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "Orang Asli（原住民）的食物，是马来半岛原住民——Semang（Negrito）、Senoi 与 Melayu-Proto（原始马来）各群体——采集与自给的饮食方式。本指南介绍支撑其饮食的野生块茎与木薯、采集而来的蕨类与丛林野菜、竹筒与明火烹煮、河鱼与林中猎物、野蜜与野果，以及背后的传统生态知识——同时说明其中有多少仅通过小型的地方研究得以记录，以及森林砍伐与林地使用权的丧失如何正在重塑它。"

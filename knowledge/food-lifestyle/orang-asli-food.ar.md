@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "طعام Orang Asli: أساليب الطعام القائمة على الالتقاط لدى الشعوب الأصلية في شبه جزيرة الملايو"
 seoTitle: "طعام Orang Asli: أساليب طعام الشعوب الأصلية"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "أطعمة مجموعة من الطبيعة (صورة تمثيلية لتقاليد طعام الأورانغ أسلي)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "طعام Orang Asli هو أسلوب الطعام القائم على الالتقاط والاكتفاء الذاتي لدى الشعوب الأصلية في شبه جزيرة الملايو — مجموعات Semang (Negrito) وSenoi وProto-Malay. يصف هذا الدليل الدرنات البرية وubi kayu التي تشكل أساس النظام الغذائي، والسرخسيات وخضروات الغابة الملتقطة، والطهي في أنابيب الخيزران وعلى النار المكشوفة، وسمك النهر وطرائد الغابة، والعسل البري والفاكهة، والمعرفة البيئية التقليدية الكامنة وراءها — مع الإشارة إلى مقدار ما لم يُوثَّق منها إلا عبر دراسات محلية صغيرة، وكيف تعيد إزالة الغابات وفقدان سبل الوصول إلى الغابة تشكيلها."

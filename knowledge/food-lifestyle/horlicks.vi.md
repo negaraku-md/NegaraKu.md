@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: Thức uống mạch nha kopitiam của Malaysia"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Thức uống mạch nha đá (đại diện cho Horlicks)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

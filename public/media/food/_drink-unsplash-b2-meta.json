@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "horlicks",
+    "heroKind": "representative",
+    "heroAlt": "An iced malted drink (representative of Horlicks)",
+    "heroCredit": "Theo Crazzolara",
+    "heroLicense": "Unsplash License",
+    "heroSource": "https://unsplash.com/@theocrazzolara",
+    "photoId": "BpcTCHoruSo",
+    "query": "iced malted chocolate drink",
+    "idx": 0,
+    "candidates": [
+      "BpcTCHoruSo",
+      "DY8QdRIbpsg",
+      "e0cEh3LURnI",
+      "1CkmvxenYb8",
+      "akZt04QlwFA",
+      "X3VbbKNDMSo",
+      "M5LdF3W_PSc",
+      "tRWER5AzPMI",
+      "UL40SaWXblk",
+      "SO6Hk8E6FsU"
+    ]
+  },
+  {
+    "slug": "michael-jackson",
+    "heroKind": "representative",
+    "heroAlt": "A grass-jelly drink (representative of soya cincau)",
+    "heroCredit": "Kelvin Zyteng",
+    "heroLicense": "Unsplash License",
+    "heroSource": "https://unsplash.com/@zyteng",
+    "photoId": "n08EW9oGy_0",
+    "query": "grass jelly drink",
+    "idx": 0,
+    "candidates": [
+      "n08EW9oGy_0"
+    ]
+  },
+  {
+    "slug": "nutmeg-juice",
+    "heroKind": "representative",
+    "heroAlt": "A chilled fruit cordial (representative of nutmeg juice)",
+    "heroCredit": "sangsang pic",
+    "heroLicense": "Unsplash License",
+    "heroSource": "https://unsplash.com/@adam24lsk",
+    "photoId": "B90fwNS83IM",
+    "query": "iced fruit cordial glass",
+    "idx": 0,
+    "candidates": [
+      "B90fwNS83IM",
+      "vN1YusQcUJ4",
+      "O-yvgclSKM8",
+      "Mn1fuBtCmwc",
+      "TQ662DXVTzc",
+      "oMNWwgTfMjk",
+      "IrGUbFWxhdQ",
+      "yyPUFTVcT5E",
+      "lFEjSxss1xQ",
+      "oNXMhtKKFec"
+    ]
+  },
+  {
+    "slug": "orang-asli-food",
+    "heroKind": "representative",
+    "heroAlt": "Foraged foods (representative of Orang Asli foodways)",
+    "heroCredit": "Christina Rumpf",
+    "heroLicense": "Unsplash License",
+    "heroSource": "https://unsplash.com/@rumpf",
+    "photoId": "gUU4MF87Ipw",
+    "query": "foraged jungle vegetables cooked",
+    "idx": 0,
+    "candidates": [
+      "gUU4MF87Ipw",
+      "QXzUcPen7QM",
+      "EmjaMLVsCII",
+      "yrQDL3rSbWI",
+      "VbgrUhbRheY",
+      "ysS5FZLsWSQ",
+      "9-nzzhnSBrs",
+      "oIVuzStR_08",
+      "8JxhDG4JmsI",
+      "-g85dDSV1qU"
+    ]
+  },
+  {
+    "slug": "three-layer-tea",
+    "heroKind": "representative",
+    "heroAlt": "A layered iced milk tea (representative of three-layer tea)",
+    "heroCredit": "Aneta Voborilova",
+    "heroLicense": "Unsplash License",
+    "heroSource": "https://unsplash.com/@anetvob",
+    "photoId": "AM5WbYLL3E4",
+    "query": "iced milk tea glass layered",
+    "idx": 0,
+    "candidates": [
+      "AM5WbYLL3E4",
+      "Q1ImlWMxOIM",
+      "hVdjWnnSfoc",
+      "qJlGIllS0Zg",
+      "DY8QdRIbpsg",
+      "z0FNUvpunYs",
+      "7ZkoxdZLrog",
+      "JLUVlfyM2mQ",
+      "TlFf1kJm_zU",
+      "Slk2nxUsq3A"
+    ]
+  }
+]

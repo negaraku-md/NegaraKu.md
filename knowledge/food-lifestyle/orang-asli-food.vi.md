@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Ẩm thực Orang Asli: Lối ăn hái lượm của các dân tộc bản địa Bán đảo Mã Lai"
 seoTitle: "Ẩm thực Orang Asli: Lối ăn bản địa"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Thực phẩm hái lượm (đại diện cho ẩm thực của người Orang Asli)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "Ẩm thực Orang Asli là lối ăn hái lượm và tự cung tự cấp của các dân tộc bản địa Bán đảo Mã Lai — các nhóm Semang (Negrito), Senoi và Proto-Malay. Hướng dẫn này mô tả các loại củ hoang và khoai mì (ubi kayu) làm nền tảng của khẩu phần, các loại dương xỉ và rau rừng hái lượm, cách nấu trong ống tre và trên lửa trần, cá sông và thú rừng, mật ong hoang và trái cây, cùng tri thức sinh thái truyền thống đằng sau nó — đồng thời lưu ý rằng phần lớn trong đó chỉ được ghi chép qua các nghiên cứu địa phương nhỏ, và nạn phá rừng cùng việc mất quyền tiếp cận rừng đang định hình lại nó ra sao."

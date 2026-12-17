@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "Jus Buah Pala: Penyejuk Buah Pala Pulau Pinang"
 seoTitle: "Nutmeg Juice (Jus Buah Pala)"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Kordial buah sejuk (mewakili jus buah pala)"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

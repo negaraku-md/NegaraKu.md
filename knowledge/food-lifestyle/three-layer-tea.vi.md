@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "Trà ba lớp: Món teh C peng special của Sarawak"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Trà sữa đá phân lớp (đại diện cho trà ba tầng)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

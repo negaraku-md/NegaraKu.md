@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson：马来西亚的豆奶仙草饮品"
 seoTitle: "Michael Jackson Drink"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "一杯仙草饮品（soya cincau 示意图）"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson：マレーシアの soya cincau ドリンク"
 seoTitle: "Michael Jackson（soya cincau）"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "グラスゼリードリンク（soya cincau のイメージ）"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

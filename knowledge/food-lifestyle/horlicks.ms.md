@@ -3,6 +3,13 @@ topicId: MY-FDL-0104
 title: "Horlicks: Minuman Malt Kopitiam Malaysia"
 seoTitle: "Horlicks"
 slug: "horlicks"
+hero: "/media/food/horlicks/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Minuman malt beraiskan (mewakili Horlicks)"
+heroCredit: "Theo Crazzolara"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@theocrazzolara"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "Té de tres capas: el teh C peng special de Sarawak"
 seoTitle: "Té de tres capas"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Un té con leche helado en capas (imagen representativa del té de tres capas)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

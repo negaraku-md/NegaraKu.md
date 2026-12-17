@@ -10,8 +10,8 @@
 // (hero* fields are not translated-content fields), so no translate:stamp needed.
 import fs from 'node:fs';
 
-const META = 'public/media/food/_restaurant-unsplash-b2-meta.json';
 const TRANS = process.argv[2]; // path to heroalt-translations.json
+const META = process.argv[3] || 'public/media/food/_restaurant-unsplash-b2-meta.json'; // meta file (restaurant default; pass drink meta for that batch)
 if (!TRANS || !fs.existsSync(TRANS)) { console.error('usage: node inject-restaurant-unsplash-heroes.mjs <translations.json>'); process.exit(1); }
 const meta = JSON.parse(fs.readFileSync(META, 'utf8'));
 const trans = JSON.parse(fs.readFileSync(TRANS, 'utf8'));

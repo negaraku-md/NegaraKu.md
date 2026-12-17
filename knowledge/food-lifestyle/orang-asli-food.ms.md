@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Makanan Orang Asli: Budaya Pemakanan Meramu Masyarakat Peribumi Semenanjung Malaysia"
 seoTitle: "Makanan Orang Asli: Budaya Pemakanan Peribumi"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "Makanan hasil pungutan hutan (mewakili tradisi makanan Orang Asli)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "Makanan Orang Asli ialah budaya pemakanan meramu dan sara diri masyarakat peribumi Semenanjung Malaysia — kumpulan Semang (Negrito), Senoi dan Melayu-Proto. Panduan ini menerangkan ubi liar dan ubi kayu yang menjadi tunjang diet, paku-pakis dan sayur hutan yang diramu, memasak dalam buluh dan di atas api terbuka, ikan sungai dan haiwan buruan hutan, madu liar dan buah-buahan, serta pengetahuan ekologi tradisional di sebaliknya — sambil menyatakan betapa banyaknya perkara ini hanya terdokumentasi melalui kajian tempatan yang kecil, dan bagaimana penyahhutanan serta kehilangan akses kepada hutan sedang membentuk semula ia."

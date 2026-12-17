@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson: مشروب الصويا وهلام العشب في ماليزيا"
 seoTitle: "Michael Jackson Drink"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "مشروب هلام العشب (صورة تمثيلية لمشروب soya cincau)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

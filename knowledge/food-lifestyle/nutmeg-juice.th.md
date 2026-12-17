@@ -3,6 +3,13 @@ topicId: MY-FDL-0094
 title: "Nutmeg Juice: น้ำลูกจันทน์เทศคลายร้อนของปีนัง"
 seoTitle: "Nutmeg Juice (Jus Buah Pala)"
 slug: "nutmeg-juice"
+hero: "/media/food/nutmeg-juice/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "น้ำผลไม้เย็น (ภาพแทนของน้ำลูกจันทน์เทศ)"
+heroCredit: "sangsang pic"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@adam24lsk"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

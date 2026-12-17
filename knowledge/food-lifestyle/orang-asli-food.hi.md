@@ -3,6 +3,13 @@ topicId: MY-FDL-0081
 title: "Orang Asli भोजन: प्रायद्वीपीय मलेशिया के आदिवासी लोगों की चारा-संग्रह आहार-परंपराएँ"
 seoTitle: "Orang Asli भोजन: आदिवासी आहार-परंपराएँ"
 slug: "orang-asli-food"
+hero: "/media/food/orang-asli-food/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "संग्रहित वन खाद्य पदार्थ (Orang Asli की खान-पान परंपरा का प्रतिनिधि चित्र)"
+heroCredit: "Christina Rumpf"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@rumpf"
 category: "food-lifestyle"
 subcategory: ["cuisines"]
 summary: "Orang Asli भोजन प्रायद्वीपीय मलेशिया के आदिवासी लोगों — Semang (Negrito), Senoi और Proto-Malay समूहों — की चारा-संग्रह और निर्वाह-आधारित आहार-परंपरा है। यह मार्गदर्शिका आहार का आधार बनने वाले जंगली कंद और ubi kayu, संग्रहित फ़र्न और जंगल की सब्ज़ियाँ, बाँस की नली और खुली आग पर पकाना, नदी की मछली और जंगल का शिकार, जंगली शहद और फल, तथा इनके पीछे के पारंपरिक पारिस्थितिक ज्ञान का वर्णन करती है — साथ ही यह भी बताती है कि इसका कितना हिस्सा केवल छोटे स्थानीय अध्ययनों के माध्यम से ही प्रलेखित है, और वनों की कटाई तथा जंगल तक पहुँच के खोने से यह कैसे फिर से आकार ले रहा है।"

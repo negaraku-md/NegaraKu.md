@@ -3,6 +3,13 @@ topicId: MY-FDL-0105
 title: "तीन-परत वाली चाय: Sarawak की teh C peng special"
 seoTitle: "Three-Layer Tea"
 slug: "three-layer-tea"
+hero: "/media/food/three-layer-tea/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "परतदार आइस्ड मिल्क टी (तीन-परत चाय का प्रतिनिधि चित्र)"
+heroCredit: "Aneta Voborilova"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@anetvob"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]

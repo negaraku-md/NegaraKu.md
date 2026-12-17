@@ -3,6 +3,13 @@ topicId: MY-FDL-0100
 title: "Michael Jackson: เครื่องดื่มนมถั่วเหลืองจินเจาของมาเลเซีย"
 seoTitle: "Michael Jackson Drink"
 slug: "michael-jackson"
+hero: "/media/food/michael-jackson/hero.webp"
+heroKind: "representative"
+heroOrigin: "third-party"
+heroAlt: "เครื่องดื่มเฉาก๊วย (ภาพแทนของ soya cincau)"
+heroCredit: "Kelvin Zyteng"
+heroLicense: "Unsplash License"
+heroSource: "https://unsplash.com/@zyteng"
 foodType: "drink"
 category: "food-lifestyle"
 subcategory: ["drinks"]
