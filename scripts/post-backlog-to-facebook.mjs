@@ -65,9 +65,10 @@ const langAllowed = (lang) => ONLY_LANGS.length === 0 || ONLY_LANGS.includes(lan
 const DAILY_TICKS = 3;
 // Where the article link goes: 'caption' (a visible, tappable link on line 2 —
 // works with just pages_manage_posts, best for clicks) or 'comment' (link in the
-// first comment for maximum reach — needs pages_manage_engagement at Advanced
-// Access, i.e. App Review). Default caption; flip with FB_LINK_MODE=comment once
-// commenting is approved.
+// first comment for maximum reach — needs pages_manage_engagement on the token AND
+// the MODERATE task on each Page; both confirmed present for our own Business-owned
+// Pages via the system-user token, so NO App Review — see check-fb-token-scopes.mjs).
+// Default caption here; the workflow sets FB_LINK_MODE=comment for live runs.
 const LINK_MODE = process.env.FB_LINK_MODE === 'comment' ? 'comment' : 'caption';
 
 // A comment-prompt question per pillar × language — invites a reply, and

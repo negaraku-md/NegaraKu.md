@@ -77,7 +77,26 @@ async function main() {
   const extras = scopeInfo.scopes.filter((s) => !(s in WANT));
   if (extras.length) console.log(`  (also granted: ${extras.join(', ')})`);
 
-  // 2) Read-only live proof on one owned Page ------------------------------
+  // 2) Page-level tasks — MODERATE is REQUIRED to post a comment -----------
+  // The scope is necessary but not sufficient: creating a comment also needs the
+  // MODERATE task on each Page (posting only needs CREATE_CONTENT, which is why
+  // posts work but comments #200). One /me/accounts call lists every Page + tasks.
+  console.log('\nPage-level tasks for the system user (MODERATE = can post comments):');
+  let pagesChecked = 0, pagesModerate = 0;
+  const knownIds = new Set(Object.values(PAGES).filter(Boolean));
+  try {
+    const acc = await j(`${GRAPH}/me/accounts?fields=id,name,tasks&limit=100&access_token=${encodeURIComponent(TOKEN)}`, '/me/accounts');
+    const list = (acc.data || []).filter((p) => knownIds.has(p.id)); // poster's Pages only
+    for (const pg of list) {
+      const tasks = pg.tasks || [];
+      const ok = tasks.includes('MODERATE');
+      pagesChecked++; if (ok) pagesModerate++;
+      console.log(`  ${ok ? '✅' : '❌'} ${(pg.name || pg.id).padEnd(28)} MODERATE${ok ? '' : `  (has: ${tasks.join(',') || 'none'})`}`);
+    }
+    if (!list.length) console.log('  ℹ️  /me/accounts returned none of the configured Pages (token may be scoped to specific Pages).');
+  } catch (e) { console.log(`  ⚠️  could not read page tasks — ${e.message}`); }
+
+  // 3) Read-only live proof on one owned Page ------------------------------
   const pageId = PAGES[argPage];
   console.log(`\nProbing Page "${argPage}" (${pageId}) — read-only:`);
   if (!pageId) { console.log('  (no Page id for that language)'); }
@@ -98,15 +117,24 @@ async function main() {
     } catch (e) { console.log(`  ❌ ${e.message}`); }
   }
 
-  // 3) Verdict -------------------------------------------------------------
+  // 4) Verdict -------------------------------------------------------------
+  const hasScope = have.has('pages_manage_engagement');
+  const allModerate = pagesChecked > 0 && pagesModerate === pagesChecked;
   console.log('\n──────── VERDICT ────────');
-  if (have.has('pages_manage_engagement')) {
-    console.log('✅ pages_manage_engagement IS on the token. On your own Business-owned Pages this');
-    console.log('   works at Standard Access — first-comment mode needs NO App Review. Skip the review.');
+  if (!hasScope) {
+    console.log('❌ pages_manage_engagement is NOT on the token. Re-mint the System-User token in');
+    console.log('   Business Settings WITH pages_manage_engagement ticked, then re-run. (No App Review.)');
+  } else if (allModerate) {
+    console.log('✅ READY: scope is present AND every configured Page has MODERATE. First-comment mode');
+    console.log('   works on your own Pages with NO App Review — safe to flip FB_LINK_MODE=comment.');
+  } else if (pagesChecked === 0) {
+    console.log('✅ scope present. Could not read Page tasks here — but on owned Pages at Standard');
+    console.log('   Access first-comment needs no App Review. Confirm each Page grants the system user');
+    console.log('   the MODERATE task (Business Settings → Pages → assign → Moderate), then flip.');
   } else {
-    console.log('❌ pages_manage_engagement is NOT on the token yet. Re-mint the System-User token in');
-    console.log('   Business Settings WITH pages_manage_engagement selected, then re-run this check.');
-    console.log('   (Granting a scope to a system user for OWNED Pages does not require App Review.)');
+    console.log(`⚠️  scope present, but only ${pagesModerate}/${pagesChecked} Pages have MODERATE. For each ❌ Page:`);
+    console.log('   Business Settings → Accounts → Pages → that Page → the "NegaraKu Poster" system user');
+    console.log('   → enable the MODERATE / full-control task. No App Review needed. Then re-run + flip.');
   }
 }
 main().catch((e) => { console.error(e); process.exit(1); });
