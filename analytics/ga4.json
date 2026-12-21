@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:08:00.138Z",
+  "updatedAt": "2026-12-21T13:23:25.080Z",
   "property": "properties/559513299",
   "byMonth": {
     "2026-10": {
@@ -13,117 +13,121 @@
       "views": 4247
     },
     "2026-12": {
-      "users": 1366,
-      "sessions": 1783,
-      "views": 2301
+      "users": 1574,
+      "sessions": 2056,
+      "views": 2708
     }
   },
   "latest": {
     "window": {
-      "start": "2026-09-18",
-      "end": "2026-12-16"
+      "start": "2026-09-22",
+      "end": "2026-12-20"
     },
     "totals": {
-      "users": 4002,
-      "sessions": 5449,
-      "views": 7624,
+      "users": 4209,
+      "sessions": 5726,
+      "views": 8031,
       "avgEngagementSec": 155,
       "engagementRate": 47.5
     },
     "byChannel": [
       [
         "Organic Search",
-        4177
+        4387
       ],
       [
         "Direct",
-        772
+        801
       ],
       [
         "Organic Social",
-        392
+        415
       ],
       [
         "AI Assistant",
-        116
+        119
       ],
       [
         "Referral",
-        35
+        41
       ],
       [
         "Unassigned",
-        17
+        15
       ]
     ],
     "byCountry": [
       [
         "Malaysia",
-        1924
+        2008
       ],
       [
         "United States",
-        324
+        339
       ],
       [
         "Indonesia",
-        216
+        227
       ],
       [
         "Thailand",
-        216
+        226
       ],
       [
         "Singapore",
-        196
+        210
       ],
       [
         "Japan",
-        190
+        204
       ],
       [
         "China",
-        111
+        125
       ],
       [
         "Vietnam",
-        67
+        70
       ],
       [
         "Sweden",
-        62
+        66
       ],
       [
         "France",
-        54
-      ],
-      [
-        "Taiwan",
-        51
+        64
       ],
       [
         "Ireland",
-        49
+        56
+      ],
+      [
+        "Taiwan",
+        53
       ]
     ],
     "byDevice": [
       [
         "mobile",
-        3173
+        3305
       ],
       [
         "desktop",
-        2259
+        2366
       ],
       [
         "tablet",
         45
+      ],
+      [
+        "smart tv",
+        1
       ]
     ],
     "topPages": [
       [
         "/en/",
-        212
+        216
       ],
       [
         "/zh/taxation/excise-duty/",
@@ -131,23 +135,23 @@
       ],
       [
         "/",
-        76
-      ],
-      [
-        "/en/settling-in/immigration-overstay-and-blacklist/",
-        58
+        77
       ],
       [
         "/en/search/",
-        57
+        65
+      ],
+      [
+        "/en/settling-in/immigration-overstay-and-blacklist/",
+        59
       ],
       [
         "/zh/",
-        56
+        57
       ],
       [
         "/en/public-safety/how-to-report-a-crime-malaysia/",
-        53
+        54
       ],
       [
         "/en/doing-business/",
@@ -159,23 +163,23 @@
       ],
       [
         "/zh/search/",
-        37
+        38
       ],
       [
         "/en/public-safety/how-to-report-a-scam-malaysia/",
         36
       ],
       [
-        "/th/arts-culture/jawi-script/",
-        31
+        "/th/settling-in/immigration-overstay-and-blacklist/",
+        33
       ],
       [
         "/en/taxation/sst-rate-table/",
-        29
+        31
       ],
       [
-        "/th/settling-in/immigration-overstay-and-blacklist/",
-        29
+        "/th/arts-culture/jawi-script/",
+        31
       ],
       [
         "/zh/public-safety/how-to-report-a-scam-malaysia/",
