@@ -397,14 +397,42 @@ async function main() {
   // hash below, so the next run WITH fonts present re-renders (and repairs) them.
   const probeMissingFonts = async () => {
     const PROBE = { zh: '测试文字', ja: 'テスト文字', ko: '테스트문자', ta: 'சோதனை', th: 'ทดสอบ', ar: 'اختبار', hi: 'परीक्षण' };
-    const FONT = { zh: "'Noto Sans CJK SC'", ja: "'Noto Sans CJK JP'", ko: "'Noto Sans CJK KR'", ta: "'Noto Sans Tamil'", th: "'Noto Sans Thai'", ar: "'Noto Naskh Arabic'", hi: "'Noto Sans Devanagari'" };
-    const render = (text, family) => sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="480" height="140"><rect width="100%" height="100%" fill="#000"/><text x="12" y="96" font-family="${family}" font-size="72" fill="#fff">${text}</text></svg>`)).png().toBuffer();
+    // Family names as fontconfig knows them (no quotes — passed straight to fc-match).
+    const FAMILY = { zh: 'Noto Sans CJK SC', ja: 'Noto Sans CJK JP', ko: 'Noto Sans CJK KR', ta: 'Noto Sans Tamil', th: 'Noto Sans Thai', ar: 'Noto Naskh Arabic', hi: 'Noto Sans Devanagari' };
     const missing = new Set();
-    for (const [lang, text] of Object.entries(PROBE)) {
-      try {
-        const [withFont, latin] = await Promise.all([render(text, FONT[lang] + ', sans-serif'), render(text, 'sans-serif')]);
-        if (withFont.length <= latin.length * 1.05) missing.add(lang); // script font ≈ Latin boxes → not resolving
-      } catch { missing.add(lang); }
+
+    // PRIMARY probe: fc-match. Ask fontconfig which family a request for the named
+    // family actually resolves to. If the font is installed it resolves to ITSELF;
+    // if not, fontconfig substitutes a different family (e.g. DejaVu Sans). This is
+    // deterministic and — unlike a byte-size render diff — immune to the trap that
+    // sank the old heuristic: once fonts-noto-cjk is installed, even generic
+    // `sans-serif` falls back to Noto Sans CJK, so a "script-font vs sans-serif"
+    // size comparison reads EQUAL and falsely flags CJK as missing (it isn't).
+    let fcOk = false;
+    try {
+      const { execFileSync } = await import('node:child_process');
+      for (const [lang, family] of Object.entries(FAMILY)) {
+        const got = execFileSync('fc-match', ['--format=%{family}', family], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+        if (!got.toLowerCase().includes(family.toLowerCase())) missing.add(lang);
+      }
+      fcOk = true;
+    } catch {
+      missing.clear(); // fc-match unavailable (e.g. Windows dev) — fall through to the render heuristic
+    }
+
+    // FALLBACK probe (no fontconfig CLI): render the script with its font vs a
+    // Latin-only baseline and compare byte size. Less reliable on systems whose
+    // generic sans-serif already covers the script, but fine for dev where cards
+    // aren't deployed anyway.
+    if (!fcOk) {
+      const FONT = Object.fromEntries(Object.entries(FAMILY).map(([k, v]) => [k, `'${v}'`]));
+      const render = (text, family) => sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="480" height="140"><rect width="100%" height="100%" fill="#000"/><text x="12" y="96" font-family="${family}" font-size="72" fill="#fff">${text}</text></svg>`)).png().toBuffer();
+      for (const [lang, text] of Object.entries(PROBE)) {
+        try {
+          const [withFont, latin] = await Promise.all([render(text, FONT[lang] + ', sans-serif'), render(text, 'sans-serif')]);
+          if (withFont.length <= latin.length * 1.05) missing.add(lang); // script font ≈ Latin boxes → not resolving
+        } catch { missing.add(lang); }
+      }
     }
     if (missing.size) {
       const inCI = process.env.CI === 'true' || process.env.GITHUB_ACTIONS === 'true';
