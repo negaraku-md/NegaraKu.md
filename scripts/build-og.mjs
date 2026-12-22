@@ -202,7 +202,15 @@ function articleSvg(a) {
   // back fine). All four share the full CJK+Hangul+Kana glyph set, so whichever
   // variant actually resolves renders the text — no more per-script tofu.
   const SCRIPT_FONT = { zh: "'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK JP', 'Noto Sans CJK KR'", ja: "'Noto Sans CJK JP', 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK KR'", ko: "'Noto Sans CJK KR', 'Noto Sans CJK JP', 'Noto Sans CJK SC', 'Noto Sans CJK TC'", ta: "'Noto Sans Tamil'", th: "'Noto Sans Thai'", ar: "'Noto Naskh Arabic'", hi: "'Noto Sans Devanagari'" };
+  // Lead EVERY text element's stack with the article's own script font — not just the
+  // summary. The title, breadcrumb and chips previously used the bare TITLE_FONT/
+  // BODY_FONT (Montserrat/Lato-led) and relied on fontconfig to FALL BACK to Noto CJK/
+  // Tamil/Thai/etc.; that fallback is UNRELIABLE under librsvg on CI (the same flakiness
+  // that boxed the summary), so a non-Latin TITLE could ship as tofu (□□□) with only the
+  // Latin run — e.g. a bare "PBT" inside a Chinese headline — rendering. Prefixing the
+  // explicit script font makes all of them deterministic: one font covers the glyphs.
   const bodyFont = (SCRIPT_FONT[lang] ? SCRIPT_FONT[lang] + ', ' : '') + BODY_FONT;
+  const titleFont = (SCRIPT_FONT[lang] ? SCRIPT_FONT[lang] + ', ' : '') + TITLE_FONT;
   const pillarId = CAT_PILLAR[a.category];
   // Breadcrumb: pillar / category / subcategory — localized from the real taxonomy.
   const crumb = [
@@ -239,10 +247,10 @@ function articleSvg(a) {
   const chips = [];
   if (RTL) {
     let cx = 1124;
-    for (const d of chipDefs) { const w = 22 + textWidth(d[0], CHIP_FONT); cx -= w; chips.push(chip(cx, 151, ...d).svg); cx -= 11; }
+    for (const d of chipDefs) { const w = 22 + textWidth(d[0], CHIP_FONT); cx -= w; chips.push(chip(cx, 151, ...d, bodyFont).svg); cx -= 11; }
   } else {
     let cx = 76;
-    for (const d of chipDefs) { const k = chip(cx, 151, ...d); chips.push(k.svg); cx += k.w + 11; }
+    for (const d of chipDefs) { const k = chip(cx, 151, ...d, bodyFont); chips.push(k.svg); cx += k.w + 11; }
   }
 
   // Title + summary. NOTE: the summary is normal weight (400). Older builds that
@@ -265,9 +273,9 @@ function articleSvg(a) {
   <rect width="1200" height="630" fill="url(#glow)"/>
   <rect x="0" y="0" width="1200" height="8" fill="#FFC000"/>
   ${bloom(RTL ? 185 : 1015, 430, 360, 0.06)}
-  <text x="${EDGE}" y="108" text-anchor="${ANCHOR}" font-family="${BODY_FONT}" font-size="24" font-weight="600" fill="#FFC000">${esc(crumb)}</text>
+  <text x="${EDGE}" y="108" text-anchor="${ANCHOR}" font-family="${bodyFont}" font-size="24" font-weight="600" fill="#FFC000">${esc(crumb)}</text>
   ${chips.join('\n  ')}
-  <text x="${EDGE}" y="${tStart}" text-anchor="${ANCHOR}" font-family="${TITLE_FONT}" font-size="${cjkTitle ? 52 : 50}" font-weight="800" fill="#F4F4F8">${tSpans}</text>
+  <text x="${EDGE}" y="${tStart}" text-anchor="${ANCHOR}" font-family="${titleFont}" font-size="${cjkTitle ? 52 : 50}" font-weight="800" fill="#F4F4F8">${tSpans}</text>
   <text x="${EDGE}" y="${sStart}" text-anchor="${ANCHOR}" font-family="${bodyFont}" font-size="25" font-weight="400" fill="#9A9AB8">${sSpans}</text>
   ${brandLockup(RX, 14, '#F4F4F8', 24)}
 </svg>`;

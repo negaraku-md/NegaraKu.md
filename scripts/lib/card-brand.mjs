@@ -83,12 +83,16 @@ export const lockup = (cx, topY, tagline, badgeSize = 84) =>
 
 // Rounded status/trust chip — the OG chip, verbatim. Returns { w, svg }.
 export const CHIP_FONT = 19;
-export function chip(x, y, text, fg, stroke, bg) {
+// `font` defaults to the Latin-led BODY_FONT; callers rendering non-Latin scripts
+// pass a script-led stack (SCRIPT_FONT[lang] + BODY_FONT) so the chip text resolves
+// DETERMINISTICALLY instead of relying on fontconfig's flaky fallback (same fix as
+// the OG summary/title) — otherwise a CJK/Tamil/Thai/etc. chip can render as tofu.
+export function chip(x, y, text, fg, stroke, bg, font = BODY_FONT) {
   const w = 22 + textWidth(text, CHIP_FONT), h = 38;
   return {
     w,
     svg: `<rect x="${x}" y="${y}" width="${w.toFixed(1)}" height="${h}" rx="19" fill="${bg}" stroke="${stroke}"/>
-    <text x="${(x + w / 2).toFixed(1)}" y="${y + 25}" text-anchor="middle" font-family="${BODY_FONT}" font-size="${CHIP_FONT}" font-weight="700" fill="${fg}">${esc(text)}</text>`,
+    <text x="${(x + w / 2).toFixed(1)}" y="${y + 25}" text-anchor="middle" font-family="${font}" font-size="${CHIP_FONT}" font-weight="700" fill="${fg}">${esc(text)}</text>`,
   };
 }
 
@@ -101,9 +105,9 @@ export const CHIP = {
 };
 
 // A row of chips laid out left→right from (x,y). `defs` = [[text, ...palette], …].
-export function chipRow(x, y, defs, gap = 11) {
+export function chipRow(x, y, defs, gap = 11, font = BODY_FONT) {
   let cx = x; const parts = [];
-  for (const [text, ...pal] of defs) { const k = chip(cx, y, text, ...pal); parts.push(k.svg); cx += k.w + gap; }
+  for (const [text, ...pal] of defs) { const k = chip(cx, y, text, ...pal, font); parts.push(k.svg); cx += k.w + gap; }
   return parts.join('\n  ');
 }
 
