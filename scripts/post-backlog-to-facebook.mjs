@@ -35,9 +35,10 @@ import {
   loadManifest, saveManifest, isDone, hasPost, entryFor, markPost, markComment, markSponsorComment,
   listPublishedBases, nextForLang, perLangPerDay, postedTodayCountMYTForLang, isLangEnabled,
 } from './lib/fb-queue.mjs';
-// Sponsor funnel — SAME data + routing the on-site CTA uses (src/lib/sponsors.ts
-// re-exports these). Reused here so the second FB comment matches the page.
-import { resolveSponsor, sponsorUrl, SPONSOR_LABEL } from '../src/lib/sponsors.data.mjs';
+// Sponsor funnel — SAME builder the on-demand repair sweep uses, over the SAME
+// data + routing the on-site CTA uses (src/lib/sponsors.ts re-exports the data).
+// Reused here so the second FB comment matches the page and never drifts.
+import { buildSponsorComment } from './lib/fb-sponsor.mjs';
 
 const SITE_URL = process.env.SITE_URL ?? 'https://negaraku.md';
 // OG cards are offloaded to Cloudflare R2 when OG_BASE_URL is set (the live
@@ -324,26 +325,9 @@ function buildPost(file, data, lang, prefix) {
   return { image, caption, link };
 }
 
-// The SECOND comment (comment mode only): a disclosed sponsor CTA that reuses the
-// SAME funnel as the on-site CTA — 1company on business/company articles,
-// 1financing on genuinely financing topics — and its integrity guard: sensitive
-// (3R+1) content is NEVER sponsored. Mirrors ArticleView's resolveSponsor call
-// (sensitivity defaults to 'none' per the content schema, so a missing field is
-// non-sensitive, exactly as the page computes it). Returns the localized comment
-// text, or null when no sponsor applies (then no second comment is posted).
-function buildSponsorComment(data, lang) {
-  const sensitive = (data.sensitivity ?? 'none') !== 'none';
-  const sponsor = resolveSponsor(data.sponsor, pillarOf(data.category), sensitive, data.category, data.slug);
-  if (!sponsor) return null;
-  // Distinct UTM channel so sponsor clicks from FB comments are measured apart
-  // from the on-site article-cta clicks.
-  const url = sponsorUrl(sponsor, data.category, data.slug, { source: 'facebook', medium: 'sponsor-comment' });
-  const heading = sponsor.heading[lang] ?? sponsor.heading.en;
-  const blurb = sponsor.blurb[lang] ?? sponsor.blurb.en;      // begins with a leading space
-  const cta = sponsor.cta[lang] ?? sponsor.cta.en;
-  const label = SPONSOR_LABEL[lang] ?? SPONSOR_LABEL.en;
-  return [heading, `${label} · ${sponsor.name}${blurb}`, `${cta}: ${url}`].join('\n');
-}
+// The SECOND comment (sponsor CTA, comment mode only) is built by
+// ./lib/fb-sponsor.mjs — the SAME builder the on-demand repair sweep uses — so
+// the two can never drift. See that file for the funnel + integrity rules.
 
 // Confirm the article page is actually live (HTTP 200, following redirects)
 // before posting — cheap insurance against posting a link Facebook would scrape
