@@ -11,11 +11,12 @@ name: Refresh Facebook OG cards
 # Manual dispatch: first run with dry_run = true to preview the URL list; then
 # run again with dry_run = false to actually refresh.
 #
-# TEMPORARY hourly schedule (added 2026-11-21): Facebook caps re-scrapes at
-# ~66 URLs/run, so the 351 affected (zh/ja/ko tofu) posts need several spaced
-# runs. This cron fires hourly (live — scheduled runs have no dry_run input) and
-# self-expires via the guard step after the cutoff date. REMOVE this schedule
-# block once the backlog is cleared.
+# TEMPORARY hourly schedule (re-armed 2026-12-23): Facebook caps re-scrapes at
+# ~86 URLs/run. The non-Latin font-fix re-scrape cleared 86/120; this window
+# finishes the remaining ~34 (hi/ar). The cron fires hourly (live — scheduled
+# runs have no dry_run input) and self-expires via the guard step after the
+# cutoff below. Already-correct cards re-scrape as harmless no-ops. REMOVE this
+# schedule block (or leave it inert past the cutoff) once the backlog is cleared.
 on:
   workflow_dispatch:
     inputs:
@@ -47,7 +48,7 @@ jobs:
         id: guard
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] && \
-             [ "$(date -u +%s)" -gt "$(date -u -d '2026-11-24 00:00:00' +%s)" ]; then
+             [ "$(date -u +%s)" -gt "$(date -u -d '2026-12-23 14:00:00' +%s)" ]; then
             echo "Past cutoff — the temporary auto-refresh window is closed; remove this schedule block."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
