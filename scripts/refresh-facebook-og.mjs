@@ -38,10 +38,17 @@ const SITE_URL = process.env.SITE_URL ?? 'https://negaraku.md';
 const TOKEN = process.env.FB_PAGE_ACCESS_TOKEN;
 const DRY_RUN = process.env.FB_DRY_RUN === '1';
 const LIMIT = Number(process.env.REFRESH_LIMIT) || 0;
-const POSTED_FILE = 'analytics/posted.json';
+// The live posting state lives on the `fb-state` branch (the FB cron commits
+// there to dodge GH006 manifest-freezes); `main`'s analytics/posted.json is a
+// clean-slate stub. The workflow fetches fb-state's copy and points POSTED_FILE
+// at it, so this must stay env-overridable.
+const POSTED_FILE = process.env.POSTED_FILE || 'analytics/posted.json';
 
-// Languages whose summary rendered as tofu before the CJK font fix.
-const CJK_LANGS = new Set(['zh', 'ja', 'ko']);
+// Languages whose OG card rendered as tofu before the non-Latin font fixes
+// (summary first, then title/breadcrumb/chips) — every non-Latin script, not
+// just CJK. ta/th/hi/ar were boxed too and must be re-scraped. Latin langs
+// (en/ms/vi/id/es/fr) were never affected.
+const CJK_LANGS = new Set(['zh', 'ja', 'ko', 'ta', 'th', 'hi', 'ar']);
 // Subcategory clusters that gained a localized breadcrumb label (were English).
 const AFFECTED_SUBCATS = new Set([
   'restaurants', 'cuisines', 'dishes', 'drinks', 'ingredients', 'income-tax',
@@ -122,7 +129,7 @@ async function main() {
     const j = Math.floor(Math.random() * (i + 1));
     [targets[i], targets[j]] = [targets[j], targets[i]];
   }
-  const LANG_PRIORITY = { ko: 0, ja: 1, zh: 2, th: 3, ta: 4, ms: 5 };
+  const LANG_PRIORITY = { ko: 0, ja: 1, zh: 2, ta: 3, th: 4, hi: 5, ar: 6, ms: 7 };
   targets.sort((a, b) => (LANG_PRIORITY[a.lang] ?? 9) - (LANG_PRIORITY[b.lang] ?? 9));
   if (LIMIT > 0) targets = targets.slice(0, LIMIT);
 

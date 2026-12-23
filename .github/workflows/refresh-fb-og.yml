@@ -57,6 +57,17 @@ jobs:
       - if: steps.guard.outputs.run == 'true'
         uses: actions/checkout@v5
 
+      # The real posting state lives on the `fb-state` branch (the FB cron commits
+      # there to avoid GH006 manifest-freezes on main). main's analytics/posted.json
+      # is an empty clean-slate stub, so fetch fb-state's copy and point the refresh
+      # script at it via POSTED_FILE. Without this the run finds 0 affected posts.
+      - name: Fetch live posted state from fb-state
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          git fetch --no-tags --depth=1 origin fb-state
+          git show origin/fb-state:posted.json > /tmp/fb-posted.json
+          echo "posted entries: $(node -e 'console.log(Object.keys(JSON.parse(require("fs").readFileSync("/tmp/fb-posted.json")).posted||{}).length)')"
+
       - if: steps.guard.outputs.run == 'true'
         uses: actions/setup-node@v5
         with:
@@ -71,6 +82,7 @@ jobs:
         env:
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           SITE_URL: https://negaraku.md
+          POSTED_FILE: /tmp/fb-posted.json
           FB_DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
           REFRESH_LIMIT: ${{ github.event.inputs.limit }}
         run: node scripts/refresh-facebook-og.mjs
