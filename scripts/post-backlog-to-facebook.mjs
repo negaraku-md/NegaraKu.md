@@ -32,9 +32,12 @@ import {
   hashtags, withUtm, articleUrl, pillarOf, pageTokenFor, gfetch,
 } from './lib/facebook.mjs';
 import {
-  loadManifest, saveManifest, isDone, hasPost, entryFor, markPost, markComment,
+  loadManifest, saveManifest, isDone, hasPost, entryFor, markPost, markComment, markSponsorComment,
   listPublishedBases, nextForLang, perLangPerDay, postedTodayCountMYTForLang, isLangEnabled,
 } from './lib/fb-queue.mjs';
+// Sponsor funnel — SAME data + routing the on-site CTA uses (src/lib/sponsors.ts
+// re-exports these). Reused here so the second FB comment matches the page.
+import { resolveSponsor, sponsorUrl, SPONSOR_LABEL } from '../src/lib/sponsors.data.mjs';
 
 const SITE_URL = process.env.SITE_URL ?? 'https://negaraku.md';
 // OG cards are offloaded to Cloudflare R2 when OG_BASE_URL is set (the live
@@ -321,8 +324,25 @@ function buildPost(file, data, lang, prefix) {
   return { image, caption, link };
 }
 
-async function readPost(t) {
-  return buildPost(t.file, matter(await readFile(t.file, 'utf8')).data, t.lang, t.prefix);
+// The SECOND comment (comment mode only): a disclosed sponsor CTA that reuses the
+// SAME funnel as the on-site CTA — 1company on business/company articles,
+// 1financing on genuinely financing topics — and its integrity guard: sensitive
+// (3R+1) content is NEVER sponsored. Mirrors ArticleView's resolveSponsor call
+// (sensitivity defaults to 'none' per the content schema, so a missing field is
+// non-sensitive, exactly as the page computes it). Returns the localized comment
+// text, or null when no sponsor applies (then no second comment is posted).
+function buildSponsorComment(data, lang) {
+  const sensitive = (data.sensitivity ?? 'none') !== 'none';
+  const sponsor = resolveSponsor(data.sponsor, pillarOf(data.category), sensitive, data.category, data.slug);
+  if (!sponsor) return null;
+  // Distinct UTM channel so sponsor clicks from FB comments are measured apart
+  // from the on-site article-cta clicks.
+  const url = sponsorUrl(sponsor, data.category, data.slug, { source: 'facebook', medium: 'sponsor-comment' });
+  const heading = sponsor.heading[lang] ?? sponsor.heading.en;
+  const blurb = sponsor.blurb[lang] ?? sponsor.blurb.en;      // begins with a leading space
+  const cta = sponsor.cta[lang] ?? sponsor.cta.en;
+  const label = SPONSOR_LABEL[lang] ?? SPONSOR_LABEL.en;
+  return [heading, `${label} · ${sponsor.name}${blurb}`, `${cta}: ${url}`].join('\n');
 }
 
 // Confirm the article page is actually live (HTTP 200, following redirects)
@@ -340,15 +360,20 @@ async function isLive(url) {
 }
 
 async function preview(t) {
-  const p = await readPost(t);
+  const data = matter(await readFile(t.file, 'utf8')).data;
+  const p = buildPost(t.file, data, t.lang, t.prefix);
   if (!p) return;
   const live = await isLive(p.link);
+  const sponsorText = LINK_MODE === 'comment' ? buildSponsorComment(data, t.lang) : null;
   console.log(
     `[fb-backlog] ${DRY_RUN ? 'DRY_RUN' : 'no credentials'} — would post [${t.lang}] → page ${PAGES[t.lang]}` +
     `${live ? '' : '  ⚠️ URL NOT LIVE — would be SKIPPED'}\n` +
     `  photo:   ${p.image}\n` +
     `  link:    ${p.link}\n` +
-    `  caption:\n${p.caption.split('\n').map((l) => '    | ' + l).join('\n')}\n`,
+    `  caption:\n${p.caption.split('\n').map((l) => '    | ' + l).join('\n')}\n` +
+    (sponsorText
+      ? `  sponsor comment (2nd):\n${sponsorText.split('\n').map((l) => '    | ' + l).join('\n')}\n`
+      : `  sponsor comment (2nd): — none (non-business or sensitive)\n`),
   );
 }
 
@@ -374,11 +399,31 @@ async function postComment(storyId, link, pageToken) {
   return false;
 }
 
+// Post the disclosed sponsor CTA as a SECOND comment (comment mode, business/
+// company articles only). Best-effort: tracked in the manifest but NEVER gates
+// isDone, so it adds no re-processing of already-complete posts; a failure is
+// soft (logged, not separately retried). Idempotent — skips if already posted.
+async function postSponsorCommentIfAny(storyId, data, t, manifest, pageToken) {
+  if (LINK_MODE !== 'comment') return;
+  if (entryFor(manifest, t.base, t.lang)?.sponsor_status === 'posted') return; // never double-post
+  const text = buildSponsorComment(data, t.lang);
+  if (!text) { // no sponsor applies (non-business, or sensitive) — record so retries skip it
+    markSponsorComment(manifest, t.base, t.lang, 'na');
+    saveManifest(manifest);
+    return;
+  }
+  const ok = await postComment(storyId, text, pageToken);
+  markSponsorComment(manifest, t.base, t.lang, ok ? 'posted' : 'failed');
+  saveManifest(manifest);
+  console.log(`[fb-backlog] sponsor-comment [${t.lang}] ${storyId} → ${ok ? 'posted ✅' : 'failed (soft)'}`);
+}
+
 // Handle one target, persisting to the manifest after EACH successful API call
 // so a failure never loses a post id or recreates a post. Returns:
 //   'skip' | 'error' | 'full' | 'comment-ok' | 'comment-pending'.
 async function handle(t, manifest) {
-  const p = await readPost(t);
+  const data = matter(await readFile(t.file, 'utf8')).data;
+  const p = buildPost(t.file, data, t.lang, t.prefix);
   if (!p) return 'skip';
   const pageToken = await tokenFor(t.lang);
   if (!pageToken) return 'error';
@@ -397,6 +442,7 @@ async function handle(t, manifest) {
     markComment(manifest, t.base, t.lang, ok ? 'posted' : 'failed');
     saveManifest(manifest);
     console.log(`[fb-backlog] retry-comment [${t.lang}] ${existing.post_id} → ${ok ? 'posted' : 'still pending'}`);
+    if (ok) await postSponsorCommentIfAny(existing.post_id, data, t, manifest, pageToken);
     return ok ? 'comment-ok' : 'comment-pending';
   }
 
@@ -431,6 +477,7 @@ async function handle(t, manifest) {
   const ok = await postComment(storyId, p.link, pageToken);
   markComment(manifest, t.base, t.lang, ok ? 'posted' : 'failed');
   saveManifest(manifest);
+  if (ok) await postSponsorCommentIfAny(storyId, data, t, manifest, pageToken);
   if (!ok) console.error(`[fb-backlog] [${t.lang}] ${storyId} — first comment pending (needs pages_manage_engagement); a later run retries ONLY the comment.`);
   return ok ? 'full' : 'comment-pending';
 }

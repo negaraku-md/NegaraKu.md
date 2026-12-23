@@ -183,6 +183,15 @@ export function markComment(m, base, lang, status) {
   const k = key(base, lang);
   (m.posted[k] ||= {}).comment_status = status;
 }
+// Record the SECOND (sponsor) comment outcome: 'posted' | 'failed' | 'na'
+// ('na' = no sponsor applies to this article). Tracked separately and does NOT
+// gate isDone — the sponsor comment is a best-effort add-on posted in the same
+// run as the first comment, so tracking it only prevents a double-post if the
+// target is ever re-entered (e.g. its first comment was pending and retried).
+export function markSponsorComment(m, base, lang, status) {
+  const k = key(base, lang);
+  (m.posted[k] ||= {}).sponsor_status = status;
+}
 
 // --- warm-up ramp ----------------------------------------------------------
 
