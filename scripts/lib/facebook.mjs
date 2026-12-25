@@ -159,9 +159,17 @@ export function isPublishedBase(base) {
 // --- category → pillar -----------------------------------------------------
 
 // The three pillars are defined in src/lib/categories.ts (the SSOT). Rather than
-// duplicate the map, read each category's `pillar` from that file once. The
-// lookahead keeps each `id:`…`pillar:` pair inside one object, so the PILLARS
-// defs (which have `id:` but no `pillar:`) are skipped. Unknown → 'understand'.
+// duplicate the map, read each category's `pillar` from that file once.
+//
+// Each category object is `{ id: '<id>' … pillar: '<pillar>' … }`: `id:` is the
+// FIRST key after the object's opening brace, whereas the nested `name`/`blurb`
+// objects start with `ms:` and merely CONTAIN an `id:` key (the Indonesian
+// language). Anchoring the match to `{`-then-`id:` is what distinguishes the
+// category id from that nested Indonesian `id:` — an earlier lookahead-based
+// regex tripped on the nested key and left the map EMPTY, silently defaulting
+// every category to 'understand'. We also slice to the CATEGORIES array so the
+// PILLARS defs (which have `id:` but no `pillar:`) can't mispair. Unknown →
+// 'understand'.
 let _pillarMap = null;
 function pillarMap() {
   if (_pillarMap) return _pillarMap;
@@ -171,9 +179,15 @@ function pillarMap() {
       path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../src/lib/categories.ts'),
       'utf8',
     );
-    const re = /id:\s*'([^']+)'(?:(?!id:\s*')[\s\S])*?pillar:\s*'([^']+)'/g;
+    const start = src.indexOf('export const CATEGORIES');
+    const arr = start >= 0 ? src.slice(start) : src;
+    // `{` (optionally followed by comment lines) → `id: '<id>'` → … → `pillar: '<p>'`.
+    const re = /\{\s*(?:\/\/[^\n]*\n\s*)*id:\s*'([^']+)'[\s\S]*?pillar:\s*'([^']+)'/g;
     let m;
-    while ((m = re.exec(src))) _pillarMap[m[1]] = m[2];
+    while ((m = re.exec(arr))) _pillarMap[m[1]] = m[2];
+    if (Object.keys(_pillarMap).length === 0) {
+      console.warn('[facebook] pillarMap parsed 0 categories from categories.ts — every category will default to \'understand\'. The parser likely needs updating.');
+    }
   } catch { /* fall back to the default below */ }
   return _pillarMap;
 }

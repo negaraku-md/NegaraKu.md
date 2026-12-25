@@ -104,7 +104,12 @@ function rankWith(bases, demand) {
   for (const list of Object.values(byPillar)) {
     list.sort((x, y) => (score(y) - score(x)) || (String(y.updated).localeCompare(String(x.updated))));
   }
-  const order = ['doing-business', 'living', 'understand'];
+  // Round-robin the three primary pillars first, then any OTHER pillar present
+  // (e.g. 'eat-drink-play'/food). Deriving the tail from byPillar's keys — rather
+  // than hardcoding three — means a base whose pillar isn't one of the primary
+  // three is still ranked and posted, never silently dropped from the queue.
+  const PRIMARY = ['doing-business', 'living', 'understand'];
+  const order = [...PRIMARY, ...Object.keys(byPillar).filter((p) => !PRIMARY.includes(p))];
   const ranked = [];
   for (let i = 0; ; i++) {
     let added = false;
