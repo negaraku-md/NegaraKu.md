@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:35:30.202Z",
+  "updatedAt": "2026-12-28T13:45:39.185Z",
   "property": "sc-domain:negaraku.md",
   "byMonth": {
     "2026-09": {
@@ -48,7 +48,7 @@
         },
         "business": {
           "clicks": 95,
-          "impressions": 1216
+          "impressions": 1155
         },
         "transport": {
           "clicks": 20,
@@ -158,7 +158,7 @@
         },
         "en": {
           "clicks": 406,
-          "impressions": 5407
+          "impressions": 5346
         },
         "th": {
           "clicks": 30,
@@ -607,12 +607,12 @@
       }
     },
     "2026-12": {
-      "clicks": 8804,
-      "impressions": 1519064,
+      "clicks": 8829,
+      "impressions": 1525898,
       "byCategory": {
         "money-daily-life": {
-          "clicks": 236,
-          "impressions": 3498
+          "clicks": 237,
+          "impressions": 3500
         },
         "transport": {
           "clicks": 329,
@@ -623,44 +623,44 @@
           "impressions": 19808
         },
         "government": {
-          "clicks": 504,
-          "impressions": 114760
+          "clicks": 507,
+          "impressions": 114770
         },
         "education": {
-          "clicks": 358,
-          "impressions": 12917
+          "clicks": 359,
+          "impressions": 12918
         },
         "public-safety": {
-          "clicks": 283,
-          "impressions": 6806
+          "clicks": 284,
+          "impressions": 6807
         },
         "employment": {
-          "clicks": 498,
-          "impressions": 13178
+          "clicks": 501,
+          "impressions": 13185
         },
         "company-secretary": {
           "clicks": 238,
           "impressions": 4283
         },
         "law": {
-          "clicks": 603,
-          "impressions": 11003
+          "clicks": 608,
+          "impressions": 11170
         },
         "business": {
           "clicks": 486,
           "impressions": 6497
         },
         "taxation": {
-          "clicks": 588,
-          "impressions": 8377
+          "clicks": 589,
+          "impressions": 8378
         },
         "malaysia": {
-          "clicks": 551,
-          "impressions": 17079
+          "clicks": 556,
+          "impressions": 17180
         },
         "food-lifestyle": {
-          "clicks": 577,
-          "impressions": 8678
+          "clicks": 579,
+          "impressions": 8730
         },
         "economy": {
           "clicks": 236,
@@ -695,8 +695,8 @@
           "impressions": 24348
         },
         "companies": {
-          "clicks": 120,
-          "impressions": 3135
+          "clicks": 121,
+          "impressions": 3136
         },
         "healthcare": {
           "clicks": 298,
@@ -715,8 +715,8 @@
           "impressions": 828
         },
         "sports": {
-          "clicks": 39,
-          "impressions": 612
+          "clicks": 40,
+          "impressions": 617
         },
         "tourism": {
           "clicks": 81,
@@ -735,8 +735,8 @@
           "impressions": 1431
         },
         "states": {
-          "clicks": 86,
-          "impressions": 2005
+          "clicks": 87,
+          "impressions": 2014
         },
         "tools": {
           "clicks": 33,
@@ -765,40 +765,40 @@
       },
       "byLang": {
         "ja": {
-          "clicks": 638,
-          "impressions": 4266
+          "clicks": 641,
+          "impressions": 4273
         },
         "en": {
-          "clicks": 2829,
-          "impressions": 106142
+          "clicks": 2837,
+          "impressions": 106255
         },
         "id": {
           "clicks": 574,
           "impressions": 115249
         },
         "ms": {
-          "clicks": 1607,
-          "impressions": 36006
+          "clicks": 1614,
+          "impressions": 36071
         },
         "zh": {
-          "clicks": 1576,
-          "impressions": 24762
+          "clicks": 1580,
+          "impressions": 24926
         },
         "ko": {
           "clicks": 184,
           "impressions": 713
         },
         "vi": {
-          "clicks": 340,
-          "impressions": 3318
+          "clicks": 341,
+          "impressions": 3324
         },
         "th": {
-          "clicks": 521,
-          "impressions": 3535
+          "clicks": 522,
+          "impressions": 3536
         },
         "fr": {
-          "clicks": 155,
-          "impressions": 663
+          "clicks": 156,
+          "impressions": 664
         },
         "hi": {
           "clicks": 51,
@@ -821,159 +821,159 @@
   },
   "latest": {
     "window": {
-      "start": "2026-09-26",
-      "end": "2026-12-22"
+      "start": "2026-09-29",
+      "end": "2026-12-25"
     },
     "totals": {
-      "clicks": 27213,
-      "impressions": 3569480,
+      "clicks": 27071,
+      "impressions": 3563262,
       "ctr": 0.8,
       "position": 9.3
     },
     "byCategory": {
       "settling-in": {
-        "clicks": 1926,
-        "impressions": 116381
+        "clicks": 1916,
+        "impressions": 115988
       },
       "public-safety": {
-        "clicks": 967,
-        "impressions": 67639
+        "clicks": 960,
+        "impressions": 67276
       },
       "employment": {
-        "clicks": 1530,
-        "impressions": 108760
+        "clicks": 1527,
+        "impressions": 108705
       },
       "business": {
-        "clicks": 1798,
-        "impressions": 131296
+        "clicks": 1781,
+        "impressions": 130312
       },
       "taxation": {
-        "clicks": 1910,
-        "impressions": 132439
-      },
-      "law": {
-        "clicks": 1999,
-        "impressions": 115836
+        "clicks": 1894,
+        "impressions": 131944
       },
       "company-secretary": {
-        "clicks": 995,
-        "impressions": 67827
+        "clicks": 980,
+        "impressions": 67373
       },
-      "transport": {
-        "clicks": 836,
-        "impressions": 74444
+      "law": {
+        "clicks": 1986,
+        "impressions": 116220
       },
       "money-daily-life": {
-        "clicks": 609,
-        "impressions": 55733
+        "clicks": 607,
+        "impressions": 55545
+      },
+      "transport": {
+        "clicks": 829,
+        "impressions": 74189
       },
       "government": {
-        "clicks": 1479,
-        "impressions": 309794
+        "clicks": 1476,
+        "impressions": 309091
       },
       "malaysia": {
-        "clicks": 1815,
-        "impressions": 675249
+        "clicks": 1810,
+        "impressions": 675146
       },
       "healthcare": {
-        "clicks": 842,
-        "impressions": 65715
+        "clicks": 838,
+        "impressions": 65484
       },
       "property": {
-        "clicks": 324,
-        "impressions": 30112
+        "clicks": 323,
+        "impressions": 29924
       },
       "education": {
-        "clicks": 944,
-        "impressions": 109831
+        "clicks": 939,
+        "impressions": 109787
       },
       "audit": {
-        "clicks": 220,
-        "impressions": 16999
+        "clicks": 218,
+        "impressions": 16961
       },
       "arts-culture": {
-        "clicks": 2096,
-        "impressions": 366858
+        "clicks": 2089,
+        "impressions": 366830
       },
       "industries": {
-        "clicks": 1027,
-        "impressions": 54572
+        "clicks": 1024,
+        "impressions": 54581
       },
       "glossary": {
-        "clicks": 611,
-        "impressions": 174174
+        "clicks": 606,
+        "impressions": 173461
       },
       "food-lifestyle": {
-        "clicks": 1256,
-        "impressions": 232386
+        "clicks": 1255,
+        "impressions": 232621
       },
       "sports": {
         "clicks": 208,
-        "impressions": 101598
+        "impressions": 101431
       },
       "environment": {
-        "clicks": 457,
-        "impressions": 35544
+        "clicks": 456,
+        "impressions": 35629
       },
       "energy": {
-        "clicks": 383,
-        "impressions": 24708
+        "clicks": 382,
+        "impressions": 24457
       },
       "economy": {
-        "clicks": 522,
-        "impressions": 46112
+        "clicks": 520,
+        "impressions": 45981
       },
       "international": {
         "clicks": 282,
-        "impressions": 26453
+        "impressions": 26342
       },
       "accounting": {
-        "clicks": 285,
-        "impressions": 20055
+        "clicks": 283,
+        "impressions": 19870
       },
       "cost-of-living": {
-        "clicks": 199,
-        "impressions": 21462
+        "clicks": 197,
+        "impressions": 21393
       },
       "agriculture": {
-        "clicks": 301,
-        "impressions": 25294
+        "clicks": 300,
+        "impressions": 25141
       },
       "companies": {
         "clicks": 401,
-        "impressions": 174599
+        "impressions": 174233
       },
       "states": {
-        "clicks": 329,
-        "impressions": 82163
+        "clicks": 327,
+        "impressions": 81789
       },
       "technology": {
-        "clicks": 190,
-        "impressions": 13210
+        "clicks": 188,
+        "impressions": 13425
       },
       "finance": {
-        "clicks": 234,
-        "impressions": 43632
+        "clicks": 233,
+        "impressions": 43728
       },
       "tourism": {
-        "clicks": 257,
-        "impressions": 32675
+        "clicks": 255,
+        "impressions": 32548
       },
       "llms": {
         "clicks": 16,
-        "impressions": 16352
+        "impressions": 16364
       },
       "tools": {
         "clicks": 35,
-        "impressions": 13327
+        "impressions": 13343
       },
       "about": {
         "clicks": 6,
-        "impressions": 179
+        "impressions": 178
       },
       "donate": {
         "clicks": 4,
-        "impressions": 65
+        "impressions": 59
       },
       "embed": {
         "clicks": 1,
@@ -985,15 +985,15 @@
       },
       "start": {
         "clicks": 1,
-        "impressions": 132
+        "impressions": 130
       },
       "guide": {
         "clicks": 4,
-        "impressions": 2257
+        "impressions": 2264
       },
       "eat-drink-play": {
         "clicks": 3,
-        "impressions": 581
+        "impressions": 582
       },
       "michelin": {
         "clicks": 1,
@@ -1001,11 +1001,11 @@
       },
       "doing-business": {
         "clicks": 1,
-        "impressions": 201
+        "impressions": 202
       },
       "analytics": {
         "clicks": 0,
-        "impressions": 5333
+        "impressions": 5317
       },
       "articles": {
         "clicks": 0,
@@ -1013,11 +1013,11 @@
       },
       "compliance-calendar": {
         "clicks": 0,
-        "impressions": 227
+        "impressions": 220
       },
       "living": {
         "clicks": 0,
-        "impressions": 44
+        "impressions": 43
       },
       "roles": {
         "clicks": 0,
@@ -1033,7 +1033,7 @@
       },
       "understand": {
         "clicks": 0,
-        "impressions": 90
+        "impressions": 91
       },
       "workspace": {
         "clicks": 0,
@@ -1045,7 +1045,7 @@
       },
       "contributor-guide": {
         "clicks": 0,
-        "impressions": 34
+        "impressions": 36
       },
       "cookies": {
         "clicks": 0,
@@ -1057,7 +1057,7 @@
       },
       "contribute": {
         "clicks": 0,
-        "impressions": 28
+        "impressions": 25
       },
       "contributors": {
         "clicks": 0,
@@ -1065,7 +1065,7 @@
       },
       "dashboard": {
         "clicks": 0,
-        "impressions": 22
+        "impressions": 20
       },
       "elections": {
         "clicks": 0,
@@ -1073,11 +1073,11 @@
       },
       "explore": {
         "clicks": 0,
-        "impressions": 481
+        "impressions": 479
       },
       "graph": {
         "clicks": 0,
-        "impressions": 16
+        "impressions": 11
       },
       "guides": {
         "clicks": 0,
@@ -1085,7 +1085,7 @@
       },
       "latest": {
         "clicks": 0,
-        "impressions": 25
+        "impressions": 24
       },
       "milestones": {
         "clicks": 0,
@@ -1117,7 +1117,7 @@
       },
       "index.php": {
         "clicks": 0,
-        "impressions": 238
+        "impressions": 255
       },
       "get-help": {
         "clicks": 0,
@@ -1128,148 +1128,148 @@
       "en": {
         "byCategory": {
           "settling-in": {
-            "clicks": 598,
-            "impressions": 47396
+            "clicks": 594,
+            "impressions": 47206
           },
           "public-safety": {
-            "clicks": 311,
-            "impressions": 30031
+            "clicks": 308,
+            "impressions": 29866
           },
           "employment": {
-            "clicks": 507,
-            "impressions": 42323
+            "clicks": 505,
+            "impressions": 42185
           },
           "business": {
-            "clicks": 802,
-            "impressions": 67949
+            "clicks": 792,
+            "impressions": 67350
           },
           "taxation": {
-            "clicks": 955,
-            "impressions": 76876
+            "clicks": 946,
+            "impressions": 76652
           },
           "company-secretary": {
-            "clicks": 752,
-            "impressions": 51317
+            "clicks": 740,
+            "impressions": 50921
           },
           "transport": {
-            "clicks": 232,
-            "impressions": 28277
+            "clicks": 230,
+            "impressions": 28197
           },
           "government": {
-            "clicks": 475,
-            "impressions": 69471
+            "clicks": 477,
+            "impressions": 69250
           },
           "law": {
-            "clicks": 652,
-            "impressions": 48307
+            "clicks": 643,
+            "impressions": 48040
           },
           "healthcare": {
             "clicks": 293,
-            "impressions": 36414
+            "impressions": 36228
           },
           "audit": {
-            "clicks": 152,
-            "impressions": 10891
+            "clicks": 150,
+            "impressions": 10869
           },
           "arts-culture": {
-            "clicks": 604,
-            "impressions": 208580
+            "clicks": 600,
+            "impressions": 208550
           },
           "industries": {
-            "clicks": 431,
-            "impressions": 25382
+            "clicks": 429,
+            "impressions": 25389
           },
           "food-lifestyle": {
             "clicks": 376,
-            "impressions": 89067
+            "impressions": 89135
           },
           "education": {
-            "clicks": 220,
-            "impressions": 36215
+            "clicks": 219,
+            "impressions": 36106
           },
           "environment": {
             "clicks": 170,
-            "impressions": 16600
+            "impressions": 16683
           },
           "energy": {
-            "clicks": 162,
-            "impressions": 11906
+            "clicks": 161,
+            "impressions": 11643
           },
           "economy": {
             "clicks": 164,
-            "impressions": 21219
+            "impressions": 21179
           },
           "international": {
             "clicks": 96,
-            "impressions": 11880
+            "impressions": 11783
           },
           "malaysia": {
-            "clicks": 455,
-            "impressions": 252814
+            "clicks": 453,
+            "impressions": 252776
           },
           "accounting": {
-            "clicks": 180,
-            "impressions": 14183
+            "clicks": 179,
+            "impressions": 14041
           },
           "agriculture": {
             "clicks": 120,
-            "impressions": 9320
+            "impressions": 9252
           },
           "companies": {
-            "clicks": 142,
-            "impressions": 60575
-          },
-          "states": {
-            "clicks": 98,
-            "impressions": 20310
+            "clicks": 141,
+            "impressions": 60552
           },
           "property": {
             "clicks": 78,
-            "impressions": 15219
+            "impressions": 15095
+          },
+          "states": {
+            "clicks": 95,
+            "impressions": 20102
           },
           "glossary": {
-            "clicks": 144,
-            "impressions": 90447
+            "clicks": 141,
+            "impressions": 89837
           },
           "cost-of-living": {
             "clicks": 59,
-            "impressions": 8018
+            "impressions": 7967
           },
           "money-daily-life": {
-            "clicks": 105,
-            "impressions": 17555
+            "clicks": 106,
+            "impressions": 17471
           },
           "sports": {
             "clicks": 58,
-            "impressions": 44159
+            "impressions": 44133
           },
           "finance": {
             "clicks": 83,
-            "impressions": 33267
+            "impressions": 33375
           },
           "tourism": {
-            "clicks": 50,
-            "impressions": 11243
+            "clicks": 49,
+            "impressions": 11168
           },
           "technology": {
-            "clicks": 53,
-            "impressions": 6082
+            "clicks": 51,
+            "impressions": 6064
           },
           "tools": {
             "clicks": 16,
-            "impressions": 4754
+            "impressions": 4757
           },
           "llms": {
             "clicks": 3,
-            "impressions": 1973
+            "impressions": 1979
           },
           "about": {
             "clicks": 2,
-            "impressions": 112
+            "impressions": 113
           },
           "donate": {
             "clicks": 2,
-            "impressions": 45
+            "impressions": 43
           },
           "faq": {
             "clicks": 1,
@@ -1281,7 +1281,7 @@
           },
           "analytics": {
             "clicks": 0,
-            "impressions": 11
+            "impressions": 8
           },
           "articles": {
             "clicks": 0,
@@ -1341,7 +1341,7 @@
           },
           "guide": {
             "clicks": 0,
-            "impressions": 759
+            "impressions": 761
           },
           "guides": {
             "clicks": 0,
@@ -1408,140 +1408,140 @@
       "zh": {
         "byCategory": {
           "settling-in": {
-            "clicks": 295,
-            "impressions": 12281
+            "clicks": 290,
+            "impressions": 12172
           },
           "public-safety": {
-            "clicks": 289,
-            "impressions": 14647
+            "clicks": 284,
+            "impressions": 14511
           },
           "law": {
-            "clicks": 372,
-            "impressions": 16479
+            "clicks": 367,
+            "impressions": 17114
           },
           "property": {
-            "clicks": 100,
-            "impressions": 6225
+            "clicks": 99,
+            "impressions": 6170
           },
           "employment": {
             "clicks": 208,
-            "impressions": 13089
+            "impressions": 13152
           },
           "education": {
-            "clicks": 186,
-            "impressions": 19089
+            "clicks": 184,
+            "impressions": 19081
           },
           "money-daily-life": {
-            "clicks": 140,
-            "impressions": 7746
+            "clicks": 137,
+            "impressions": 7693
           },
           "healthcare": {
-            "clicks": 211,
-            "impressions": 10608
+            "clicks": 208,
+            "impressions": 10570
           },
           "malaysia": {
-            "clicks": 239,
-            "impressions": 35209
+            "clicks": 237,
+            "impressions": 35088
           },
           "government": {
-            "clicks": 299,
-            "impressions": 49154
+            "clicks": 295,
+            "impressions": 48754
           },
           "transport": {
-            "clicks": 205,
-            "impressions": 12478
+            "clicks": 201,
+            "impressions": 12351
           },
           "taxation": {
-            "clicks": 193,
-            "impressions": 8812
+            "clicks": 192,
+            "impressions": 8719
           },
           "energy": {
             "clicks": 48,
-            "impressions": 2576
+            "impressions": 2590
           },
           "arts-culture": {
-            "clicks": 220,
-            "impressions": 20113
+            "clicks": 218,
+            "impressions": 20062
           },
           "food-lifestyle": {
-            "clicks": 233,
-            "impressions": 27024
+            "clicks": 232,
+            "impressions": 27069
           },
           "companies": {
             "clicks": 56,
-            "impressions": 8069
+            "impressions": 7713
           },
           "environment": {
             "clicks": 56,
-            "impressions": 4406
+            "impressions": 4436
           },
           "economy": {
-            "clicks": 47,
-            "impressions": 5199
-          },
-          "business": {
-            "clicks": 203,
-            "impressions": 9354
+            "clicks": 45,
+            "impressions": 5144
           },
           "technology": {
             "clicks": 40,
-            "impressions": 1788
+            "impressions": 1780
+          },
+          "business": {
+            "clicks": 201,
+            "impressions": 9263
           },
           "company-secretary": {
-            "clicks": 54,
-            "impressions": 2339
-          },
-          "tourism": {
-            "clicks": 45,
-            "impressions": 3905
+            "clicks": 53,
+            "impressions": 2366
           },
           "glossary": {
-            "clicks": 71,
-            "impressions": 23932
+            "clicks": 70,
+            "impressions": 23941
+          },
+          "tourism": {
+            "clicks": 44,
+            "impressions": 3890
           },
           "industries": {
-            "clicks": 96,
-            "impressions": 3751
-          },
-          "accounting": {
-            "clicks": 26,
-            "impressions": 1025
+            "clicks": 95,
+            "impressions": 3760
           },
           "states": {
             "clicks": 38,
-            "impressions": 5795
+            "impressions": 5643
+          },
+          "accounting": {
+            "clicks": 25,
+            "impressions": 1007
           },
           "finance": {
-            "clicks": 40,
-            "impressions": 3434
-          },
-          "agriculture": {
-            "clicks": 27,
-            "impressions": 1903
-          },
-          "cost-of-living": {
-            "clicks": 23,
-            "impressions": 2091
-          },
-          "international": {
-            "clicks": 22,
-            "impressions": 1828
+            "clicks": 39,
+            "impressions": 3441
           },
           "sports": {
             "clicks": 24,
-            "impressions": 2710
+            "impressions": 2619
+          },
+          "agriculture": {
+            "clicks": 27,
+            "impressions": 1895
+          },
+          "cost-of-living": {
+            "clicks": 22,
+            "impressions": 2079
+          },
+          "international": {
+            "clicks": 22,
+            "impressions": 1813
           },
           "tools": {
             "clicks": 12,
-            "impressions": 4606
+            "impressions": 4610
           },
           "llms": {
             "clicks": 3,
-            "impressions": 4107
+            "impressions": 4111
           },
           "audit": {
             "clicks": 9,
-            "impressions": 1062
+            "impressions": 1055
           },
           "about": {
             "clicks": 1,
@@ -1549,7 +1549,7 @@
           },
           "eat-drink-play": {
             "clicks": 1,
-            "impressions": 6
+            "impressions": 7
           },
           "analytics": {
             "clicks": 0,
@@ -1569,7 +1569,7 @@
           },
           "compliance-calendar": {
             "clicks": 0,
-            "impressions": 112
+            "impressions": 118
           },
           "contributor-guide": {
             "clicks": 0,
@@ -1640,120 +1640,120 @@
       "ms": {
         "byCategory": {
           "employment": {
-            "clicks": 501,
-            "impressions": 31608
+            "clicks": 500,
+            "impressions": 31620
           },
           "settling-in": {
-            "clicks": 287,
-            "impressions": 20346
+            "clicks": 286,
+            "impressions": 20243
           },
           "law": {
             "clicks": 655,
-            "impressions": 39023
+            "impressions": 38978
           },
           "malaysia": {
-            "clicks": 366,
-            "impressions": 58634
+            "clicks": 367,
+            "impressions": 58676
           },
           "education": {
-            "clicks": 296,
-            "impressions": 39955
+            "clicks": 293,
+            "impressions": 40009
           },
           "public-safety": {
             "clicks": 135,
-            "impressions": 14417
+            "impressions": 14351
           },
           "glossary": {
-            "clicks": 182,
-            "impressions": 28940
+            "clicks": 181,
+            "impressions": 28779
           },
           "business": {
-            "clicks": 402,
-            "impressions": 33922
+            "clicks": 398,
+            "impressions": 33661
           },
           "sports": {
             "clicks": 58,
-            "impressions": 9019
+            "impressions": 8977
           },
           "transport": {
             "clicks": 90,
-            "impressions": 13097
+            "impressions": 13061
           },
           "taxation": {
-            "clicks": 423,
-            "impressions": 32325
+            "clicks": 418,
+            "impressions": 32127
           },
           "government": {
-            "clicks": 198,
-            "impressions": 39986
+            "clicks": 197,
+            "impressions": 39817
           },
           "cost-of-living": {
-            "clicks": 53,
-            "impressions": 4135
-          },
-          "food-lifestyle": {
-            "clicks": 146,
-            "impressions": 28013
+            "clicks": 52,
+            "impressions": 4124
           },
           "money-daily-life": {
             "clicks": 86,
-            "impressions": 9498
+            "impressions": 9443
+          },
+          "food-lifestyle": {
+            "clicks": 145,
+            "impressions": 28011
           },
           "agriculture": {
-            "clicks": 63,
-            "impressions": 7593
+            "clicks": 62,
+            "impressions": 7542
           },
           "economy": {
             "clicks": 73,
-            "impressions": 5825
+            "impressions": 5784
+          },
+          "states": {
+            "clicks": 103,
+            "impressions": 31746
           },
           "arts-culture": {
             "clicks": 380,
-            "impressions": 33140
-          },
-          "states": {
-            "clicks": 102,
-            "impressions": 31757
+            "impressions": 33106
           },
           "energy": {
             "clicks": 42,
-            "impressions": 3691
+            "impressions": 3699
           },
           "technology": {
             "clicks": 30,
-            "impressions": 2148
+            "impressions": 2141
           },
           "companies": {
             "clicks": 43,
-            "impressions": 13290
+            "impressions": 13280
           },
           "company-secretary": {
-            "clicks": 129,
-            "impressions": 10623
+            "clicks": 127,
+            "impressions": 10547
           },
           "environment": {
             "clicks": 69,
-            "impressions": 7417
+            "impressions": 7399
           },
           "accounting": {
             "clicks": 36,
-            "impressions": 3377
+            "impressions": 3357
           },
           "healthcare": {
-            "clicks": 67,
-            "impressions": 7409
+            "clicks": 66,
+            "impressions": 7397
           },
           "tourism": {
             "clicks": 35,
-            "impressions": 4551
+            "impressions": 4533
           },
           "industries": {
             "clicks": 76,
-            "impressions": 5760
+            "impressions": 5735
           },
           "property": {
             "clicks": 37,
-            "impressions": 3550
+            "impressions": 3540
           },
           "llms": {
             "clicks": 6,
@@ -1761,19 +1761,19 @@
           },
           "audit": {
             "clicks": 26,
-            "impressions": 1994
+            "impressions": 1983
           },
           "international": {
             "clicks": 18,
-            "impressions": 2745
+            "impressions": 2738
           },
           "finance": {
             "clicks": 19,
-            "impressions": 2608
+            "impressions": 2589
           },
           "tools": {
             "clicks": 7,
-            "impressions": 2393
+            "impressions": 2402
           },
           "embed": {
             "clicks": 1,
@@ -1781,11 +1781,11 @@
           },
           "about": {
             "clicks": 0,
-            "impressions": 11
+            "impressions": 10
           },
           "analytics": {
             "clicks": 0,
-            "impressions": 1170
+            "impressions": 1161
           },
           "articles": {
             "clicks": 0,
@@ -1797,11 +1797,11 @@
           },
           "compliance-calendar": {
             "clicks": 0,
-            "impressions": 46
+            "impressions": 33
           },
           "contributor-guide": {
             "clicks": 0,
-            "impressions": 2
+            "impressions": 3
           },
           "cookies": {
             "clicks": 0,
@@ -1825,15 +1825,15 @@
           },
           "guide": {
             "clicks": 0,
-            "impressions": 14
+            "impressions": 16
           },
           "index.php": {
             "clicks": 0,
-            "impressions": 238
+            "impressions": 255
           },
           "latest": {
             "clicks": 0,
-            "impressions": 3
+            "impressions": 2
           },
           "living": {
             "clicks": 0,
@@ -1861,7 +1861,7 @@
           },
           "understand": {
             "clicks": 0,
-            "impressions": 39
+            "impressions": 40
           },
           "workspace": {
             "clicks": 0,
@@ -1873,115 +1873,115 @@
         "byCategory": {
           "money-daily-life": {
             "clicks": 91,
-            "impressions": 4116
+            "impressions": 4115
           },
           "arts-culture": {
             "clicks": 210,
-            "impressions": 8962
+            "impressions": 8953
           },
           "transport": {
             "clicks": 82,
-            "impressions": 3409
+            "impressions": 3403
+          },
+          "government": {
+            "clicks": 92,
+            "impressions": 3408
           },
           "settling-in": {
             "clicks": 88,
-            "impressions": 2436
-          },
-          "government": {
-            "clicks": 91,
-            "impressions": 3389
+            "impressions": 2437
           },
           "environment": {
             "clicks": 54,
-            "impressions": 2477
+            "impressions": 2444
           },
           "international": {
             "clicks": 36,
-            "impressions": 3285
+            "impressions": 3282
           },
           "malaysia": {
             "clicks": 164,
-            "impressions": 14442
+            "impressions": 14499
           },
           "healthcare": {
             "clicks": 70,
-            "impressions": 1406
+            "impressions": 1397
           },
           "taxation": {
             "clicks": 88,
-            "impressions": 2254
+            "impressions": 2249
           },
           "energy": {
             "clicks": 41,
-            "impressions": 1146
+            "impressions": 1136
           },
           "business": {
             "clicks": 89,
-            "impressions": 2412
+            "impressions": 2400
           },
           "industries": {
             "clicks": 82,
-            "impressions": 2903
+            "impressions": 2908
           },
           "law": {
             "clicks": 63,
-            "impressions": 1045
+            "impressions": 1048
           },
           "agriculture": {
             "clicks": 24,
-            "impressions": 1175
+            "impressions": 1148
           },
           "tourism": {
             "clicks": 30,
-            "impressions": 1682
+            "impressions": 1667
           },
           "accounting": {
             "clicks": 20,
-            "impressions": 347
+            "impressions": 343
           },
           "education": {
-            "clicks": 43,
-            "impressions": 1026
+            "clicks": 44,
+            "impressions": 1032
           },
           "employment": {
             "clicks": 35,
-            "impressions": 1318
+            "impressions": 1316
           },
           "states": {
             "clicks": 14,
-            "impressions": 801
+            "impressions": 795
           },
           "finance": {
             "clicks": 11,
-            "impressions": 508
+            "impressions": 506
           },
           "food-lifestyle": {
             "clicks": 114,
-            "impressions": 8375
+            "impressions": 8390
           },
           "glossary": {
             "clicks": 50,
-            "impressions": 2778
+            "impressions": 2783
           },
           "public-safety": {
             "clicks": 27,
-            "impressions": 919
+            "impressions": 920
           },
           "technology": {
             "clicks": 17,
-            "impressions": 459
+            "impressions": 457
+          },
+          "companies": {
+            "clicks": 17,
+            "impressions": 1829
           },
           "sports": {
             "clicks": 19,
-            "impressions": 1667
-          },
-          "companies": {
-            "clicks": 16,
-            "impressions": 1826
+            "impressions": 1662
           },
           "company-secretary": {
             "clicks": 18,
-            "impressions": 399
+            "impressions": 390
           },
           "cost-of-living": {
             "clicks": 11,
@@ -1989,15 +1989,15 @@
           },
           "economy": {
             "clicks": 25,
-            "impressions": 1530
+            "impressions": 1527
           },
           "property": {
             "clicks": 11,
-            "impressions": 392
+            "impressions": 390
           },
           "audit": {
             "clicks": 5,
-            "impressions": 256
+            "impressions": 255
           },
           "about": {
             "clicks": 1,
@@ -2055,10 +2055,6 @@
             "clicks": 0,
             "impressions": 8
           },
-          "donate": {
-            "clicks": 0,
-            "impressions": 1
-          },
           "elections": {
             "clicks": 0,
             "impressions": 10
@@ -2097,7 +2093,7 @@
           },
           "start": {
             "clicks": 0,
-            "impressions": 8
+            "impressions": 7
           },
           "terms": {
             "clicks": 0,
@@ -2125,99 +2121,99 @@
         "byCategory": {
           "settling-in": {
             "clicks": 189,
-            "impressions": 13453
+            "impressions": 13473
           },
           "money-daily-life": {
             "clicks": 100,
-            "impressions": 11881
+            "impressions": 11890
           },
           "government": {
             "clicks": 98,
-            "impressions": 124405
+            "impressions": 124445
           },
           "malaysia": {
             "clicks": 129,
-            "impressions": 47427
+            "impressions": 47451
           },
           "law": {
             "clicks": 112,
-            "impressions": 5542
+            "impressions": 5573
           },
           "taxation": {
             "clicks": 97,
-            "impressions": 5454
+            "impressions": 5480
           },
           "employment": {
             "clicks": 95,
-            "impressions": 8920
+            "impressions": 8933
           },
           "education": {
             "clicks": 51,
-            "impressions": 7219
+            "impressions": 7230
           },
           "public-safety": {
             "clicks": 35,
-            "impressions": 3050
+            "impressions": 3051
           },
           "companies": {
             "clicks": 55,
-            "impressions": 31510
+            "impressions": 31522
           },
           "states": {
             "clicks": 39,
-            "impressions": 16127
+            "impressions": 16143
           },
           "transport": {
             "clicks": 60,
-            "impressions": 7000
+            "impressions": 7006
           },
           "energy": {
             "clicks": 18,
-            "impressions": 1300
+            "impressions": 1301
           },
           "environment": {
             "clicks": 32,
-            "impressions": 1449
+            "impressions": 1455
           },
           "finance": {
             "clicks": 23,
-            "impressions": 1865
+            "impressions": 1867
           },
           "economy": {
             "clicks": 49,
-            "impressions": 3998
+            "impressions": 4001
           },
           "glossary": {
             "clicks": 44,
-            "impressions": 11816
+            "impressions": 11852
           },
           "healthcare": {
             "clicks": 41,
-            "impressions": 3056
+            "impressions": 3066
           },
           "tourism": {
             "clicks": 20,
-            "impressions": 3903
+            "impressions": 3905
           },
           "industries": {
             "clicks": 46,
-            "impressions": 4621
+            "impressions": 4625
           },
           "arts-culture": {
             "clicks": 87,
-            "impressions": 21031
+            "impressions": 21061
           },
           "cost-of-living": {
             "clicks": 11,
-            "impressions": 2782
+            "impressions": 2786
           },
           "food-lifestyle": {
             "clicks": 72,
-            "impressions": 28568
+            "impressions": 28610
           },
           "international": {
             "clicks": 13,
-            "impressions": 1198
+            "impressions": 1200
           },
           "property": {
             "clicks": 14,
@@ -2225,11 +2221,11 @@
           },
           "business": {
             "clicks": 52,
-            "impressions": 4549
+            "impressions": 4552
           },
           "sports": {
             "clicks": 9,
-            "impressions": 7700
+            "impressions": 7701
           },
           "about": {
             "clicks": 2,
@@ -2241,19 +2237,19 @@
           },
           "audit": {
             "clicks": 4,
-            "impressions": 1484
+            "impressions": 1485
           },
           "company-secretary": {
             "clicks": 11,
-            "impressions": 881
+            "impressions": 882
           },
           "technology": {
             "clicks": 9,
-            "impressions": 877
+            "impressions": 881
           },
           "accounting": {
             "clicks": 6,
-            "impressions": 264
+            "impressions": 265
           },
           "donate": {
             "clicks": 1,
@@ -2332,40 +2328,40 @@
       "th": {
         "byCategory": {
           "arts-culture": {
-            "clicks": 257,
-            "impressions": 15334
+            "clicks": 256,
+            "impressions": 15367
           },
           "settling-in": {
             "clicks": 177,
-            "impressions": 6448
+            "impressions": 6432
           },
           "business": {
-            "clicks": 107,
-            "impressions": 4061
+            "clicks": 106,
+            "impressions": 4030
           },
           "public-safety": {
-            "clicks": 58,
+            "clicks": 59,
             "impressions": 1603
           },
           "healthcare": {
             "clicks": 69,
-            "impressions": 2114
+            "impressions": 2116
           },
           "education": {
             "clicks": 54,
-            "impressions": 2247
+            "impressions": 2250
           },
           "law": {
             "clicks": 45,
-            "impressions": 1153
+            "impressions": 1156
           },
           "employment": {
             "clicks": 55,
-            "impressions": 2635
+            "impressions": 2636
           },
           "malaysia": {
-            "clicks": 126,
-            "impressions": 18036
+            "clicks": 125,
+            "impressions": 18042
           },
           "money-daily-life": {
             "clicks": 34,
@@ -2373,15 +2369,15 @@
           },
           "property": {
             "clicks": 27,
-            "impressions": 1213
+            "impressions": 1212
           },
           "transport": {
             "clicks": 53,
-            "impressions": 2558
+            "impressions": 2562
           },
           "government": {
             "clicks": 76,
-            "impressions": 4002
+            "impressions": 4015
           },
           "companies": {
             "clicks": 37,
@@ -2389,31 +2385,31 @@
           },
           "economy": {
             "clicks": 36,
-            "impressions": 1215
+            "impressions": 1218
           },
           "food-lifestyle": {
             "clicks": 102,
-            "impressions": 10325
+            "impressions": 10345
           },
           "energy": {
             "clicks": 20,
             "impressions": 436
           },
           "taxation": {
-            "clicks": 55,
-            "impressions": 1676
+            "clicks": 54,
+            "impressions": 1675
           },
           "glossary": {
             "clicks": 41,
-            "impressions": 4503
+            "impressions": 4504
           },
           "industries": {
             "clicks": 50,
-            "impressions": 2510
+            "impressions": 2509
           },
           "international": {
             "clicks": 19,
-            "impressions": 1069
+            "impressions": 1071
           },
           "agriculture": {
             "clicks": 18,
@@ -2421,39 +2417,39 @@
           },
           "sports": {
             "clicks": 17,
-            "impressions": 3145
+            "impressions": 3141
           },
           "cost-of-living": {
             "clicks": 11,
-            "impressions": 974
+            "impressions": 975
           },
           "environment": {
             "clicks": 9,
-            "impressions": 429
+            "impressions": 450
           },
           "states": {
             "clicks": 16,
-            "impressions": 3204
+            "impressions": 3198
           },
           "company-secretary": {
             "clicks": 9,
-            "impressions": 212
+            "impressions": 213
           },
           "finance": {
             "clicks": 13,
-            "impressions": 491
+            "impressions": 492
           },
           "tourism": {
             "clicks": 21,
-            "impressions": 1596
+            "impressions": 1597
           },
           "audit": {
             "clicks": 4,
-            "impressions": 341
+            "impressions": 340
           },
           "accounting": {
             "clicks": 5,
-            "impressions": 285
+            "impressions": 284
           },
           "llms": {
             "clicks": 1,
@@ -2469,7 +2465,7 @@
           },
           "analytics": {
             "clicks": 0,
-            "impressions": 82
+            "impressions": 78
           },
           "articles": {
             "clicks": 0,
@@ -2482,6 +2478,10 @@
           "contribute": {
             "clicks": 0,
             "impressions": 3
+          },
+          "contributor-guide": {
+            "clicks": 0,
+            "impressions": 1
           },
           "contributors": {
             "clicks": 0,
@@ -2497,7 +2497,7 @@
           },
           "donate": {
             "clicks": 0,
-            "impressions": 2
+            "impressions": 1
           },
           "eat-drink-play": {
             "clicks": 0,
@@ -2561,11 +2561,11 @@
         "byCategory": {
           "settling-in": {
             "clicks": 92,
-            "impressions": 5917
+            "impressions": 5926
           },
           "law": {
             "clicks": 32,
-            "impressions": 829
+            "impressions": 835
           },
           "education": {
             "clicks": 36,
@@ -2573,7 +2573,7 @@
           },
           "government": {
             "clicks": 65,
-            "impressions": 4391
+            "impressions": 4395
           },
           "finance": {
             "clicks": 16,
@@ -2585,31 +2585,31 @@
           },
           "glossary": {
             "clicks": 21,
-            "impressions": 769
+            "impressions": 778
           },
           "property": {
             "clicks": 12,
-            "impressions": 597
+            "impressions": 598
           },
           "employment": {
             "clicks": 18,
-            "impressions": 1830
+            "impressions": 1833
           },
           "malaysia": {
             "clicks": 63,
-            "impressions": 19033
+            "impressions": 19044
           },
           "food-lifestyle": {
             "clicks": 36,
-            "impressions": 4527
+            "impressions": 4547
           },
           "arts-culture": {
             "clicks": 37,
-            "impressions": 4917
+            "impressions": 4923
           },
           "audit": {
             "clicks": 12,
-            "impressions": 97
+            "impressions": 98
           },
           "companies": {
             "clicks": 14,
@@ -2621,11 +2621,11 @@
           },
           "industries": {
             "clicks": 41,
-            "impressions": 2553
+            "impressions": 2556
           },
           "states": {
             "clicks": 7,
-            "impressions": 1113
+            "impressions": 1116
           },
           "tourism": {
             "clicks": 12,
@@ -2649,11 +2649,11 @@
           },
           "environment": {
             "clicks": 10,
-            "impressions": 554
+            "impressions": 555
           },
           "international": {
             "clicks": 7,
-            "impressions": 524
+            "impressions": 525
           },
           "public-safety": {
             "clicks": 10,
@@ -2665,7 +2665,7 @@
           },
           "cost-of-living": {
             "clicks": 3,
-            "impressions": 366
+            "impressions": 367
           },
           "money-daily-life": {
             "clicks": 7,
@@ -2749,11 +2749,11 @@
         "byCategory": {
           "public-safety": {
             "clicks": 59,
-            "impressions": 1164
+            "impressions": 1166
           },
           "settling-in": {
             "clicks": 109,
-            "impressions": 3712
+            "impressions": 3719
           },
           "transport": {
             "clicks": 43,
@@ -2761,11 +2761,11 @@
           },
           "malaysia": {
             "clicks": 97,
-            "impressions": 43691
+            "impressions": 43702
           },
           "government": {
             "clicks": 76,
-            "impressions": 5617
+            "impressions": 5629
           },
           "money-daily-life": {
             "clicks": 28,
@@ -2773,23 +2773,27 @@
           },
           "industries": {
             "clicks": 57,
-            "impressions": 1656
+            "impressions": 1657
           },
           "economy": {
             "clicks": 39,
-            "impressions": 1606
+            "impressions": 1607
           },
           "arts-culture": {
             "clicks": 93,
-            "impressions": 6656
+            "impressions": 6662
           },
           "international": {
             "clicks": 26,
-            "impressions": 1097
+            "impressions": 1098
           },
           "employment": {
             "clicks": 51,
             "impressions": 2496
+          },
+          "law": {
+            "clicks": 40,
+            "impressions": 941
           },
           "property": {
             "clicks": 20,
@@ -2797,27 +2801,23 @@
           },
           "cost-of-living": {
             "clicks": 16,
-            "impressions": 849
+            "impressions": 850
           },
           "food-lifestyle": {
             "clicks": 60,
-            "impressions": 9575
+            "impressions": 9586
           },
           "healthcare": {
             "clicks": 28,
-            "impressions": 1213
-          },
-          "law": {
-            "clicks": 39,
-            "impressions": 924
+            "impressions": 1214
           },
           "taxation": {
             "clicks": 34,
-            "impressions": 2202
+            "impressions": 2204
           },
           "education": {
             "clicks": 22,
-            "impressions": 842
+            "impressions": 843
           },
           "finance": {
             "clicks": 14,
@@ -2825,7 +2825,7 @@
           },
           "glossary": {
             "clicks": 17,
-            "impressions": 1723
+            "impressions": 1729
           },
           "tourism": {
             "clicks": 13,
@@ -2833,11 +2833,11 @@
           },
           "business": {
             "clicks": 35,
-            "impressions": 4509
+            "impressions": 4512
           },
           "companies": {
             "clicks": 20,
-            "impressions": 12508
+            "impressions": 12511
           },
           "energy": {
             "clicks": 11,
@@ -2853,11 +2853,11 @@
           },
           "environment": {
             "clicks": 6,
-            "impressions": 228
+            "impressions": 229
           },
           "sports": {
             "clicks": 7,
-            "impressions": 4695
+            "impressions": 4696
           },
           "states": {
             "clicks": 7,
@@ -2865,7 +2865,7 @@
           },
           "technology": {
             "clicks": 8,
-            "impressions": 717
+            "impressions": 962
           },
           "audit": {
             "clicks": 1,
@@ -2873,7 +2873,7 @@
           },
           "company-secretary": {
             "clicks": 3,
-            "impressions": 762
+            "impressions": 764
           },
           "donate": {
             "clicks": 1,
@@ -2933,7 +2933,7 @@
           },
           "guide": {
             "clicks": 0,
-            "impressions": 104
+            "impressions": 106
           },
           "latest": {
             "clicks": 0,
@@ -2993,23 +2993,23 @@
         "byCategory": {
           "technology": {
             "clicks": 18,
-            "impressions": 447
+            "impressions": 448
           },
           "arts-culture": {
             "clicks": 68,
-            "impressions": 3954
+            "impressions": 3956
           },
           "food-lifestyle": {
             "clicks": 39,
-            "impressions": 3341
+            "impressions": 3345
           },
           "economy": {
             "clicks": 31,
-            "impressions": 861
+            "impressions": 862
           },
           "energy": {
             "clicks": 15,
-            "impressions": 338
+            "impressions": 337
           },
           "taxation": {
             "clicks": 42,
@@ -3017,11 +3017,11 @@
           },
           "industries": {
             "clicks": 62,
-            "impressions": 1499
+            "impressions": 1495
           },
           "malaysia": {
-            "clicks": 53,
-            "impressions": 9197
+            "clicks": 52,
+            "impressions": 9170
           },
           "settling-in": {
             "clicks": 34,
@@ -3029,39 +3029,39 @@
           },
           "business": {
             "clicks": 43,
-            "impressions": 1497
+            "impressions": 1512
           },
           "environment": {
-            "clicks": 26,
-            "impressions": 676
+            "clicks": 25,
+            "impressions": 670
           },
           "money-daily-life": {
             "clicks": 9,
-            "impressions": 294
+            "impressions": 293
           },
           "property": {
             "clicks": 14,
-            "impressions": 319
+            "impressions": 320
           },
           "public-safety": {
             "clicks": 23,
-            "impressions": 428
+            "impressions": 429
           },
           "transport": {
-            "clicks": 30,
-            "impressions": 2186
+            "clicks": 29,
+            "impressions": 2170
           },
           "employment": {
             "clicks": 22,
-            "impressions": 1060
+            "impressions": 1053
           },
           "glossary": {
             "clicks": 11,
-            "impressions": 1311
+            "impressions": 1310
           },
           "audit": {
             "clicks": 4,
-            "impressions": 202
+            "impressions": 203
           },
           "education": {
             "clicks": 11,
@@ -3069,15 +3069,15 @@
           },
           "finance": {
             "clicks": 8,
-            "impressions": 176
+            "impressions": 175
           },
           "government": {
-            "clicks": 44,
-            "impressions": 1879
+            "clicks": 43,
+            "impressions": 1878
           },
           "healthcare": {
             "clicks": 16,
-            "impressions": 395
+            "impressions": 396
           },
           "agriculture": {
             "clicks": 7,
@@ -3089,11 +3089,11 @@
           },
           "international": {
             "clicks": 13,
-            "impressions": 812
+            "impressions": 817
           },
           "tourism": {
             "clicks": 10,
-            "impressions": 736
+            "impressions": 730
           },
           "accounting": {
             "clicks": 2,
@@ -3101,19 +3101,19 @@
           },
           "company-secretary": {
             "clicks": 4,
-            "impressions": 389
+            "impressions": 386
           },
           "cost-of-living": {
             "clicks": 4,
-            "impressions": 462
+            "impressions": 463
           },
           "doing-business": {
             "clicks": 1,
-            "impressions": 11
+            "impressions": 10
           },
           "law": {
             "clicks": 5,
-            "impressions": 447
+            "impressions": 449
           },
           "sports": {
             "clicks": 4,
@@ -3121,11 +3121,11 @@
           },
           "states": {
             "clicks": 3,
-            "impressions": 394
+            "impressions": 395
           },
           "about": {
             "clicks": 0,
-            "impressions": 3
+            "impressions": 2
           },
           "analytics": {
             "clicks": 0,
@@ -3145,7 +3145,7 @@
           },
           "contribute": {
             "clicks": 0,
-            "impressions": 7
+            "impressions": 4
           },
           "contributors": {
             "clicks": 0,
@@ -3161,7 +3161,7 @@
           },
           "donate": {
             "clicks": 0,
-            "impressions": 2
+            "impressions": 1
           },
           "eat-drink-play": {
             "clicks": 0,
@@ -3173,23 +3173,15 @@
           },
           "explore": {
             "clicks": 0,
-            "impressions": 3
+            "impressions": 1
           },
           "faq": {
             "clicks": 0,
             "impressions": 2
           },
-          "graph": {
-            "clicks": 0,
-            "impressions": 5
-          },
           "guide": {
             "clicks": 0,
-            "impressions": 26
-          },
-          "living": {
-            "clicks": 0,
-            "impressions": 1
+            "impressions": 27
           },
           "llms": {
             "clicks": 0,
@@ -3209,7 +3201,7 @@
           },
           "start": {
             "clicks": 0,
-            "impressions": 9
+            "impressions": 8
           },
           "tools": {
             "clicks": 0,
@@ -3225,7 +3217,7 @@
         "byCategory": {
           "malaysia": {
             "clicks": 56,
-            "impressions": 137631
+            "impressions": 137681
           },
           "international": {
             "clicks": 14,
@@ -3233,7 +3225,7 @@
           },
           "arts-culture": {
             "clicks": 47,
-            "impressions": 29074
+            "impressions": 29101
           },
           "business": {
             "clicks": 13,
@@ -3241,19 +3233,19 @@
           },
           "environment": {
             "clicks": 9,
-            "impressions": 567
+            "impressions": 569
           },
           "glossary": {
             "clicks": 11,
-            "impressions": 5308
+            "impressions": 5309
           },
           "government": {
             "clicks": 21,
-            "impressions": 3943
+            "impressions": 3945
           },
           "company-secretary": {
             "clicks": 5,
-            "impressions": 180
+            "impressions": 181
           },
           "education": {
             "clicks": 8,
@@ -3265,7 +3257,7 @@
           },
           "food-lifestyle": {
             "clicks": 31,
-            "impressions": 13657
+            "impressions": 13662
           },
           "healthcare": {
             "clicks": 7,
@@ -3273,7 +3265,7 @@
           },
           "industries": {
             "clicks": 26,
-            "impressions": 1531
+            "impressions": 1533
           },
           "settling-in": {
             "clicks": 11,
@@ -3281,7 +3273,7 @@
           },
           "agriculture": {
             "clicks": 3,
-            "impressions": 987
+            "impressions": 988
           },
           "economy": {
             "clicks": 13,
@@ -3297,7 +3289,7 @@
           },
           "law": {
             "clicks": 7,
-            "impressions": 644
+            "impressions": 646
           },
           "public-safety": {
             "clicks": 3,
@@ -3305,7 +3297,7 @@
           },
           "taxation": {
             "clicks": 3,
-            "impressions": 483
+            "impressions": 486
           },
           "tourism": {
             "clicks": 10,
@@ -3321,7 +3313,7 @@
           },
           "companies": {
             "clicks": 2,
-            "impressions": 19649
+            "impressions": 19652
           },
           "cost-of-living": {
             "clicks": 1,
@@ -3345,7 +3337,7 @@
           },
           "states": {
             "clicks": 1,
-            "impressions": 1042
+            "impressions": 1043
           },
           "technology": {
             "clicks": 1,
@@ -3441,15 +3433,15 @@
         "byCategory": {
           "employment": {
             "clicks": 18,
-            "impressions": 1727
+            "impressions": 1730
           },
           "malaysia": {
             "clicks": 16,
-            "impressions": 3814
+            "impressions": 3815
           },
           "arts-culture": {
             "clicks": 11,
-            "impressions": 1372
+            "impressions": 1379
           },
           "settling-in": {
             "clicks": 6,
@@ -3461,11 +3453,11 @@
           },
           "business": {
             "clicks": 5,
-            "impressions": 325
+            "impressions": 327
           },
           "food-lifestyle": {
             "clicks": 5,
-            "impressions": 1227
+            "impressions": 1231
           },
           "government": {
             "clicks": 8,
@@ -3477,7 +3469,7 @@
           },
           "llms": {
             "clicks": 2,
-            "impressions": 561
+            "impressions": 562
           },
           "companies": {
             "clicks": 2,
@@ -3493,7 +3485,7 @@
           },
           "economy": {
             "clicks": 3,
-            "impressions": 573
+            "impressions": 576
           },
           "glossary": {
             "clicks": 2,
@@ -3505,11 +3497,11 @@
           },
           "industries": {
             "clicks": 7,
-            "impressions": 741
+            "impressions": 751
           },
           "public-safety": {
             "clicks": 1,
-            "impressions": 140
+            "impressions": 142
           },
           "sports": {
             "clicks": 1,
@@ -3521,7 +3513,7 @@
           },
           "taxation": {
             "clicks": 2,
-            "impressions": 126
+            "impressions": 127
           },
           "technology": {
             "clicks": 1,
@@ -3569,7 +3561,7 @@
           },
           "education": {
             "clicks": 0,
-            "impressions": 352
+            "impressions": 353
           },
           "energy": {
             "clicks": 0,
@@ -3597,7 +3589,7 @@
           },
           "property": {
             "clicks": 0,
-            "impressions": 92
+            "impressions": 93
           },
           "tools": {
             "clicks": 0,
@@ -3633,11 +3625,11 @@
           },
           "arts-culture": {
             "clicks": 46,
-            "impressions": 12097
+            "impressions": 12110
           },
           "malaysia": {
             "clicks": 41,
-            "impressions": 32723
+            "impressions": 32737
           },
           "education": {
             "clicks": 11,
@@ -3648,20 +3640,20 @@
             "impressions": 430
           },
           "food-lifestyle": {
-            "clicks": 32,
-            "impressions": 7143
+            "clicks": 33,
+            "impressions": 7147
           },
           "government": {
             "clicks": 18,
-            "impressions": 2162
+            "impressions": 2164
           },
           "healthcare": {
             "clicks": 7,
-            "impressions": 506
+            "impressions": 507
           },
           "public-safety": {
             "clicks": 10,
-            "impressions": 453
+            "impressions": 455
           },
           "energy": {
             "clicks": 10,
@@ -3681,7 +3673,7 @@
           },
           "companies": {
             "clicks": 6,
-            "impressions": 12696
+            "impressions": 12699
           },
           "money-daily-life": {
             "clicks": 5,
@@ -3693,11 +3685,11 @@
           },
           "taxation": {
             "clicks": 11,
-            "impressions": 393
+            "impressions": 395
           },
           "tourism": {
             "clicks": 6,
-            "impressions": 847
+            "impressions": 848
           },
           "audit": {
             "clicks": 1,
@@ -3713,15 +3705,15 @@
           },
           "employment": {
             "clicks": 4,
-            "impressions": 652
+            "impressions": 653
           },
           "finance": {
             "clicks": 1,
-            "impressions": 92
+            "impressions": 93
           },
           "glossary": {
             "clicks": 7,
-            "impressions": 1529
+            "impressions": 1530
           },
           "law": {
             "clicks": 3,
@@ -3757,7 +3749,7 @@
           },
           "doing-business": {
             "clicks": 0,
-            "impressions": 5
+            "impressions": 7
           },
           "eat-drink-play": {
             "clicks": 0,
@@ -3809,55 +3801,55 @@
         "byCategory": {
           "healthcare": {
             "clicks": 9,
-            "impressions": 129
+            "impressions": 128
           },
           "arts-culture": {
             "clicks": 36,
-            "impressions": 1628
+            "impressions": 1600
           },
           "public-safety": {
             "clicks": 6,
-            "impressions": 146
+            "impressions": 141
           },
           "employment": {
             "clicks": 9,
-            "impressions": 475
+            "impressions": 471
           },
           "food-lifestyle": {
             "clicks": 10,
-            "impressions": 1544
+            "impressions": 1543
           },
           "malaysia": {
             "clicks": 10,
-            "impressions": 2598
+            "impressions": 2465
           },
           "company-secretary": {
             "clicks": 4,
-            "impressions": 132
+            "impressions": 130
           },
           "cost-of-living": {
             "clicks": 5,
-            "impressions": 117
+            "impressions": 114
           },
           "economy": {
             "clicks": 3,
-            "impressions": 157
+            "impressions": 154
           },
           "glossary": {
             "clicks": 10,
-            "impressions": 650
+            "impressions": 641
           },
           "government": {
             "clicks": 10,
-            "impressions": 451
+            "impressions": 447
           },
           "industries": {
             "clicks": 7,
-            "impressions": 190
+            "impressions": 188
           },
           "settling-in": {
             "clicks": 14,
-            "impressions": 394
+            "impressions": 382
           },
           "transport": {
             "clicks": 5,
@@ -3865,7 +3857,7 @@
           },
           "accounting": {
             "clicks": 1,
-            "impressions": 78
+            "impressions": 77
           },
           "agriculture": {
             "clicks": 1,
@@ -3873,15 +3865,15 @@
           },
           "audit": {
             "clicks": 1,
-            "impressions": 37
+            "impressions": 38
           },
           "business": {
             "clicks": 6,
-            "impressions": 341
+            "impressions": 328
           },
           "education": {
             "clicks": 6,
-            "impressions": 229
+            "impressions": 226
           },
           "energy": {
             "clicks": 1,
@@ -3889,7 +3881,7 @@
           },
           "finance": {
             "clicks": 2,
-            "impressions": 45
+            "impressions": 44
           },
           "international": {
             "clicks": 1,
@@ -3897,31 +3889,31 @@
           },
           "law": {
             "clicks": 8,
-            "impressions": 612
+            "impressions": 609
           },
           "llms": {
             "clicks": 1,
-            "impressions": 1003
+            "impressions": 1004
           },
           "money-daily-life": {
             "clicks": 3,
-            "impressions": 138
+            "impressions": 135
           },
           "property": {
             "clicks": 4,
-            "impressions": 107
+            "impressions": 108
           },
           "sports": {
             "clicks": 1,
-            "impressions": 191
+            "impressions": 190
           },
           "states": {
             "clicks": 1,
-            "impressions": 252
+            "impressions": 240
           },
           "taxation": {
             "clicks": 2,
-            "impressions": 216
+            "impressions": 208
           },
           "technology": {
             "clicks": 1,
@@ -3929,7 +3921,7 @@
           },
           "tourism": {
             "clicks": 3,
-            "impressions": 330
+            "impressions": 328
           },
           "articles": {
             "clicks": 0,
@@ -3937,19 +3929,15 @@
           },
           "companies": {
             "clicks": 0,
-            "impressions": 327
+            "impressions": 326
           },
           "contributor-guide": {
             "clicks": 0,
             "impressions": 1
           },
-          "dashboard": {
-            "clicks": 0,
-            "impressions": 2
-          },
           "donate": {
             "clicks": 0,
-            "impressions": 2
+            "impressions": 1
           },
           "eat-drink-play": {
             "clicks": 0,
@@ -3957,7 +3945,7 @@
           },
           "environment": {
             "clicks": 0,
-            "impressions": 81
+            "impressions": 79
           },
           "guide": {
             "clicks": 0,
@@ -3992,7 +3980,7 @@
       {
         "query": "banjaran titiwangsa",
         "clicks": 11,
-        "impressions": 5383,
+        "impressions": 5379,
         "position": 11.3
       },
       {
@@ -4032,12 +4020,6 @@
         "position": 5.6
       },
       {
-        "query": "kpdn是什么部门",
-        "clicks": 9,
-        "impressions": 2796,
-        "position": 7.3
-      },
-      {
         "query": "sistem persekolahan di malaysia",
         "clicks": 9,
         "impressions": 62,
@@ -4046,7 +4028,7 @@
       {
         "query": "yes",
         "clicks": 9,
-        "impressions": 320,
+        "impressions": 317,
         "position": 8.5
       },
       {
@@ -4060,6 +4042,12 @@
         "clicks": 8,
         "impressions": 216,
         "position": 5.6
+      },
+      {
+        "query": "kpdn是什么部门",
+        "clicks": 8,
+        "impressions": 2737,
+        "position": 7.3
       },
       {
         "query": "negaraku.md",
@@ -4076,8 +4064,8 @@
       {
         "query": "dewan bahasa dan pustaka",
         "clicks": 7,
-        "impressions": 277,
-        "position": 12.6
+        "impressions": 274,
+        "position": 12.5
       },
       {
         "query": "duitnow",
@@ -4124,7 +4112,7 @@
       {
         "query": "contracts act 1950 (act 136) (malaysia)",
         "clicks": 6,
-        "impressions": 55,
+        "impressions": 56,
         "position": 5.7
       },
       {
@@ -4142,7 +4130,7 @@
       {
         "query": "sdn bhd",
         "clicks": 6,
-        "impressions": 1039,
+        "impressions": 1035,
         "position": 7.1
       },
       {
@@ -4166,7 +4154,7 @@
       {
         "query": "kpkt",
         "clicks": 5,
-        "impressions": 2684,
+        "impressions": 2682,
         "position": 5
       },
       {
@@ -4184,13 +4172,13 @@
       {
         "query": "perkara 4(1)",
         "clicks": 5,
-        "impressions": 80,
-        "position": 7.4
+        "impressions": 81,
+        "position": 7.5
       },
       {
         "query": "ya",
         "clicks": 5,
-        "impressions": 335,
+        "impressions": 331,
         "position": 7.4
       },
       {
@@ -4202,8 +4190,8 @@
       {
         "query": "马来西亚诈骗举报平台",
         "clicks": 5,
-        "impressions": 147,
-        "position": 7.8
+        "impressions": 145,
+        "position": 7.7
       },
       {
         "query": "akta pekerja gig 2025",
@@ -4220,7 +4208,7 @@
       {
         "query": "berhad",
         "clicks": 4,
-        "impressions": 1190,
+        "impressions": 1192,
         "position": 8.9
       },
       {
@@ -4256,7 +4244,7 @@
       {
         "query": "kenaikan cukai sek 107c(10)/(10a)",
         "clicks": 4,
-        "impressions": 983,
+        "impressions": 982,
         "position": 3.9
       },
       {
@@ -4268,8 +4256,8 @@
       {
         "query": "menteri besar in english",
         "clicks": 4,
-        "impressions": 939,
-        "position": 6.8
+        "impressions": 889,
+        "position": 6.7
       }
     ],
     "nearMisses": [
@@ -4359,7 +4347,7 @@
         "lang": "ms",
         "category": "malaysia",
         "clicks": 8,
-        "impressions": 5204,
+        "impressions": 5200,
         "ctr": 0.2,
         "position": 11.4
       },
@@ -4398,8 +4386,8 @@
         "page": "https://negaraku.md/zh/government/ministry-of-domestic-trade-kpdn/",
         "lang": "zh",
         "category": "government",
-        "clicks": 9,
-        "impressions": 2796,
+        "clicks": 8,
+        "impressions": 2737,
         "ctr": 0.3,
         "position": 7.3
       },
@@ -4559,7 +4547,7 @@
         "lang": "en",
         "category": "public-safety",
         "clicks": 1,
-        "impressions": 1065,
+        "impressions": 1066,
         "ctr": 0.1,
         "position": 9
       },
@@ -4569,7 +4557,7 @@
         "lang": "en",
         "category": "glossary",
         "clicks": 1,
-        "impressions": 1056,
+        "impressions": 1057,
         "ctr": 0.1,
         "position": 8.1
       },
@@ -4664,6 +4652,16 @@
         "position": 8.3
       },
       {
+        "query": "板面",
+        "page": "https://negaraku.md/zh/food-lifestyle/pan-mee/",
+        "lang": "zh",
+        "category": "food-lifestyle",
+        "clicks": 1,
+        "impressions": 821,
+        "ctr": 0.1,
+        "position": 9.3
+      },
+      {
         "query": "borang pk",
         "page": "https://negaraku.md/employment/retrenchment-malaysia/",
         "lang": "ms",
@@ -4674,14 +4672,14 @@
         "position": 6.5
       },
       {
-        "query": "板面",
-        "page": "https://negaraku.md/zh/food-lifestyle/pan-mee/",
-        "lang": "zh",
-        "category": "food-lifestyle",
-        "clicks": 1,
-        "impressions": 820,
-        "ctr": 0.1,
-        "position": 9.2
+        "query": "menteri besar in english",
+        "page": "https://negaraku.md/en/glossary/menteri-besar/",
+        "lang": "en",
+        "category": "glossary",
+        "clicks": 4,
+        "impressions": 797,
+        "ctr": 0.5,
+        "position": 6.5
       },
       {
         "query": "kpdn是什么",
@@ -4689,19 +4687,9 @@
         "lang": "zh",
         "category": "government",
         "clicks": 2,
-        "impressions": 815,
-        "ctr": 0.2,
-        "position": 7.4
-      },
-      {
-        "query": "menteri besar in english",
-        "page": "https://negaraku.md/en/glossary/menteri-besar/",
-        "lang": "en",
-        "category": "glossary",
-        "clicks": 4,
-        "impressions": 799,
-        "ctr": 0.5,
-        "position": 6.5
+        "impressions": 791,
+        "ctr": 0.3,
+        "position": 7.3
       },
       {
         "query": "curry mee",
@@ -4724,16 +4712,6 @@
         "position": 7.1
       },
       {
-        "query": "pdrm是什么",
-        "page": "https://negaraku.md/zh/government/pdrm/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 1,
-        "impressions": 736,
-        "ctr": 0.1,
-        "position": 6.7
-      },
-      {
         "query": "マレー連合州",
         "page": "https://negaraku.md/ja/malaysia/federated-unfederated-states/",
         "lang": "ja",
@@ -4752,6 +4730,16 @@
         "impressions": 723,
         "ctr": 0.4,
         "position": 9.1
+      },
+      {
+        "query": "pdrm是什么",
+        "page": "https://negaraku.md/zh/government/pdrm/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 1,
+        "impressions": 716,
+        "ctr": 0.1,
+        "position": 6.7
       },
       {
         "query": "minji bak kut teh",
@@ -4779,7 +4767,7 @@
         "lang": "en",
         "category": "glossary",
         "clicks": 0,
-        "impressions": 692,
+        "impressions": 693,
         "ctr": 0,
         "position": 8.5
       },
@@ -4789,7 +4777,7 @@
         "lang": "ms",
         "category": "states",
         "clicks": 1,
-        "impressions": 674,
+        "impressions": 671,
         "ctr": 0.1,
         "position": 7.8
       },
@@ -4824,16 +4812,6 @@
         "position": 7.6
       },
       {
-        "query": "what is pdrm",
-        "page": "https://negaraku.md/en/government/pdrm/",
-        "lang": "en",
-        "category": "government",
-        "clicks": 3,
-        "impressions": 644,
-        "ctr": 0.5,
-        "position": 7.2
-      },
-      {
         "query": "sdn bhd",
         "page": "https://negaraku.md/id/glossary/sdn-bhd/",
         "lang": "id",
@@ -4842,6 +4820,16 @@
         "impressions": 642,
         "ctr": 0.3,
         "position": 5.4
+      },
+      {
+        "query": "what is pdrm",
+        "page": "https://negaraku.md/en/government/pdrm/",
+        "lang": "en",
+        "category": "government",
+        "clicks": 3,
+        "impressions": 630,
+        "ctr": 0.5,
+        "position": 7.2
       },
       {
         "query": "negeri paling kecil di malaysia",
@@ -4939,9 +4927,9 @@
         "lang": "en",
         "category": "law",
         "clicks": 1,
-        "impressions": 541,
+        "impressions": 546,
         "ctr": 0.2,
-        "position": 6
+        "position": 6.1
       },
       {
         "query": "kenduri意思",
@@ -4952,16 +4940,6 @@
         "impressions": 535,
         "ctr": 0.2,
         "position": 5.2
-      },
-      {
-        "query": "kpkt是什么",
-        "page": "https://negaraku.md/zh/government/ministry-of-housing-local-government-kpkt/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 3,
-        "impressions": 534,
-        "ctr": 0.6,
-        "position": 6.7
       },
       {
         "query": "マレートラ",
@@ -4982,6 +4960,16 @@
         "impressions": 532,
         "ctr": 0,
         "position": 7
+      },
+      {
+        "query": "kpkt是什么",
+        "page": "https://negaraku.md/zh/government/ministry-of-housing-local-government-kpkt/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 3,
+        "impressions": 529,
+        "ctr": 0.6,
+        "position": 6.7
       },
       {
         "query": "997 電話番号",
@@ -5069,7 +5057,7 @@
         "lang": "zh",
         "category": "education",
         "clicks": 4,
-        "impressions": 472,
+        "impressions": 471,
         "ctr": 0.8,
         "position": 8.1
       },
@@ -5099,7 +5087,7 @@
         "lang": "ms",
         "category": "government",
         "clicks": 1,
-        "impressions": 455,
+        "impressions": 454,
         "ctr": 0.2,
         "position": 8.9
       },
@@ -5114,14 +5102,14 @@
         "position": 7.7
       },
       {
-        "query": "马来西亚历任首相",
-        "page": "https://negaraku.md/zh/government/prime-ministers-of-malaysia/",
-        "lang": "zh",
+        "query": "lhdn",
+        "page": "https://negaraku.md/id/government/lhdn/",
+        "lang": "id",
         "category": "government",
         "clicks": 3,
-        "impressions": 431,
+        "impressions": 429,
         "ctr": 0.7,
-        "position": 7.3
+        "position": 7.4
       },
       {
         "query": "7 chai",
@@ -5132,16 +5120,6 @@
         "impressions": 429,
         "ctr": 0,
         "position": 10.1
-      },
-      {
-        "query": "lhdn",
-        "page": "https://negaraku.md/id/government/lhdn/",
-        "lang": "id",
-        "category": "government",
-        "clicks": 3,
-        "impressions": 425,
-        "ctr": 0.7,
-        "position": 7.1
       },
       {
         "query": "mykad",
@@ -5162,16 +5140,6 @@
         "impressions": 421,
         "ctr": 0,
         "position": 7.7
-      },
-      {
-        "query": "pdrm是什么部门",
-        "page": "https://negaraku.md/zh/government/pdrm/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 2,
-        "impressions": 416,
-        "ctr": 0.5,
-        "position": 7.4
       },
       {
         "query": "ais kacang",
@@ -5224,6 +5192,16 @@
         "position": 7.8
       },
       {
+        "query": "pdrm是什么部门",
+        "page": "https://negaraku.md/zh/government/pdrm/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 2,
+        "impressions": 407,
+        "ctr": 0.5,
+        "position": 7.4
+      },
+      {
         "query": "claypot rice",
         "page": "https://negaraku.md/es/food-lifestyle/claypot-chicken-rice/",
         "lang": "es",
@@ -5252,6 +5230,16 @@
         "impressions": 394,
         "ctr": 0.3,
         "position": 6.9
+      },
+      {
+        "query": "马来西亚历任首相",
+        "page": "https://negaraku.md/zh/government/prime-ministers-of-malaysia/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 3,
+        "impressions": 393,
+        "ctr": 0.8,
+        "position": 7.2
       },
       {
         "query": "7-chai ipoh hor fun",
@@ -5299,7 +5287,7 @@
         "lang": "en",
         "category": "law",
         "clicks": 2,
-        "impressions": 376,
+        "impressions": 377,
         "ctr": 0.5,
         "position": 8.9
       },
@@ -5324,16 +5312,6 @@
         "position": 6.6
       },
       {
-        "query": "apa itu mcmc",
-        "page": "https://negaraku.md/government/mcmc-communications-multimedia-commission/",
-        "lang": "ms",
-        "category": "government",
-        "clicks": 0,
-        "impressions": 360,
-        "ctr": 0,
-        "position": 9.3
-      },
-      {
         "query": "wong mei kee",
         "page": "https://negaraku.md/id/food-lifestyle/wong-mei-kee/",
         "lang": "id",
@@ -5342,6 +5320,16 @@
         "impressions": 359,
         "ctr": 0.3,
         "position": 8.6
+      },
+      {
+        "query": "apa itu mcmc",
+        "page": "https://negaraku.md/government/mcmc-communications-multimedia-commission/",
+        "lang": "ms",
+        "category": "government",
+        "clicks": 0,
+        "impressions": 359,
+        "ctr": 0,
+        "position": 9.3
       },
       {
         "query": "muhibbah meaning",
@@ -5354,6 +5342,16 @@
         "position": 6.1
       },
       {
+        "query": "barisan nasional",
+        "page": "https://negaraku.md/id/malaysia/barisan-nasional/",
+        "lang": "id",
+        "category": "malaysia",
+        "clicks": 0,
+        "impressions": 351,
+        "ctr": 0,
+        "position": 7.4
+      },
+      {
         "query": "banjaran titiwangsa di mana",
         "page": "https://negaraku.md/malaysia/titiwangsa-range/",
         "lang": "ms",
@@ -5364,14 +5362,14 @@
         "position": 8.9
       },
       {
-        "query": "barisan nasional",
-        "page": "https://negaraku.md/id/malaysia/barisan-nasional/",
-        "lang": "id",
-        "category": "malaysia",
-        "clicks": 0,
-        "impressions": 350,
-        "ctr": 0,
-        "position": 7.3
+        "query": "christianity in malaysia",
+        "page": "https://negaraku.md/en/arts-culture/christianity-in-malaysia/",
+        "lang": "en",
+        "category": "arts-culture",
+        "clicks": 2,
+        "impressions": 348,
+        "ctr": 0.6,
+        "position": 5.5
       },
       {
         "query": "ais kacang",
@@ -5379,19 +5377,9 @@
         "lang": "en",
         "category": "food-lifestyle",
         "clicks": 0,
-        "impressions": 347,
+        "impressions": 348,
         "ctr": 0,
-        "position": 11.7
-      },
-      {
-        "query": "christianity in malaysia",
-        "page": "https://negaraku.md/en/arts-culture/christianity-in-malaysia/",
-        "lang": "en",
-        "category": "arts-culture",
-        "clicks": 2,
-        "impressions": 346,
-        "ctr": 0.6,
-        "position": 5.5
+        "position": 11.9
       },
       {
         "query": "perkara 3 perlembagaan persekutuan",
@@ -5449,9 +5437,9 @@
         "lang": "id",
         "category": "government",
         "clicks": 1,
-        "impressions": 326,
+        "impressions": 330,
         "ctr": 0.3,
-        "position": 7.4
+        "position": 7.3
       },
       {
         "query": "perkara 152",
@@ -5479,7 +5467,7 @@
         "lang": "ar",
         "category": "malaysia",
         "clicks": 1,
-        "impressions": 309,
+        "impressions": 310,
         "ctr": 0.3,
         "position": 12.4
       },
@@ -5492,16 +5480,6 @@
         "impressions": 305,
         "ctr": 0,
         "position": 8.3
-      },
-      {
-        "query": "cdl lesen是什么",
-        "page": "https://negaraku.md/zh/transport/driving-licence-malaysians/",
-        "lang": "zh",
-        "category": "transport",
-        "clicks": 1,
-        "impressions": 303,
-        "ctr": 0.3,
-        "position": 6.7
       },
       {
         "query": "kenaikan cukai sek 107c(9)",
@@ -5554,6 +5532,16 @@
         "position": 9.8
       },
       {
+        "query": "cdl lesen是什么",
+        "page": "https://negaraku.md/zh/transport/driving-licence-malaysians/",
+        "lang": "zh",
+        "category": "transport",
+        "clicks": 1,
+        "impressions": 294,
+        "ctr": 0.3,
+        "position": 6.7
+      },
+      {
         "query": "冬至2026马来西亚",
         "page": "https://negaraku.md/zh/arts-culture/winter-solstice-festival/",
         "lang": "zh",
@@ -5574,16 +5562,6 @@
         "position": 9.4
       },
       {
-        "query": "cp37",
-        "page": "https://negaraku.md/en/taxation/cp37-forms/",
-        "lang": "en",
-        "category": "taxation",
-        "clicks": 1,
-        "impressions": 284,
-        "ctr": 0.4,
-        "position": 8.4
-      },
-      {
         "query": "akta perhubungan perusahaan 1967",
         "page": "https://negaraku.md/law/industrial-relations-act-1967/",
         "lang": "ms",
@@ -5602,16 +5580,6 @@
         "impressions": 278,
         "ctr": 0.7,
         "position": 6.8
-      },
-      {
-        "query": "umur ismail sabri",
-        "page": "https://negaraku.md/malaysia/ismail-sabri-yaakob/",
-        "lang": "ms",
-        "category": "malaysia",
-        "clicks": 1,
-        "impressions": 274,
-        "ctr": 0.4,
-        "position": 8.6
       },
       {
         "query": "7chai",
@@ -5654,14 +5622,14 @@
         "position": 7.4
       },
       {
-        "query": "马来西亚退休年龄",
-        "page": "https://negaraku.md/zh/employment/minimum-retirement-age-malaysia/",
-        "lang": "zh",
-        "category": "employment",
+        "query": "cp37",
+        "page": "https://negaraku.md/en/taxation/cp37-forms/",
+        "lang": "en",
+        "category": "taxation",
         "clicks": 1,
-        "impressions": 265,
+        "impressions": 266,
         "ctr": 0.4,
-        "position": 7.5
+        "position": 8.4
       },
       {
         "query": "statutory declaration in malay",
@@ -5689,7 +5657,17 @@
         "lang": "en",
         "category": "public-safety",
         "clicks": 1,
-        "impressions": 258,
+        "impressions": 259,
+        "ctr": 0.4,
+        "position": 7.6
+      },
+      {
+        "query": "马来西亚退休年龄",
+        "page": "https://negaraku.md/zh/employment/minimum-retirement-age-malaysia/",
+        "lang": "zh",
+        "category": "employment",
+        "clicks": 1,
+        "impressions": 256,
         "ctr": 0.4,
         "position": 7.5
       },
@@ -5729,7 +5707,7 @@
         "lang": "ms",
         "category": "malaysia",
         "clicks": 1,
-        "impressions": 247,
+        "impressions": 245,
         "ctr": 0.4,
         "position": 10.5
       },
@@ -5774,6 +5752,16 @@
         "position": 6.6
       },
       {
+        "query": "umur ismail sabri",
+        "page": "https://negaraku.md/malaysia/ismail-sabri-yaakob/",
+        "lang": "ms",
+        "category": "malaysia",
+        "clicks": 1,
+        "impressions": 232,
+        "ctr": 0.4,
+        "position": 8.5
+      },
+      {
         "query": "maksud diwartakan",
         "page": "https://negaraku.md/glossary/warta-kerajaan/",
         "lang": "ms",
@@ -5784,16 +5772,6 @@
         "position": 5.9
       },
       {
-        "query": "red ic malaysia",
-        "page": "https://negaraku.md/en/settling-in/permanent-residency-malaysia/",
-        "lang": "en",
-        "category": "settling-in",
-        "clicks": 2,
-        "impressions": 230,
-        "ctr": 0.9,
-        "position": 9.3
-      },
-      {
         "query": "nsrc是什么",
         "page": "https://negaraku.md/zh/public-safety/national-scam-response-centre-nsrc/",
         "lang": "zh",
@@ -5802,6 +5780,26 @@
         "impressions": 229,
         "ctr": 0.9,
         "position": 8
+      },
+      {
+        "query": "red ic malaysia",
+        "page": "https://negaraku.md/en/settling-in/permanent-residency-malaysia/",
+        "lang": "en",
+        "category": "settling-in",
+        "clicks": 2,
+        "impressions": 229,
+        "ctr": 0.9,
+        "position": 9.2
+      },
+      {
+        "query": "michael jackson drink",
+        "page": "https://negaraku.md/en/food-lifestyle/michael-jackson/",
+        "lang": "en",
+        "category": "food-lifestyle",
+        "clicks": 1,
+        "impressions": 229,
+        "ctr": 0.4,
+        "position": 7.9
       },
       {
         "query": "ジャウィ文字",
@@ -5822,16 +5820,6 @@
         "impressions": 228,
         "ctr": 3.1,
         "position": 9.1
-      },
-      {
-        "query": "michael jackson drink",
-        "page": "https://negaraku.md/en/food-lifestyle/michael-jackson/",
-        "lang": "en",
-        "category": "food-lifestyle",
-        "clicks": 1,
-        "impressions": 228,
-        "ctr": 0.4,
-        "position": 7.6
       },
       {
         "query": "str 2026",
@@ -5944,6 +5932,16 @@
         "position": 8.2
       },
       {
+        "query": "does horlicks have caffeine",
+        "page": "https://negaraku.md/en/food-lifestyle/horlicks/",
+        "lang": "en",
+        "category": "food-lifestyle",
+        "clicks": 0,
+        "impressions": 214,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
         "query": "马来西亚国家原则",
         "page": "https://negaraku.md/zh/malaysia/rukun-negara/",
         "lang": "zh",
@@ -5964,16 +5962,6 @@
         "position": 6.5
       },
       {
-        "query": "does horlicks have caffeine",
-        "page": "https://negaraku.md/en/food-lifestyle/horlicks/",
-        "lang": "en",
-        "category": "food-lifestyle",
-        "clicks": 0,
-        "impressions": 213,
-        "ctr": 0,
-        "position": 8.2
-      },
-      {
         "query": "bujang valley",
         "page": "https://negaraku.md/fr/malaysia/bujang-valley/",
         "lang": "fr",
@@ -5982,6 +5970,16 @@
         "impressions": 212,
         "ctr": 0,
         "position": 5
+      },
+      {
+        "query": "banjaran titiwangsa kat mana",
+        "page": "https://negaraku.md/malaysia/titiwangsa-range/",
+        "lang": "ms",
+        "category": "malaysia",
+        "clicks": 0,
+        "impressions": 210,
+        "ctr": 0,
+        "position": 6.8
       },
       {
         "query": "peka b40",
@@ -6014,16 +6012,6 @@
         "position": 7.7
       },
       {
-        "query": "banjaran titiwangsa kat mana",
-        "page": "https://negaraku.md/malaysia/titiwangsa-range/",
-        "lang": "ms",
-        "category": "malaysia",
-        "clicks": 0,
-        "impressions": 205,
-        "ctr": 0,
-        "position": 6.9
-      },
-      {
         "query": "awesome char koay teow",
         "page": "https://negaraku.md/en/food-lifestyle/awesome-char-koay-teow/",
         "lang": "en",
@@ -6032,16 +6020,6 @@
         "impressions": 201,
         "ctr": 0,
         "position": 7.2
-      },
-      {
-        "query": "sukma 是什么",
-        "page": "https://negaraku.md/zh/sports/sukma-games/",
-        "lang": "zh",
-        "category": "sports",
-        "clicks": 1,
-        "impressions": 200,
-        "ctr": 0.5,
-        "position": 7
       },
       {
         "query": "char kway teow",
@@ -6094,22 +6072,12 @@
         "position": 7.5
       },
       {
-        "query": "akta imigresen 1959/63",
-        "page": "https://negaraku.md/law/immigration-act-1959-63/",
-        "lang": "ms",
-        "category": "law",
-        "clicks": 2,
-        "impressions": 195,
-        "ctr": 1,
-        "position": 8.6
-      },
-      {
         "query": "reid commission",
         "page": "https://negaraku.md/en/malaysia/reid-commission/",
         "lang": "en",
         "category": "malaysia",
         "clicks": 1,
-        "impressions": 195,
+        "impressions": 194,
         "ctr": 0.5,
         "position": 7.4
       },
@@ -6122,6 +6090,16 @@
         "impressions": 193,
         "ctr": 1.6,
         "position": 9.9
+      },
+      {
+        "query": "akta imigresen 1959/63",
+        "page": "https://negaraku.md/law/immigration-act-1959-63/",
+        "lang": "ms",
+        "category": "law",
+        "clicks": 2,
+        "impressions": 193,
+        "ctr": 1,
+        "position": 8.5
       },
       {
         "query": "milo dinosaur",
@@ -6159,19 +6137,9 @@
         "lang": "zh",
         "category": "malaysia",
         "clicks": 1,
-        "impressions": 190,
+        "impressions": 191,
         "ctr": 0.5,
         "position": 7.2
-      },
-      {
-        "query": "adun maksud",
-        "page": "https://negaraku.md/glossary/dewan-undangan-negeri/",
-        "lang": "ms",
-        "category": "glossary",
-        "clicks": 0,
-        "impressions": 190,
-        "ctr": 0,
-        "position": 9.6
       },
       {
         "query": "contract act",
@@ -6214,6 +6182,16 @@
         "position": 8.2
       },
       {
+        "query": "adun maksud",
+        "page": "https://negaraku.md/glossary/dewan-undangan-negeri/",
+        "lang": "ms",
+        "category": "glossary",
+        "clicks": 0,
+        "impressions": 188,
+        "ctr": 0,
+        "position": 9.6
+      },
+      {
         "query": "barisan nasional",
         "page": "https://negaraku.md/es/malaysia/barisan-nasional/",
         "lang": "es",
@@ -6234,6 +6212,16 @@
         "position": 5.1
       },
       {
+        "query": "aadk",
+        "page": "https://negaraku.md/en/government/national-anti-drugs-agency-aadk/",
+        "lang": "en",
+        "category": "government",
+        "clicks": 0,
+        "impressions": 185,
+        "ctr": 0,
+        "position": 8.8
+      },
+      {
         "query": "modal berbayar in english",
         "page": "https://negaraku.md/en/glossary/paid-up-capital/",
         "lang": "en",
@@ -6252,26 +6240,6 @@
         "impressions": 183,
         "ctr": 0.5,
         "position": 10.1
-      },
-      {
-        "query": "aadk",
-        "page": "https://negaraku.md/en/government/national-anti-drugs-agency-aadk/",
-        "lang": "en",
-        "category": "government",
-        "clicks": 0,
-        "impressions": 183,
-        "ctr": 0,
-        "position": 8.8
-      },
-      {
-        "query": "kpdn 是什么",
-        "page": "https://negaraku.md/zh/government/ministry-of-domestic-trade-kpdn/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 1,
-        "impressions": 179,
-        "ctr": 0.6,
-        "position": 6.9
       },
       {
         "query": "sime darby",
@@ -6312,6 +6280,16 @@
         "impressions": 177,
         "ctr": 0.6,
         "position": 8.2
+      },
+      {
+        "query": "kpdn 是什么",
+        "page": "https://negaraku.md/zh/government/ministry-of-domestic-trade-kpdn/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 1,
+        "impressions": 176,
+        "ctr": 0.6,
+        "position": 6.9
       },
       {
         "query": "akta keterangan 1950",
@@ -6394,16 +6372,6 @@
         "position": 6.4
       },
       {
-        "query": "akta 777",
-        "page": "https://negaraku.md/law/companies-act-2016/",
-        "lang": "ms",
-        "category": "law",
-        "clicks": 2,
-        "impressions": 171,
-        "ctr": 1.2,
-        "position": 6.1
-      },
-      {
         "query": "اللغة الملايوية",
         "page": "https://negaraku.md/ar/arts-culture/bahasa-melayu/",
         "lang": "ar",
@@ -6424,6 +6392,16 @@
         "position": 10.7
       },
       {
+        "query": "akta 777",
+        "page": "https://negaraku.md/law/companies-act-2016/",
+        "lang": "ms",
+        "category": "law",
+        "clicks": 2,
+        "impressions": 169,
+        "ctr": 1.2,
+        "position": 6.1
+      },
+      {
         "query": "sprm malaysia",
         "page": "https://negaraku.md/id/glossary/suruhanjaya-pencegahan-rasuah-malaysia/",
         "lang": "id",
@@ -6434,6 +6412,16 @@
         "position": 9.4
       },
       {
+        "query": "asam boi",
+        "page": "https://negaraku.md/en/food-lifestyle/asam-boi/",
+        "lang": "en",
+        "category": "food-lifestyle",
+        "clicks": 0,
+        "impressions": 168,
+        "ctr": 0,
+        "position": 6.7
+      },
+      {
         "query": "dewan rakyat",
         "page": "https://negaraku.md/en/glossary/dewan-rakyat/",
         "lang": "en",
@@ -6442,16 +6430,6 @@
         "impressions": 168,
         "ctr": 0,
         "position": 7.4
-      },
-      {
-        "query": "asam boi",
-        "page": "https://negaraku.md/en/food-lifestyle/asam-boi/",
-        "lang": "en",
-        "category": "food-lifestyle",
-        "clicks": 0,
-        "impressions": 167,
-        "ctr": 0,
-        "position": 6.7
       },
       {
         "query": "barli",
@@ -6494,6 +6472,16 @@
         "position": 8.7
       },
       {
+        "query": "central bank of malaysia",
+        "page": "https://negaraku.md/en/economy/bank-negara-malaysia/",
+        "lang": "en",
+        "category": "economy",
+        "clicks": 0,
+        "impressions": 163,
+        "ctr": 0,
+        "position": 5.5
+      },
+      {
         "query": "stamp act",
         "page": "https://negaraku.md/en/taxation/stamp-act-1949/",
         "lang": "en",
@@ -6502,16 +6490,6 @@
         "impressions": 162,
         "ctr": 1.2,
         "position": 9.9
-      },
-      {
-        "query": "central bank of malaysia",
-        "page": "https://negaraku.md/en/economy/bank-negara-malaysia/",
-        "lang": "en",
-        "category": "economy",
-        "clicks": 0,
-        "impressions": 162,
-        "ctr": 0,
-        "position": 5.6
       },
       {
         "query": "dewan negara",
@@ -6532,16 +6510,6 @@
         "impressions": 160,
         "ctr": 0,
         "position": 7.6
-      },
-      {
-        "query": "ipta是什么",
-        "page": "https://negaraku.md/zh/education/public-vs-private-universities/",
-        "lang": "zh",
-        "category": "education",
-        "clicks": 1,
-        "impressions": 159,
-        "ctr": 0.6,
-        "position": 5.1
       },
       {
         "query": "dbp",
@@ -6624,14 +6592,14 @@
         "position": 7.2
       },
       {
-        "query": "company resolutions in malaysia",
-        "page": "https://negaraku.md/en/company-secretary/special-resolution/",
-        "lang": "en",
-        "category": "company-secretary",
-        "clicks": 0,
-        "impressions": 154,
-        "ctr": 0,
-        "position": 19.7
+        "query": "ipta是什么",
+        "page": "https://negaraku.md/zh/education/public-vs-private-universities/",
+        "lang": "zh",
+        "category": "education",
+        "clicks": 1,
+        "impressions": 153,
+        "ctr": 0.7,
+        "position": 5
       },
       {
         "query": "jalan ipoh claypot chicken rice",
@@ -6654,6 +6622,16 @@
         "position": 6.9
       },
       {
+        "query": "company resolutions in malaysia",
+        "page": "https://negaraku.md/en/company-secretary/special-resolution/",
+        "lang": "en",
+        "category": "company-secretary",
+        "clicks": 0,
+        "impressions": 153,
+        "ctr": 0,
+        "position": 19.6
+      },
+      {
         "query": "langkasuka",
         "page": "https://negaraku.md/id/malaysia/langkasuka/",
         "lang": "id",
@@ -6672,16 +6650,6 @@
         "impressions": 151,
         "ctr": 0.7,
         "position": 7.9
-      },
-      {
-        "query": "马来西亚诈骗举报平台",
-        "page": "https://negaraku.md/zh/public-safety/how-to-report-a-scam-malaysia/",
-        "lang": "zh",
-        "category": "public-safety",
-        "clicks": 5,
-        "impressions": 149,
-        "ctr": 3.4,
-        "position": 7.8
       },
       {
         "query": "mmea malaysia",
@@ -6714,16 +6682,6 @@
         "position": 7.8
       },
       {
-        "query": "apm是什么",
-        "page": "https://negaraku.md/zh/public-safety/civil-defence-force-apm/",
-        "lang": "zh",
-        "category": "public-safety",
-        "clicks": 1,
-        "impressions": 148,
-        "ctr": 0.7,
-        "position": 7.4
-      },
-      {
         "query": "adat意思",
         "page": "https://negaraku.md/zh/glossary/adat/",
         "lang": "zh",
@@ -6732,6 +6690,26 @@
         "impressions": 148,
         "ctr": 0,
         "position": 7.2
+      },
+      {
+        "query": "马来西亚诈骗举报平台",
+        "page": "https://negaraku.md/zh/public-safety/how-to-report-a-scam-malaysia/",
+        "lang": "zh",
+        "category": "public-safety",
+        "clicks": 5,
+        "impressions": 147,
+        "ctr": 3.4,
+        "position": 7.8
+      },
+      {
+        "query": "apm是什么",
+        "page": "https://negaraku.md/zh/public-safety/civil-defence-force-apm/",
+        "lang": "zh",
+        "category": "public-safety",
+        "clicks": 1,
+        "impressions": 147,
+        "ctr": 0.7,
+        "position": 7.4
       },
       {
         "query": "kopi cham",
@@ -6774,6 +6752,16 @@
         "position": 7.8
       },
       {
+        "query": "bomba malaysia",
+        "page": "https://negaraku.md/en/government/fire-and-rescue-department-bomba/",
+        "lang": "en",
+        "category": "government",
+        "clicks": 0,
+        "impressions": 143,
+        "ctr": 0,
+        "position": 10
+      },
+      {
         "query": "rukun negara in english",
         "page": "https://negaraku.md/en/malaysia/rukun-negara/",
         "lang": "en",
@@ -6792,16 +6780,6 @@
         "impressions": 142,
         "ctr": 0.7,
         "position": 8.9
-      },
-      {
-        "query": "bomba malaysia",
-        "page": "https://negaraku.md/en/government/fire-and-rescue-department-bomba/",
-        "lang": "en",
-        "category": "government",
-        "clicks": 0,
-        "impressions": 142,
-        "ctr": 0,
-        "position": 9.8
       },
       {
         "query": "seksyen 24 akta kerja 1955",
@@ -6854,24 +6832,24 @@
         "position": 9.4
       },
       {
-        "query": "akta syarikat 2016",
-        "page": "https://negaraku.md/law/companies-act-2016/",
-        "lang": "ms",
-        "category": "law",
-        "clicks": 1,
-        "impressions": 137,
-        "ctr": 0.7,
-        "position": 9.9
-      },
-      {
-        "query": "pdrm 是什么",
-        "page": "https://negaraku.md/zh/government/pdrm/",
-        "lang": "zh",
+        "query": "department of social welfare malaysia",
+        "page": "https://negaraku.md/en/government/social-welfare-department-jkm/",
+        "lang": "en",
         "category": "government",
         "clicks": 1,
         "impressions": 137,
         "ctr": 0.7,
-        "position": 5.6
+        "position": 8.4
+      },
+      {
+        "query": "national land code 1965",
+        "page": "https://negaraku.md/en/law/national-land-code/",
+        "lang": "en",
+        "category": "law",
+        "clicks": 1,
+        "impressions": 137,
+        "ctr": 0.7,
+        "position": 8.8
       },
       {
         "query": "dewan undangan negeri in english",
@@ -6884,24 +6862,14 @@
         "position": 5.7
       },
       {
-        "query": "department of social welfare malaysia",
-        "page": "https://negaraku.md/en/government/social-welfare-department-jkm/",
-        "lang": "en",
-        "category": "government",
-        "clicks": 1,
-        "impressions": 136,
-        "ctr": 0.7,
-        "position": 8.3
-      },
-      {
-        "query": "national land code 1965",
-        "page": "https://negaraku.md/en/law/national-land-code/",
-        "lang": "en",
+        "query": "akta syarikat 2016",
+        "page": "https://negaraku.md/law/companies-act-2016/",
+        "lang": "ms",
         "category": "law",
         "clicks": 1,
         "impressions": 136,
         "ctr": 0.7,
-        "position": 8.8
+        "position": 9.9
       },
       {
         "query": "マレーシア シンガポール 関係",
@@ -6964,16 +6932,6 @@
         "position": 9
       },
       {
-        "query": "apa maksud mcmc",
-        "page": "https://negaraku.md/government/mcmc-communications-multimedia-commission/",
-        "lang": "ms",
-        "category": "government",
-        "clicks": 0,
-        "impressions": 134,
-        "ctr": 0,
-        "position": 9.1
-      },
-      {
         "query": "duitnow",
         "page": "https://negaraku.md/en/money-daily-life/duitnow-qr-payments/",
         "lang": "en",
@@ -6982,6 +6940,16 @@
         "impressions": 133,
         "ctr": 1.5,
         "position": 23.6
+      },
+      {
+        "query": "pdrm 是什么",
+        "page": "https://negaraku.md/zh/government/pdrm/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 1,
+        "impressions": 133,
+        "ctr": 0.8,
+        "position": 5.7
       },
       {
         "query": "말레이시아 총리",
@@ -7034,6 +7002,16 @@
         "position": 8.4
       },
       {
+        "query": "apa maksud mcmc",
+        "page": "https://negaraku.md/government/mcmc-communications-multimedia-commission/",
+        "lang": "ms",
+        "category": "government",
+        "clicks": 0,
+        "impressions": 130,
+        "ctr": 0,
+        "position": 9.1
+      },
+      {
         "query": "belacan adalah",
         "page": "https://negaraku.md/id/food-lifestyle/belacan/",
         "lang": "id",
@@ -7072,16 +7050,6 @@
         "impressions": 129,
         "ctr": 0,
         "position": 8.9
-      },
-      {
-        "query": "berapa lama jepun menjajah tanah melayu",
-        "page": "https://negaraku.md/malaysia/japanese-occupation/",
-        "lang": "ms",
-        "category": "malaysia",
-        "clicks": 0,
-        "impressions": 129,
-        "ctr": 0,
-        "position": 8.4
       },
       {
         "query": "air tebu in english",
@@ -7134,16 +7102,6 @@
         "position": 5.3
       },
       {
-        "query": "马来西亚首相任期",
-        "page": "https://negaraku.md/zh/government/prime-ministers-of-malaysia/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 1,
-        "impressions": 127,
-        "ctr": 0.8,
-        "position": 5.7
-      },
-      {
         "query": "asam pedas",
         "page": "https://negaraku.md/en/food-lifestyle/asam-pedas/",
         "lang": "en",
@@ -7152,6 +7110,26 @@
         "impressions": 127,
         "ctr": 0,
         "position": 11.2
+      },
+      {
+        "query": "berapa lama jepun menjajah tanah melayu",
+        "page": "https://negaraku.md/malaysia/japanese-occupation/",
+        "lang": "ms",
+        "category": "malaysia",
+        "clicks": 0,
+        "impressions": 127,
+        "ctr": 0,
+        "position": 8.4
+      },
+      {
+        "query": "buddhism in malaysia",
+        "page": "https://negaraku.md/en/arts-culture/buddhism-in-malaysia/",
+        "lang": "en",
+        "category": "arts-culture",
+        "clicks": 0,
+        "impressions": 127,
+        "ctr": 0,
+        "position": 7.7
       },
       {
         "query": "malaysia coast guard",
@@ -7172,16 +7150,6 @@
         "impressions": 126,
         "ctr": 0.8,
         "position": 9.1
-      },
-      {
-        "query": "buddhism in malaysia",
-        "page": "https://negaraku.md/en/arts-culture/buddhism-in-malaysia/",
-        "lang": "en",
-        "category": "arts-culture",
-        "clicks": 0,
-        "impressions": 126,
-        "ctr": 0,
-        "position": 7.8
       },
       {
         "query": "sumbangan tunai rahmah",
@@ -7244,6 +7212,26 @@
         "position": 12.7
       },
       {
+        "query": "barisan nasional",
+        "page": "https://negaraku.md/ko/malaysia/barisan-nasional/",
+        "lang": "ko",
+        "category": "malaysia",
+        "clicks": 0,
+        "impressions": 123,
+        "ctr": 0,
+        "position": 5.9
+      },
+      {
+        "query": "sekolah menengah cina",
+        "page": "https://negaraku.md/education/chinese-education-in-malaysia/",
+        "lang": "ms",
+        "category": "education",
+        "clicks": 2,
+        "impressions": 122,
+        "ctr": 1.6,
+        "position": 6.5
+      },
+      {
         "query": "nutmeg juice",
         "page": "https://negaraku.md/en/food-lifestyle/nutmeg-juice/",
         "lang": "en",
@@ -7304,16 +7292,6 @@
         "position": 8.4
       },
       {
-        "query": "barisan nasional",
-        "page": "https://negaraku.md/ko/malaysia/barisan-nasional/",
-        "lang": "ko",
-        "category": "malaysia",
-        "clicks": 0,
-        "impressions": 121,
-        "ctr": 0,
-        "position": 5.8
-      },
-      {
         "query": "agama hindu",
         "page": "https://negaraku.md/arts-culture/hinduism-in-malaysia/",
         "lang": "ms",
@@ -7332,6 +7310,16 @@
         "impressions": 120,
         "ctr": 0.8,
         "position": 6.3
+      },
+      {
+        "query": "马来西亚首相任期",
+        "page": "https://negaraku.md/zh/government/prime-ministers-of-malaysia/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 1,
+        "impressions": 120,
+        "ctr": 0.8,
+        "position": 5.9
       },
       {
         "query": "dewan negara",
@@ -7362,26 +7350,6 @@
         "impressions": 118,
         "ctr": 3.4,
         "position": 6.8
-      },
-      {
-        "query": "kpkt 是 什么 部门",
-        "page": "https://negaraku.md/zh/government/ministry-of-housing-local-government-kpkt/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 2,
-        "impressions": 118,
-        "ctr": 1.7,
-        "position": 5.7
-      },
-      {
-        "query": "sekolah menengah cina",
-        "page": "https://negaraku.md/education/chinese-education-in-malaysia/",
-        "lang": "ms",
-        "category": "education",
-        "clicks": 2,
-        "impressions": 118,
-        "ctr": 1.7,
-        "position": 6.5
       },
       {
         "query": "e-hailing 意味",
@@ -7494,6 +7462,16 @@
         "position": 6
       },
       {
+        "query": "kpkt 是 什么 部门",
+        "page": "https://negaraku.md/zh/government/ministry-of-housing-local-government-kpkt/",
+        "lang": "zh",
+        "category": "government",
+        "clicks": 2,
+        "impressions": 115,
+        "ctr": 1.7,
+        "position": 5.6
+      },
+      {
         "query": "apmm putrajaya",
         "page": "https://negaraku.md/public-safety/maritime-enforcement-agency-mmea/",
         "lang": "ms",
@@ -7542,6 +7520,16 @@
         "impressions": 114,
         "ctr": 0.9,
         "position": 5.1
+      },
+      {
+        "query": "sbp是什么",
+        "page": "https://negaraku.md/zh/education/mrsm-and-fully-residential-schools/",
+        "lang": "zh",
+        "category": "education",
+        "clicks": 1,
+        "impressions": 114,
+        "ctr": 0.9,
+        "position": 7.5
       },
       {
         "query": "anwar ibrahim",
@@ -7634,16 +7622,6 @@
         "position": 6.9
       },
       {
-        "query": "akta imigresen",
-        "page": "https://negaraku.md/law/immigration-act-1959-63/",
-        "lang": "ms",
-        "category": "law",
-        "clicks": 0,
-        "impressions": 111,
-        "ctr": 0,
-        "position": 9.7
-      },
-      {
         "query": "northwestern malaysia floods",
         "page": "https://negaraku.md/en/malaysia/monsoons/",
         "lang": "en",
@@ -7654,14 +7632,14 @@
         "position": 9
       },
       {
-        "query": "padu malaysia",
-        "page": "https://negaraku.md/en/cost-of-living/padu-central-database/",
-        "lang": "en",
-        "category": "cost-of-living",
-        "clicks": 1,
+        "query": "akta imigresen",
+        "page": "https://negaraku.md/law/immigration-act-1959-63/",
+        "lang": "ms",
+        "category": "law",
+        "clicks": 0,
         "impressions": 110,
-        "ctr": 0.9,
-        "position": 8.2
+        "ctr": 0,
+        "position": 9.5
       },
       {
         "query": "belacan",
@@ -7694,14 +7672,14 @@
         "position": 5.1
       },
       {
-        "query": "titiwangsa 山脉",
-        "page": "https://negaraku.md/zh/malaysia/titiwangsa-range/",
-        "lang": "zh",
-        "category": "malaysia",
+        "query": "padu malaysia",
+        "page": "https://negaraku.md/en/cost-of-living/padu-central-database/",
+        "lang": "en",
+        "category": "cost-of-living",
         "clicks": 1,
         "impressions": 109,
         "ctr": 0.9,
-        "position": 9.2
+        "position": 8.2
       },
       {
         "query": "ctim malaysia",
@@ -7714,14 +7692,14 @@
         "position": 9.1
       },
       {
-        "query": "dewan bahasa dan pustaka",
-        "page": "https://negaraku.md/en/arts-culture/dewan-bahasa-dan-pustaka/",
-        "lang": "en",
-        "category": "arts-culture",
-        "clicks": 0,
-        "impressions": 109,
-        "ctr": 0,
-        "position": 12.6
+        "query": "negeri melaka",
+        "page": "https://negaraku.md/states/melaka/",
+        "lang": "ms",
+        "category": "states",
+        "clicks": 2,
+        "impressions": 108,
+        "ctr": 1.9,
+        "position": 5.4
       },
       {
         "query": "penal code in malay",
@@ -7732,6 +7710,16 @@
         "impressions": 108,
         "ctr": 0.9,
         "position": 9.4
+      },
+      {
+        "query": "titiwangsa 山脉",
+        "page": "https://negaraku.md/zh/malaysia/titiwangsa-range/",
+        "lang": "zh",
+        "category": "malaysia",
+        "clicks": 1,
+        "impressions": 108,
+        "ctr": 0.9,
+        "position": 9.2
       },
       {
         "query": "apa itu bomba",
@@ -7752,26 +7740,6 @@
         "impressions": 108,
         "ctr": 0,
         "position": 18.6
-      },
-      {
-        "query": "negeri melaka",
-        "page": "https://negaraku.md/states/melaka/",
-        "lang": "ms",
-        "category": "states",
-        "clicks": 2,
-        "impressions": 107,
-        "ctr": 1.9,
-        "position": 5.2
-      },
-      {
-        "query": "sbp是什么",
-        "page": "https://negaraku.md/zh/education/mrsm-and-fully-residential-schools/",
-        "lang": "zh",
-        "category": "education",
-        "clicks": 1,
-        "impressions": 107,
-        "ctr": 0.9,
-        "position": 7.4
       },
       {
         "query": "sdn bhd",
@@ -7802,6 +7770,16 @@
         "impressions": 107,
         "ctr": 0,
         "position": 8.2
+      },
+      {
+        "query": "dewan bahasa dan pustaka",
+        "page": "https://negaraku.md/en/arts-culture/dewan-bahasa-dan-pustaka/",
+        "lang": "en",
+        "category": "arts-culture",
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 12.5
       },
       {
         "query": "banjaran titiwangsa",
@@ -7939,8 +7917,8 @@
         "lang": "fr",
         "category": "arts-culture",
         "clicks": 2,
-        "impressions": 102,
-        "ctr": 2,
+        "impressions": 103,
+        "ctr": 1.9,
         "position": 7.8
       },
       {
@@ -8074,16 +8052,6 @@
         "position": 10.5
       },
       {
-        "query": "dewan bahasa dan pustaka",
-        "page": "https://negaraku.md/arts-culture/dewan-bahasa-dan-pustaka/",
-        "lang": "ms",
-        "category": "arts-culture",
-        "clicks": 2,
-        "impressions": 97,
-        "ctr": 2.1,
-        "position": 19.2
-      },
-      {
         "query": "aadk是什么部门",
         "page": "https://negaraku.md/zh/government/national-anti-drugs-agency-aadk/",
         "lang": "zh",
@@ -8132,6 +8100,16 @@
         "impressions": 96,
         "ctr": 0,
         "position": 5
+      },
+      {
+        "query": "dewan bahasa dan pustaka",
+        "page": "https://negaraku.md/arts-culture/dewan-bahasa-dan-pustaka/",
+        "lang": "ms",
+        "category": "arts-culture",
+        "clicks": 2,
+        "impressions": 95,
+        "ctr": 2.1,
+        "position": 18.9
       },
       {
         "query": "sunway group",
@@ -8274,6 +8252,16 @@
         "position": 6.5
       },
       {
+        "query": "berhad",
+        "page": "https://negaraku.md/zh/glossary/berhad-bhd/",
+        "lang": "zh",
+        "category": "glossary",
+        "clicks": 0,
+        "impressions": 91,
+        "ctr": 0,
+        "position": 10
+      },
+      {
         "query": "bugis asal mana",
         "page": "https://negaraku.md/arts-culture/bugis-community-malaysia/",
         "lang": "ms",
@@ -8304,6 +8292,16 @@
         "position": 29.7
       },
       {
+        "query": "putrajaya dalam negeri mana",
+        "page": "https://negaraku.md/states/putrajaya/",
+        "lang": "ms",
+        "category": "states",
+        "clicks": 1,
+        "impressions": 90,
+        "ctr": 1.1,
+        "position": 7
+      },
+      {
         "query": "selangor holiday",
         "page": "https://negaraku.md/en/tools/public-holidays/selangor/",
         "lang": "en",
@@ -8312,16 +8310,6 @@
         "impressions": 90,
         "ctr": 1.1,
         "position": 6.5
-      },
-      {
-        "query": "berhad",
-        "page": "https://negaraku.md/zh/glossary/berhad-bhd/",
-        "lang": "zh",
-        "category": "glossary",
-        "clicks": 0,
-        "impressions": 90,
-        "ctr": 0,
-        "position": 10.1
       },
       {
         "query": "coat of arms of malaysia",
@@ -8352,16 +8340,6 @@
         "impressions": 89,
         "ctr": 1.1,
         "position": 11.7
-      },
-      {
-        "query": "putrajaya dalam negeri mana",
-        "page": "https://negaraku.md/states/putrajaya/",
-        "lang": "ms",
-        "category": "states",
-        "clicks": 1,
-        "impressions": 89,
-        "ctr": 1.1,
-        "position": 7
       },
       {
         "query": "section 297 of the companies act 2016",
@@ -8444,6 +8422,16 @@
         "position": 7.7
       },
       {
+        "query": "5g network",
+        "page": "https://negaraku.md/en/companies/malaysias-telcos-and-5g/",
+        "lang": "en",
+        "category": "companies",
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 38.8
+      },
+      {
         "query": "b40 m40 t20",
         "page": "https://negaraku.md/en/cost-of-living/b40-m40-t20-income-classification/",
         "lang": "en",
@@ -8462,16 +8450,6 @@
         "impressions": 88,
         "ctr": 0,
         "position": 7.2
-      },
-      {
-        "query": "bunga raya",
-        "page": "https://negaraku.md/malaysia/bunga-raya-national-flower/",
-        "lang": "ms",
-        "category": "malaysia",
-        "clicks": 0,
-        "impressions": 88,
-        "ctr": 0,
-        "position": 12.7
       },
       {
         "query": "chee meng",
@@ -8524,16 +8502,6 @@
         "position": 7.9
       },
       {
-        "query": "maksud warta kerajaan",
-        "page": "https://negaraku.md/glossary/warta-kerajaan/",
-        "lang": "ms",
-        "category": "glossary",
-        "clicks": 2,
-        "impressions": 86,
-        "ctr": 2.3,
-        "position": 5.2
-      },
-      {
         "query": "akta perkhidmatan kewangan 2013",
         "page": "https://negaraku.md/finance/financial-services-act-2013/",
         "lang": "ms",
@@ -8584,6 +8552,16 @@
         "position": 9.8
       },
       {
+        "query": "ais kacang",
+        "page": "https://negaraku.md/ar/food-lifestyle/ais-kacang/",
+        "lang": "ar",
+        "category": "food-lifestyle",
+        "clicks": 0,
+        "impressions": 86,
+        "ctr": 0,
+        "position": 9.5
+      },
+      {
         "query": "balik kampung",
         "page": "https://negaraku.md/en/glossary/balik-kampung/",
         "lang": "en",
@@ -8592,6 +8570,16 @@
         "impressions": 86,
         "ctr": 0,
         "position": 10.8
+      },
+      {
+        "query": "bunga raya",
+        "page": "https://negaraku.md/malaysia/bunga-raya-national-flower/",
+        "lang": "ms",
+        "category": "malaysia",
+        "clicks": 0,
+        "impressions": 86,
+        "ctr": 0,
+        "position": 11.9
       },
       {
         "query": "chef wan",
@@ -8614,6 +8602,16 @@
         "position": 6.6
       },
       {
+        "query": "maksud warta kerajaan",
+        "page": "https://negaraku.md/glossary/warta-kerajaan/",
+        "lang": "ms",
+        "category": "glossary",
+        "clicks": 2,
+        "impressions": 85,
+        "ctr": 2.4,
+        "position": 5.2
+      },
+      {
         "query": "duitnow adalah",
         "page": "https://negaraku.md/id/money-daily-life/duitnow-qr-payments/",
         "lang": "id",
@@ -8634,16 +8632,6 @@
         "position": 5.8
       },
       {
-        "query": "section 24 employment act 1955",
-        "page": "https://negaraku.md/en/employment/wage-deductions-malaysia/",
-        "lang": "en",
-        "category": "employment",
-        "clicks": 1,
-        "impressions": 85,
-        "ctr": 1.2,
-        "position": 7.8
-      },
-      {
         "query": "ภาษาประจําชาติมาเลเซีย",
         "page": "https://negaraku.md/th/malaysia/languages-spoken/",
         "lang": "th",
@@ -8662,16 +8650,6 @@
         "impressions": 85,
         "ctr": 1.2,
         "position": 5.4
-      },
-      {
-        "query": "ais kacang",
-        "page": "https://negaraku.md/ar/food-lifestyle/ais-kacang/",
-        "lang": "ar",
-        "category": "food-lifestyle",
-        "clicks": 0,
-        "impressions": 85,
-        "ctr": 0,
-        "position": 9.6
       },
       {
         "query": "akpk是什么",
@@ -8764,26 +8742,6 @@
         "position": 5.4
       },
       {
-        "query": "国阵成员党",
-        "page": "https://negaraku.md/zh/malaysia/barisan-nasional/",
-        "lang": "zh",
-        "category": "malaysia",
-        "clicks": 3,
-        "impressions": 83,
-        "ctr": 3.6,
-        "position": 5.1
-      },
-      {
-        "query": "ipts是什么",
-        "page": "https://negaraku.md/zh/education/public-vs-private-universities/",
-        "lang": "zh",
-        "category": "education",
-        "clicks": 1,
-        "impressions": 83,
-        "ctr": 1.2,
-        "position": 5.8
-      },
-      {
         "query": "mykad",
         "page": "https://negaraku.md/zh/glossary/mykad/",
         "lang": "zh",
@@ -8804,6 +8762,16 @@
         "position": 6.2
       },
       {
+        "query": "perkara 4(1)",
+        "page": "https://negaraku.md/glossary/perlembagaan-persekutuan/",
+        "lang": "ms",
+        "category": "glossary",
+        "clicks": 5,
+        "impressions": 82,
+        "ctr": 6.1,
+        "position": 7.5
+      },
+      {
         "query": "kedah kumpulan a atau b",
         "page": "https://negaraku.md/education/academic-calendar-and-school-holidays/",
         "lang": "ms",
@@ -8812,6 +8780,16 @@
         "impressions": 82,
         "ctr": 1.2,
         "position": 7
+      },
+      {
+        "query": "section 24 employment act 1955",
+        "page": "https://negaraku.md/en/employment/wage-deductions-malaysia/",
+        "lang": "en",
+        "category": "employment",
+        "clicks": 1,
+        "impressions": 82,
+        "ctr": 1.2,
+        "position": 7.7
       },
       {
         "query": "3rd epf account",
@@ -8844,16 +8822,6 @@
         "position": 7.2
       },
       {
-        "query": "perkara 4(1)",
-        "page": "https://negaraku.md/glossary/perlembagaan-persekutuan/",
-        "lang": "ms",
-        "category": "glossary",
-        "clicks": 5,
-        "impressions": 81,
-        "ctr": 6.2,
-        "position": 7.4
-      },
-      {
         "query": "article 152 federal constitution malaysia",
         "page": "https://negaraku.md/en/law/article-152-language/",
         "lang": "en",
@@ -8872,16 +8840,6 @@
         "impressions": 81,
         "ctr": 1.2,
         "position": 6.7
-      },
-      {
-        "query": "skmm maksud",
-        "page": "https://negaraku.md/government/mcmc-communications-multimedia-commission/",
-        "lang": "ms",
-        "category": "government",
-        "clicks": 1,
-        "impressions": 81,
-        "ctr": 1.2,
-        "position": 6.5
       },
       {
         "query": "attorney general in malay",
@@ -8904,6 +8862,16 @@
         "position": 8.9
       },
       {
+        "query": "skmm maksud",
+        "page": "https://negaraku.md/government/mcmc-communications-multimedia-commission/",
+        "lang": "ms",
+        "category": "government",
+        "clicks": 1,
+        "impressions": 80,
+        "ctr": 1.3,
+        "position": 6.4
+      },
+      {
         "query": "นายกมาเลเซีย",
         "page": "https://negaraku.md/th/government/prime-ministers-of-malaysia/",
         "lang": "th",
@@ -8912,6 +8880,16 @@
         "impressions": 80,
         "ctr": 1.3,
         "position": 9.2
+      },
+      {
+        "query": "banjaran titiwangsa bermula dari mana",
+        "page": "https://negaraku.md/malaysia/titiwangsa-range/",
+        "lang": "ms",
+        "category": "malaysia",
+        "clicks": 0,
+        "impressions": 80,
+        "ctr": 0,
+        "position": 6.5
       },
       {
         "query": "bila hari sukan negara",
@@ -8952,26 +8930,6 @@
         "impressions": 79,
         "ctr": 1.3,
         "position": 6.1
-      },
-      {
-        "query": "馬來西亞歷任首相",
-        "page": "https://negaraku.md/zh/government/prime-ministers-of-malaysia/",
-        "lang": "zh",
-        "category": "government",
-        "clicks": 1,
-        "impressions": 79,
-        "ctr": 1.3,
-        "position": 5.4
-      },
-      {
-        "query": "5g network",
-        "page": "https://negaraku.md/en/companies/malaysias-telcos-and-5g/",
-        "lang": "en",
-        "category": "companies",
-        "clicks": 0,
-        "impressions": 79,
-        "ctr": 0,
-        "position": 33.9
       },
       {
         "query": "7 chai ipoh hor fun",
@@ -9114,14 +9072,14 @@
         "position": 7.6
       },
       {
-        "query": "banjaran titiwangsa bermula dari mana",
-        "page": "https://negaraku.md/malaysia/titiwangsa-range/",
+        "query": "hari sukan negara bila",
+        "page": "https://negaraku.md/sports/national-sports-day-malaysia/",
         "lang": "ms",
-        "category": "malaysia",
-        "clicks": 0,
-        "impressions": 77,
-        "ctr": 0,
-        "position": 6.6
+        "category": "sports",
+        "clicks": 2,
+        "impressions": 76,
+        "ctr": 2.6,
+        "position": 6.1
       },
       {
         "query": "apa itu banjaran titiwangsa",
@@ -9194,6 +9152,16 @@
         "position": 8.4
       },
       {
+        "query": "ipts是什么",
+        "page": "https://negaraku.md/zh/education/public-vs-private-universities/",
+        "lang": "zh",
+        "category": "education",
+        "clicks": 1,
+        "impressions": 75,
+        "ctr": 1.3,
+        "position": 5.6
+      },
+      {
         "query": "pewter 中文",
         "page": "https://negaraku.md/zh/arts-culture/pewter/",
         "lang": "zh",
@@ -9244,26 +9212,6 @@
         "position": 7.3
       },
       {
-        "query": "operasi lalang 1987",
-        "page": "https://negaraku.md/malaysia/ops-lalang-1987/",
-        "lang": "ms",
-        "category": "malaysia",
-        "clicks": 3,
-        "impressions": 74,
-        "ctr": 4.1,
-        "position": 7.5
-      },
-      {
-        "query": "hari sukan negara bila",
-        "page": "https://negaraku.md/sports/national-sports-day-malaysia/",
-        "lang": "ms",
-        "category": "sports",
-        "clicks": 2,
-        "impressions": 74,
-        "ctr": 2.7,
-        "position": 6.1
-      },
-      {
         "query": "kumpulan sekolah a dan b",
         "page": "https://negaraku.md/education/academic-calendar-and-school-holidays/",
         "lang": "ms",
@@ -9272,6 +9220,46 @@
         "impressions": 74,
         "ctr": 1.4,
         "position": 7.5
+      },
+      {
+        "query": "apmm malaysia",
+        "page": "https://negaraku.md/en/public-safety/maritime-enforcement-agency-mmea/",
+        "lang": "en",
+        "category": "public-safety",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0,
+        "position": 8.7
+      },
+      {
+        "query": "cham ais",
+        "page": "https://negaraku.md/en/food-lifestyle/kopi-cham/",
+        "lang": "en",
+        "category": "food-lifestyle",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0,
+        "position": 9.2
+      },
+      {
+        "query": "operasi lalang 1987",
+        "page": "https://negaraku.md/malaysia/ops-lalang-1987/",
+        "lang": "ms",
+        "category": "malaysia",
+        "clicks": 3,
+        "impressions": 73,
+        "ctr": 4.1,
+        "position": 7.2
+      },
+      {
+        "query": "bukit fraser di mana",
+        "page": "https://negaraku.md/tourism/frasers-hill/",
+        "lang": "ms",
+        "category": "tourism",
+        "clicks": 1,
+        "impressions": 73,
+        "ctr": 1.4,
+        "position": 9.7
       }
     ]
   }
